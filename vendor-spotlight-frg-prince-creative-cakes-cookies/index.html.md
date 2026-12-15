@@ -3,7 +3,7 @@ title: "Vendor Spotlight: Frog Prince ..."
 description: "Whether you're planning a bridal shower, baby shower, graduation party, or wedding,** edible favors are always a hit with guests. But you don't just want any…"
 url: "https://wedding.allwomenstalk.com/vendor-spotlight-frg-prince-creative-cakes-cookies/"
 category: "wedding"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # Vendor Spotlight: Frog Prince ...
@@ -25,15 +25,15 @@ This beautiful **cake **Linda designed for a birthday party inspired her design 
 
 ## Related Posts
 
-- [Shopping Tips: 8 Lovely and Indispensable Things Y...](https://money.allwomenstalk.com/shopping-tips-lovely-and-indispensable-things-you-should-always-buy-new/)
-- [butterflies release for weddings](https://wedding.allwomenstalk.com/vendor-spotlight-rice-butterflies/)
-- [spotlight wedding garter](https://wedding.allwomenstalk.com/vendor-spotlight-vow-muse/)
 - [Shopping Tips: 8 Adorably Charming Things You Can ...](https://money.allwomenstalk.com/shopping-tips-adorably-charming-things-you-can-buy-used/)
 - [jolie girl boutique photos](https://wedding.allwomenstalk.com/vendor-spotlight-jolie-papeterie-boutique/)
+- [spotlight wedding garter](https://wedding.allwomenstalk.com/vendor-spotlight-vow-muse/)
 - [wedding yard sale](https://money.allwomenstalk.com/things-you-should-buy-at-garage-yard-sales/)
 - [babies r us costumes](https://parenting.allwomenstalk.com/great-items-from-babiesrus/)
-- [5 Dragon Video Games to Buy ...](https://twilight.allwomenstalk.com/5-dragon-video-games-to-buy/)
 - [timati new girlfriend](https://twilight.allwomenstalk.com/5-best-video-games-with-cool-guns/)
+- [Shopping Tips: 8 Lovely and Indispensable Things Y...](https://money.allwomenstalk.com/shopping-tips-lovely-and-indispensable-things-you-should-always-buy-new/)
+- [5 Dragon Video Games to Buy ...](https://twilight.allwomenstalk.com/5-dragon-video-games-to-buy/)
+- [butterflies release for weddings](https://wedding.allwomenstalk.com/vendor-spotlight-rice-butterflies/)
 - [8 Childhood Products We Love ...](https://parenting.allwomenstalk.com/8-childhood-products-we-love/)
 - [Vendor Spotlight: Wedding Stamps ...](https://wedding.allwomenstalk.com/vendor-spotlight-wedding-stamps/)
 - [Vendor Spotlight: the Favour Shoppe ...](https://wedding.allwomenstalk.com/vendor-spotlight-the-favour-shoppe/)

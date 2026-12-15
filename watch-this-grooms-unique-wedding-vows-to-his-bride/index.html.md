@@ -3,7 +3,7 @@ title: "Watch This Groom's Unique Wedding Vows to His Bride ..."
 description: "If you've been on elitedaily.com lately, you might've seen this epic post about a groom serenading his bride on their wedding day--well, kind of. Since the…"
 url: "https://wedding.allwomenstalk.com/watch-this-grooms-unique-wedding-vows-to-his-bride/"
 category: "wedding"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # Watch This Groom's Unique Wedding Vows to His Bride ...

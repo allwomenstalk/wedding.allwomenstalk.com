@@ -3,7 +3,7 @@ title: "You’ve probably never seen marriage proposals done like this"
 description: "He gets down on one knee, hand reaching into the pocket and before you know it, the sparkly stone is on your finger and you’re crying like a baby. Nothing…"
 url: "https://wedding.allwomenstalk.com/7-wackiest-proposals-ever/"
 category: "wedding"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # You’ve probably never seen marriage proposals done like this
@@ -56,16 +56,16 @@ Would you find any of these unusual proposals romantic or do you prefer the trad
 
 ## Related Posts
 
+- [money saving tips for wedding](https://wedding.allwomenstalk.com/wedding-tips-that-could-save-you-tons-of-money/)
+- [late night bites wedding](https://wedding.allwomenstalk.com/late-night-wedding-reception-snacks/)
+- [Inspirational Bridal Shoot: Love Stories ...](https://wedding.allwomenstalk.com/inspirational-bridal-shoot-love-stories/)
 - [boudoir photos for groom](https://wedding.allwomenstalk.com/5-classy-boudoir-photos-to-surprise-your-groom-with/)
 - [Real Wedding: Sweethearts in San Francisco ...](https://wedding.allwomenstalk.com/real-wedding-sweethearts-in-san-francisco/)
-- [examples](https://wedding.allwomenstalk.com/8-advantages-of-a-guest-free-wedding/)
+- [summer beach wedding colors](https://wedding.allwomenstalk.com/5-beach-weddings-to-inspire-your-summer-wedding/)
+- [city chic garden city](https://wedding.allwomenstalk.com/inspirational-bridal-shoot-city-chic/)
 - [4 Ways to Spread the Love on Your Wedding Day ...](https://wedding.allwomenstalk.com/ways-to-spread-the-love-on-your-wedding-day/)
 - [bridesmaid job](https://wedding.allwomenstalk.com/10-things-every-bridesmaid-should-do/)
-- [Inspirational Bridal Shoot: Love Stories ...](https://wedding.allwomenstalk.com/inspirational-bridal-shoot-love-stories/)
-- [money saving tips for wedding](https://wedding.allwomenstalk.com/wedding-tips-that-could-save-you-tons-of-money/)
-- [city chic garden city](https://wedding.allwomenstalk.com/inspirational-bridal-shoot-city-chic/)
-- [late night bites wedding](https://wedding.allwomenstalk.com/late-night-wedding-reception-snacks/)
-- [summer beach wedding colors](https://wedding.allwomenstalk.com/5-beach-weddings-to-inspire-your-summer-wedding/)
+- [examples](https://wedding.allwomenstalk.com/8-advantages-of-a-guest-free-wedding/)
 - [7 Wackiest Proposals Ever ...](https://wedding.allwomenstalk.com/7-wackiest-proposals-ever/)
 - [7 Most Unusual Proposal Ideas ...](https://allwomenstalk.com/7-most-unusual-proposal-ideas/)
 
