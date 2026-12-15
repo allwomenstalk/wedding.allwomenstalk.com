@@ -1,12 +1,12 @@
 ---
-title: "The Top Disney Princess Inspired Wedding Dresses for Spring 2️⃣0️⃣1️⃣7️⃣ ..."
+title: "The Top Disney Princess Inspired Wedding Dresses for Spring ..."
 description: "Cinderella; Ariel; Belle; Jasmine; Pocahontas"
 url: "https://wedding.allwomenstalk.com/the-top-disney-princess-inspired-wedding-dresses-for-spring-2-0-1-7/"
 category: "wedding"
 last_updated: "2026-12-15"
 ---
 
-# The Top Disney Princess Inspired Wedding Dresses for Spring 2️⃣0️⃣1️⃣7️⃣ ...
+# The Top Disney Princess Inspired Wedding Dresses for Spring ...
 
 Maybe it's just me, but can you think of anything better than a Disney Fairy Tale Weddings collection for Spring 2017?!
 

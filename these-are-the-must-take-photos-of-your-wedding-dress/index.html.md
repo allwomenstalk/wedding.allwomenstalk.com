@@ -1,5 +1,5 @@
 ---
-title: "Must-Take Photos of Your Wedding Dress Every Bride Has to Have‼️ ..."
+title: "Must-Take Photos of Your Wedding Dress Every Bride Has to Have ..."
 description: "From the Back; With the Girls Fixing You; From the Waist down; Hanging up; With the Groom from the Back"
 url: "https://wedding.allwomenstalk.com/these-are-the-must-take-photos-of-your-wedding-dress/"
 category: "wedding"

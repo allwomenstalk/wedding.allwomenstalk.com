@@ -1,12 +1,12 @@
 ---
-title: "Iconic Wedding Dresses Women Have Lusted after 🤤 Throughout the Years ..."
+title: "Iconic Wedding Dresses Women Have Lusted after Throughout the Years ..."
 description: "Kate Middleton; Grace Kelly; Gwen Stefani; Kim Kardashian; Victoria Beckham"
 url: "https://wedding.allwomenstalk.com/iconic-wedding-dresses-women-have-lusted-after-through-the-decades/"
 category: "wedding"
 last_updated: "2026-12-15"
 ---
 
-# Iconic Wedding Dresses Women Have Lusted after 🤤 Throughout the Years ...
+# Iconic Wedding Dresses Women Have Lusted after Throughout the Years ...
 
 Ever since Queen Victoria made extravagant white wedding dresses popular, the bridal gown, for many women, is the most important aspect of their big day. These days, anything goes - any style, any color, even getting married in a pants suit - but there is just still something special about a gorgeous dress. [vashi.com](https://www.vashi.com/engagement-rings) - a retailer of engagement rings - produced a nice chart of 100 Iconic Wedding Dresses and I thought it would be fun to share some of them with you. Getting married or not - enjoy!
 

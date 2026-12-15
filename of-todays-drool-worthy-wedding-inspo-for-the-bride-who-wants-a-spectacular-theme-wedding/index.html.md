@@ -1,12 +1,12 @@
 ---
-title: "15 of Today's Drool Worthy 🤤 Wedding Inspo for the Bride Who Wants a Spectacular 🤗 Theme Wedding ..."
+title: "15 of Today's Drool Worthy Wedding Inspo for the Bride Who Wants a Spectacular Theme Wedding ..."
 description: "@plentyofpetals; @photographer_borisovna; @intertwinedevents; @lovelybride; @brides"
 url: "https://wedding.allwomenstalk.com/of-todays-drool-worthy-wedding-inspo-for-the-bride-who-wants-a-spectacular-theme-wedding/"
 category: "wedding"
 last_updated: "2026-12-15"
 ---
 
-# 15 of Today's Drool Worthy 🤤 Wedding Inspo for the Bride Who Wants a Spectacular 🤗 Theme Wedding ...
+# 15 of Today's Drool Worthy Wedding Inspo for the Bride Who Wants a Spectacular Theme Wedding ...
 
 Hey bride to be. Congratulations! Your big day is one you'll never forget and this Instagram inspo will save the day. But first, here's your daily dose of wedding wisdom:
 

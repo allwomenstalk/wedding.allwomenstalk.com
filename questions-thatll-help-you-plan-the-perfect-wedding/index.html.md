@@ -1,12 +1,12 @@
 ---
-title: "17 Questions to Ask 🤔 when You're Trying to Plan the Perfect Big Day ..."
+title: "17 Questions to Ask when You're Trying to Plan the Perfect Big Day ..."
 description: "Do You Want a Traditional Wedding?; Do You Believe in Wedding Myths?; What Did You like about Other Weddings You’ve Been to?"
 url: "https://wedding.allwomenstalk.com/questions-thatll-help-you-plan-the-perfect-wedding/"
 category: "wedding"
 last_updated: "2026-12-15"
 ---
 
-# 17 Questions to Ask 🤔 when You're Trying to Plan the Perfect Big Day ...
+# 17 Questions to Ask when You're Trying to Plan the Perfect Big Day ...
 
 Your wedding day is one of the biggest days of your life. That’s why it’s essential to plan out every little detail, from selecting the perfect [wedding website](https://sayi.do/wedding-websites/) to choosing your dream dress, so that everything runs smoothly.  Even though your wedding planner and caterer will be tossing questions at you, here are a few extra questions that'll help you plan the perfect wedding:
 

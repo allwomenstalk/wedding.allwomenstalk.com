@@ -1,12 +1,12 @@
 ---
-title: "9 Important Things to Consider 🤔 when Planning Your Wedding ..."
+title: "9 Important Things to Consider when Planning Your Wedding ..."
 description: "Hire a Professional Photographer!; Prioritize Your Food Plan!; Fuck Everyone else and Their Feelings; Don’t Pick Willy-Nilly; Be Sure to Crank the Music"
 url: "https://wedding.allwomenstalk.com/important-things-to-consider-when-planning-your-wedding/"
 category: "wedding"
 last_updated: "2026-12-15"
 ---
 
-# 9 Important Things to Consider 🤔 when Planning Your Wedding ...
+# 9 Important Things to Consider when Planning Your Wedding ...
 
 Planning a wedding is one of the most stressful events of your life, it’s the “biggest day of your life!” That means there are loads of **important things to consider when planning your wedding**.
 

@@ -1,12 +1,12 @@
 ---
-title: "The Pros and Cons of Eloping for Couples Debating 🤔 Running Away to Tie the Knot ..."
+title: "The Pros and Cons of Eloping for Couples Debating Running Away to Tie the Knot ..."
 description: "Pro: save Money; Pro: Get Married Faster; Pro: Less Stress; Pro: More Adventurous; Con: No Dream Wedding"
 url: "https://wedding.allwomenstalk.com/the-pros-and-cons-of-eloping/"
 category: "wedding"
 last_updated: "2026-12-15"
 ---
 
-# The Pros and Cons of Eloping for Couples Debating 🤔 Running Away to Tie the Knot ...
+# The Pros and Cons of Eloping for Couples Debating Running Away to Tie the Knot ...
 
 Are you wondering what are the **pros and cons of eloping**?
 
