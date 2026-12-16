@@ -3,7 +3,7 @@ title: "7 Signs He's about to Propose ..."
 description: "Have Most of His Bros Settled down?; Does He Often Absentmindedly Talk about Future Plans?; He Actually Seems Interested in Other Weddings"
 url: "https://wedding.allwomenstalk.com/signs-hes-about-to-propose/"
 category: "wedding"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 7 Signs He's about to Propose ...
@@ -48,16 +48,16 @@ Whether you pick up on the signs or not, getting engaged is an event you'll neve
 
 ## Related Posts
 
-- [how can you tell when a man is lying](https://love.allwomenstalk.com/signs-your-man-is-telling-lies/)
-- [favourite person meaning in telugu](https://love.allwomenstalk.com/signs-he-could-go-from-your-friend-to-boyfriend/)
-- [why isn't my relationship working](https://love.allwomenstalk.com/signs-a-relationship-isnt-going-to-work-out/)
+- [they miss each other](https://love.allwomenstalk.com/signs-youre-starting-to-fall-for-each-other/)
 - [is he right for me](https://love.allwomenstalk.com/sure-signs-he-isnt-right-for-you/)
-- [when it's time to let go of a relationship](https://love.allwomenstalk.com/signs-its-time-to-let-go-of-a-relationship-2/)
 - [do guys like love notes](https://love.allwomenstalk.com/sure-signs-hes-a-keeper/)
+- [why isn't my relationship working](https://love.allwomenstalk.com/signs-a-relationship-isnt-going-to-work-out/)
+- [when it's time to let go of a relationship](https://love.allwomenstalk.com/signs-its-time-to-let-go-of-a-relationship-2/)
+- [favourite person meaning in telugu](https://love.allwomenstalk.com/signs-he-could-go-from-your-friend-to-boyfriend/)
+- [you'll never be good enough for the wrong person](https://love.allwomenstalk.com/obvious-signs-you-are-dating-the-wrong-person/)
 - [passive-aggressive behavior examples](https://love.allwomenstalk.com/signs-your-partner-is-passive-aggressive/)
 - [it's not a date](https://love.allwomenstalk.com/sure-signs-that-its-not-a-date/)
-- [you'll never be good enough for the wrong person](https://love.allwomenstalk.com/obvious-signs-you-are-dating-the-wrong-person/)
-- [they miss each other](https://love.allwomenstalk.com/signs-youre-starting-to-fall-for-each-other/)
+- [how can you tell when a man is lying](https://love.allwomenstalk.com/signs-your-man-is-telling-lies/)
 - [7 Signs It's Time to Move in Together ...](https://lifestyle.allwomenstalk.com/signs-its-time-to-move-in-together/)
 - [7 Signs He's Ready to Move in ...](https://love.allwomenstalk.com/signs-hes-ready-to-move-in/)
 

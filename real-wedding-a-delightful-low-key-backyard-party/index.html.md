@@ -3,7 +3,7 @@ title: "Real Wedding: a Delightful Low-Key Backyard Party ..."
 description: "Earlier this afternoon I introduced you to this spunky, fun couple during their engagement shoot in NYC, and now you will fall even more in love with them!…"
 url: "https://wedding.allwomenstalk.com/real-wedding-a-delightful-low-key-backyard-party/"
 category: "wedding"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # Real Wedding: a Delightful Low\-Key Backyard Party ...
@@ -95,16 +95,16 @@ One of my favorite photos...and they lived happily ever after! Congrats to this 
 
 ## Related Posts
 
-- [rainbow wedding ideas](https://wedding.allwomenstalk.com/ways-to-color-your-rainbow-themed-wedding/)
-- [wedding colors in october](https://wedding.allwomenstalk.com/perfect-combinations-for-fall-wedding-colors/)
-- [royal wedding party ideas](https://wedding.allwomenstalk.com/things-you-need-for-a-royal-wedding-party/)
-- [berries in flower bouquet](https://wedding.allwomenstalk.com/5-beautiful-wedding-bouquets-filled-with-berries/)
-- [outdoor wedding tips](https://wedding.allwomenstalk.com/tips-for-planning-a-garden-wedding/)
-- [where to register for a wedding](https://wedding.allwomenstalk.com/6-places-to-register-your-wedding/)
 - [black and white wedding theme](https://wedding.allwomenstalk.com/7-theme-wedding-ideas-that-rock/)
-- [2012 wedding dresses](https://wedding.allwomenstalk.com/wedding-trend-preview/)
 - [non white bridal dresses](https://wedding.allwomenstalk.com/colors-to-wear-if-youre-not-the-bride/)
+- [royal wedding party ideas](https://wedding.allwomenstalk.com/things-you-need-for-a-royal-wedding-party/)
+- [rainbow wedding ideas](https://wedding.allwomenstalk.com/ways-to-color-your-rainbow-themed-wedding/)
 - [dresses for 8 year olds weddings](https://wedding.allwomenstalk.com/8-things-people-hate-about-weddings/)
+- [outdoor wedding tips](https://wedding.allwomenstalk.com/tips-for-planning-a-garden-wedding/)
+- [2012 wedding dresses](https://wedding.allwomenstalk.com/wedding-trend-preview/)
+- [berries in flower bouquet](https://wedding.allwomenstalk.com/5-beautiful-wedding-bouquets-filled-with-berries/)
+- [where to register for a wedding](https://wedding.allwomenstalk.com/6-places-to-register-your-wedding/)
+- [wedding colors in october](https://wedding.allwomenstalk.com/perfect-combinations-for-fall-wedding-colors/)
 - [3 Amazing Offbeat Weddings ...](https://wedding.allwomenstalk.com/3-amazing-offbeat-weddings/)
 - [Real Wedding: Get Your Party on in New Jersey!](https://wedding.allwomenstalk.com/real-wedding-get-your-party-on-in-new-jersey/)
 

@@ -3,7 +3,7 @@ title: "8 Delicious Food Items for Cocktail Hour ..."
 description: "Wrapped Scallops...; Pot Stickers...; Stuffed Mushrooms...; Pigs in a Blanket...; Glazed Meatballs on a Skewer..."
 url: "https://wedding.allwomenstalk.com/delicious-food-items-for-cocktail-hour/"
 category: "wedding"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 8 Delicious Food Items for Cocktail Hour ...
@@ -62,15 +62,15 @@ What are some food items for cocktail hour that you have considered? Are the one
 
 ## Related Posts
 
-- [how to ask someone for food](https://food.allwomenstalk.com/ways-to-learn-how-to-cook/)
+- [mouthwatering foods](https://food.allwomenstalk.com/mouth-watering-egg-breakfast-dishes/)
 - [cooking for yourself](https://lifestyle.allwomenstalk.com/ways-to-teach-yourself-to-cook/)
-- [what's in 7 spice](https://food.allwomenstalk.com/spice-blend-recipes-to-try-at-home/)
-- [can you add nesquik powder to pancake mix](https://food.allwomenstalk.com/perfect-pancake-recipes/)
-- [sushi techniques](https://food.allwomenstalk.com/tempting-techniques-for-making-sushi-at-home/)
 - [5 ingredients or less crock pot recipes](https://food.allwomenstalk.com/crockpot-recipes-with-5-items-or-less/)
+- [sushi techniques](https://food.allwomenstalk.com/tempting-techniques-for-making-sushi-at-home/)
+- [what's in 7 spice](https://food.allwomenstalk.com/spice-blend-recipes-to-try-at-home/)
+- [how to ask someone for food](https://food.allwomenstalk.com/ways-to-learn-how-to-cook/)
 - [paleo snacks uk](https://weightloss.allwomenstalk.com/mouth-watering-paleo-snack-recipes/)
 - [how to make pasta interesting](https://food.allwomenstalk.com/ways-to-make-pasta-interesting/)
-- [mouthwatering foods](https://food.allwomenstalk.com/mouth-watering-egg-breakfast-dishes/)
+- [can you add nesquik powder to pancake mix](https://food.allwomenstalk.com/perfect-pancake-recipes/)
 - [low cholesterol breakfasts](https://food.allwomenstalk.com/healthy-breakfast-recipes-to-try/)
 - [5 Late Night Wedding Reception Snacks ...](https://wedding.allwomenstalk.com/late-night-wedding-reception-snacks/)
 - [8 Delicious Must-Have Movie Snacks ...](https://movies.allwomenstalk.com/delicious-must-have-movie-snacks/)

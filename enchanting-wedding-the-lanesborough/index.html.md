@@ -3,7 +3,7 @@ title: "What Happens When Dreams Come True at The Lanesborough..."
 description: "The Art of Orchestrating a Lavish Affair; A Symphony of Flavors; The Sweetest Touch; Beyond the Day"
 url: "https://wedding.allwomenstalk.com/enchanting-wedding-the-lanesborough/"
 category: "wedding"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # What Happens When Dreams Come True at The Lanesborough...

@@ -3,7 +3,7 @@ title: "7 Funny Proposals-Went-Wrong Videos ..."
 description: "Christmas Marriage Proposal Denied; Musical Proposal Denied; Balloon Proposal Goes Terribly Wrong; On-Stage Proposal Denied"
 url: "https://wedding.allwomenstalk.com/funny-proposals-went-wrong-videos/"
 category: "wedding"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 7 Funny Proposals\-Went\-Wrong Videos ...
@@ -44,16 +44,16 @@ Top Photo Credit: [Potterazzi](https://www.flickr.com/photos/lisa-marieuk2az/575
 
 ## Related Posts
 
-- [5 Moves to Make when Being Attacked by a Vampire ....](https://twilight.allwomenstalk.com/5-moves-to-make-when-being-attacked-by-a-vampire/)
 - [cool mythical creatures](https://twilight.allwomenstalk.com/5-cool-mythical-creatures/)
-- [vampires sexy](https://twilight.allwomenstalk.com/5-sexy-vampires/)
-- [5 Signs We Are Living in a Twilight World ...](https://twilight.allwomenstalk.com/5-signs-we-are-living-in-a-twilight-world/)
-- [scenes from twilight](https://twilight.allwomenstalk.com/5-mind-grabbing-scenes-from-the-twilight-series/)
 - [5 Scary Video Games ...](https://twilight.allwomenstalk.com/5-scary-video-games/)
-- [strange confessions](https://twilight.allwomenstalk.com/5-funny-confessions-of-a-werewolf/)
-- [seth clearwater age](https://twilight.allwomenstalk.com/top-5-werewolves-in-twilight/)
-- [5 Things Twilight Ruined ...](https://twilight.allwomenstalk.com/5-things-twilight-ruined/)
 - [celebrity vampires](https://twilight.allwomenstalk.com/5-popular-vampires-from-the-real-world/)
+- [strange confessions](https://twilight.allwomenstalk.com/5-funny-confessions-of-a-werewolf/)
+- [5 Signs We Are Living in a Twilight World ...](https://twilight.allwomenstalk.com/5-signs-we-are-living-in-a-twilight-world/)
+- [vampires sexy](https://twilight.allwomenstalk.com/5-sexy-vampires/)
+- [5 Moves to Make when Being Attacked by a Vampire ....](https://twilight.allwomenstalk.com/5-moves-to-make-when-being-attacked-by-a-vampire/)
+- [5 Things Twilight Ruined ...](https://twilight.allwomenstalk.com/5-things-twilight-ruined/)
+- [seth clearwater age](https://twilight.allwomenstalk.com/top-5-werewolves-in-twilight/)
+- [scenes from twilight](https://twilight.allwomenstalk.com/5-mind-grabbing-scenes-from-the-twilight-series/)
 - [7 Funny Jokes ...](https://allwomenstalk.com/7-funny-jokes/)
 - [7 Seriously Funny Bloopers ...](https://7fun.net/7-seriously-funny-bloopers/)
 

@@ -3,7 +3,7 @@ title: "Vendor Spotlight: \"CakeMates\" Handmade Cake Toppers ..."
 description: "Handmade work always amazes me and when I came across CakeMates , who started following me on twitter, I was just in awe of Kylie's gorgeous personalized cake…"
 url: "https://wedding.allwomenstalk.com/vendor-spotlight-cakemates-handmade-cake-toppers/"
 category: "wedding"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # Vendor Spotlight: "CakeMates" Handmade Cake Toppers ...

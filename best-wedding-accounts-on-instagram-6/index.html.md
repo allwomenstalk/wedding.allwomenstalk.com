@@ -3,7 +3,7 @@ title: "14 of Today's Charming Wedding Inspo for Ladies Who Want a Glamorous Wed
 description: "@whimsicalwonderlandweddings; @whitemagazine; @greenweddingshoes; @apracticalwedding; @weddedwonderland"
 url: "https://wedding.allwomenstalk.com/best-wedding-accounts-on-instagram-6/"
 category: "wedding"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 14 of Today's Charming Wedding Inspo for Ladies Who Want a Glamorous Wedding ...
