@@ -3,7 +3,7 @@ title: "Belated Honeymoons: Why More Couples Take a Minimoon Now and the Big Tri
 description: "More couples take a short minimoon after the wedding and save the dream trip for later. What the terms mean, the pros and cons, and how to plan both."
 url: "https://wedding.allwomenstalk.com/belated-honeymoon/"
 category: "wedding"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # Belated Honeymoons: Why More Couples Take a Minimoon Now and the Big Trip Later

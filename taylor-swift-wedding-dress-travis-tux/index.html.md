@@ -3,7 +3,7 @@ title: "Taylor Swift Has One Question for Everyone Asking to See Her Wedding Dre
 description: "Julia Roberts asked about the wedding. Swift had a question of her own about Travis Kelce’s tux."
 url: "https://wedding.allwomenstalk.com/taylor-swift-wedding-dress-travis-tux/"
 category: "wedding"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # Taylor Swift Has One Question for Everyone Asking to See Her Wedding Dress

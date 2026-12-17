@@ -3,7 +3,7 @@ title: "17 of Today's Irresistible Wedding Inspo for Girls Who Can't Wait to Get
 description: "@southernbridemagazine; @weddedwonderland; @weddingdream; @rockmywedding; @lovelybride"
 url: "https://wedding.allwomenstalk.com/of-todays-irresistible-wedding-inspo-for-girls-who-cant-wait-to-get-married/"
 category: "wedding"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 17 of Today's Irresistible Wedding Inspo for Girls Who Can't Wait to Get Married ...

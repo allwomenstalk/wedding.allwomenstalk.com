@@ -3,7 +3,7 @@ title: "When Wildaboutflower Designs Graceful Floral Arrangements"
 description: "Immerse Yourself in Timeless Elegance; A Feast for the Eyes and the Palate; Wedding Cakes That Wow; The Mirror's Secret Story"
 url: "https://wedding.allwomenstalk.com/lanesborough-wedding-magic/"
 category: "wedding"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # When Wildaboutflower Designs Graceful Floral Arrangements

@@ -3,7 +3,7 @@ title: "Giveaway Contest Winner: Bridal Hanger from Pimp My Name!"
 description: "We're so excited to give more brides another chance at winning a personalized bridal hanger , this time from Etsy shop Pimp my Name ! We want to thank the…"
 url: "https://wedding.allwomenstalk.com/giveaway-contest-bridal-hanger-from-pimp-my-name/"
 category: "wedding"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # Giveaway Contest Winner: Bridal Hanger from Pimp My Name!

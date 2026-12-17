@@ -3,7 +3,7 @@ title: "Sweet Ways to Honor Your Mom at Your Wedding She'll Love ..."
 description: "Choose Her Outfit; Wear Her Wedding Dress; Do Something Ceremonial; Have Her Walk You down the Aisle Too; A Twist to the Bouquet Toss"
 url: "https://wedding.allwomenstalk.com/sweet-ways-to-honor-your-mom-at-your-wedding-shell-love/"
 category: "wedding"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # Sweet Ways to Honor Your Mom at Your Wedding She'll Love ...
