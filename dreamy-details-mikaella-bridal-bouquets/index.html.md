@@ -3,7 +3,7 @@ title: "Monochrome Magic: What Happens When Colors..."
 description: "The Classic Romance: Whites and Timeless Elegance; Subtle Sophistication: The Monochrome Play; A Pop of Color: Unleashing the Unexpected"
 url: "https://wedding.allwomenstalk.com/dreamy-details-mikaella-bridal-bouquets/"
 category: "wedding"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Monochrome Magic: What Happens When Colors...

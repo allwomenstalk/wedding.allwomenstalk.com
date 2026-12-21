@@ -3,7 +3,7 @@ title: "15 of Today's Amazing Wedding Inspo for Girls Who've Been Dreaming about
 description: "@whitemagazine; @greenweddingshoes; @loverly; @bhldn; @sarahjaneethan"
 url: "https://wedding.allwomenstalk.com/of-todays-amazing-wedding-inspo-for-girls-whove-been-dreaming-about-this-day-forever/"
 category: "wedding"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 15 of Today's Amazing Wedding Inspo for Girls Who've Been Dreaming about This Day Forever ...

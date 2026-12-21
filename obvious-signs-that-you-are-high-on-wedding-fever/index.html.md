@@ -3,7 +3,7 @@ title: "7 Obvious Signs You Have Wedding Fever (And What Marriage Fever Means)"
 description: "Whether you are in a serious relationship or currently single, it’s not uncommon to get struck with wedding fever if you are in your late twenties or early…"
 url: "https://wedding.allwomenstalk.com/obvious-signs-that-you-are-high-on-wedding-fever/"
 category: "wedding"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 7 Obvious Signs You Have Wedding Fever \(And What Marriage Fever Means\)
@@ -54,16 +54,16 @@ Even though wedding fever can feel consuming, try to remember that the core of a
 
 ## Related Posts
 
-- [the victim card](https://inspiration.allwomenstalk.com/signs-you-might-be-playing-the-victim-card-and-how-to-stop/)
 - [how often should you wash your jeans](https://fashion.allwomenstalk.com/signs-you-may-be-wearing-too-much-of-one-color/)
+- [signs you have outgrown your friends](https://lifestyle.allwomenstalk.com/signs-youve-outgrown-your-friends/)
 - [what is a bibliophile](https://books.allwomenstalk.com/sure-signs-youre-a-bibliophile/)
-- [a moody person](https://lifestyle.allwomenstalk.com/signs-of-excessive-moodiness/)
-- [nonchalant](https://lifestyle.allwomenstalk.com/signs-of-a-selfish-person-that-you-should-pay-attention-to/)
 - [my friends jot mom](https://lifestyle.allwomenstalk.com/signs-youre-the-mom-of-your-friend-group/)
+- [the victim card](https://inspiration.allwomenstalk.com/signs-you-might-be-playing-the-victim-card-and-how-to-stop/)
 - [signs of a people pleaser](https://lifestyle.allwomenstalk.com/signs-you-are-a-people-pleaser-and-dont-know-it/)
 - [complete family drawing](https://parenting.allwomenstalk.com/ways-to-know-when-your-familys-complete/)
-- [signs you have outgrown your friends](https://lifestyle.allwomenstalk.com/signs-youve-outgrown-your-friends/)
+- [nonchalant](https://lifestyle.allwomenstalk.com/signs-of-a-selfish-person-that-you-should-pay-attention-to/)
 - [signs your boyfriend wants you to lose weight](https://diet.allwomenstalk.com/signs-your-friends-are-making-you-fat/)
+- [a moody person](https://lifestyle.allwomenstalk.com/signs-of-excessive-moodiness/)
 - [7 Signs You Should Call off the Wedding... ...](https://wedding.allwomenstalk.com/7-signs-you-should-call-off-the-wedding/)
 - [7 Clues You Are Ready for Marriage ...](https://allwomenstalk.com/7-clues-you-are-ready-for-marriage/)
 

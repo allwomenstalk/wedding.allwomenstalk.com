@@ -3,7 +3,7 @@ title: "Here's All the Reason You Need to Get Married in Brooklyn ..."
 description: "Oh Stella Studios' Bauer Wedding, One; Oh Stella Studios' Bauer Wedding, Two; Martina Micko's Graffiti Couple, One; Martina Micko's Graffiti Couple, Two"
 url: "https://wedding.allwomenstalk.com/heres-all-the-reason-you-need-to-get-married-in-brooklyn/"
 category: "wedding"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Here's All the Reason You Need to Get Married in Brooklyn ...

@@ -3,7 +3,7 @@ title: "Elle Fanning Is Engaged to Gus Wenner and Her Ring Has Everyone Zooming 
 description: "Fanning announced the engagement on Instagram. The photos show a square-shaped center stone, and that’s where the consensus ends."
 url: "https://wedding.allwomenstalk.com/elle-fanning-gus-wenner-engagement-ring/"
 category: "wedding"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Elle Fanning Is Engaged to Gus Wenner and Her Ring Has Everyone Zooming In
