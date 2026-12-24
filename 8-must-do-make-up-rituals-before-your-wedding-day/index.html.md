@@ -1,12 +1,12 @@
 ---
-title: "8 Must-do Make up Rituals before Your Wedding Day ..."
-description: "Facial Peel; Facial Hair Removal; Dark Circle Control; Acne Control; Black Head Removal"
+title: "8 Must-do Make up Rituals before Your Wedding Day"
+description: "On your wedding day you want to look your best and to achieve this, you need to prepare for a few days before hand."
 url: "https://wedding.allwomenstalk.com/8-must-do-make-up-rituals-before-your-wedding-day/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 8 Must\-do Make up Rituals before Your Wedding Day ...
+# 8 Must\-do Make up Rituals before Your Wedding Day
 
 On your wedding day you want to look your best and to achieve this, you need to prepare for a few days before hand. Unless you wake up every morning with flawless skin, making use of a few aids can ensure you look spectacular from top to toe. Here are 8 must-do make up rituals before your wedding day.
 
@@ -56,22 +56,20 @@ Nothing eases the stress and anxiety associated with wedding preparations like a
 
 Your face and body needs gentle care and attention at all times, but never more so than before your wedding, when you want to look your very best. Ensure your wedding planning schedule includes time allocated to the treatments mentioned above.
 
-Top image source: [s3prod.weheartit.netdna-cdn.com](https://web.archive.org/web/http://s3prod.weheartit.netdna-cdn.com/images/7145221/Amy-Michelson-Grace-1_large.jpg?1297699903)
-
 ## Related Posts
 
-- [8 Unbelievably Awesome Bridal Makeup Video Tutoria...](https://wedding.allwomenstalk.com/unbelievably-awesome-bridal-makeup-video-tutorials/)
-- [7 Tips for Streamlining Your Makeup Collection ...](https://makeup.allwomenstalk.com/7-tips-for-streamlining-your-makeup-collection/)
+- [8 Unbelievably Awesome Bridal Makeup Video Tutorials](https://wedding.allwomenstalk.com/unbelievably-awesome-bridal-makeup-video-tutorials/)
 - [bronzer where to apply](https://makeup.allwomenstalk.com/tips-to-apply-bronzer-like-a-pro/)
-- [make up test](https://makeup.allwomenstalk.com/ways-to-test-makeup/)
-- [false eyelashes tips](https://makeup.allwomenstalk.com/tips-for-success-with-false-eyelashes/)
 - [loreal color riche stylo bottomless](https://makeup.allwomenstalk.com/summer-makeup-looks/)
 - [fast makeup](https://makeup.allwomenstalk.com/15-fast-makeup-tips/)
-- [loreal paris color stylo eye rush](https://makeup.allwomenstalk.com/tips-on-how-to-apply-eye-makeup/)
 - [how to apply liquid eyeliner](https://makeup.allwomenstalk.com/liquid-eyeliner-application-tips/)
+- [make up test](https://makeup.allwomenstalk.com/ways-to-test-makeup/)
 - [70s eye makeup](https://makeup.allwomenstalk.com/7-70s-makeup-looks/)
-- [7 Tips on Finding a Great Makeup Artist for Your W...](https://wedding.allwomenstalk.com/7-tips-on-finding-a-great-makeup-artist-for-your-wedding/)
-- [8 Tips for Fabulous Evening Makeup ...](https://makeup.allwomenstalk.com/tips-for-fabulous-evening-makeup/)
+- [false eyelashes tips](https://makeup.allwomenstalk.com/tips-for-success-with-false-eyelashes/)
+- [loreal paris color stylo eye rush](https://makeup.allwomenstalk.com/tips-on-how-to-apply-eye-makeup/)
+- [7 Tips for Streamlining Your Makeup Collection](https://makeup.allwomenstalk.com/7-tips-for-streamlining-your-makeup-collection/)
+- [7 Tips on Finding a Great Makeup Artist for Your Wedding](https://wedding.allwomenstalk.com/7-tips-on-finding-a-great-makeup-artist-for-your-wedding/)
+- [8 Tips for Fabulous Evening Makeup](https://makeup.allwomenstalk.com/tips-for-fabulous-evening-makeup/)
 
 ## Site Information
 
