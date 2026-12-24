@@ -3,7 +3,7 @@ title: "5 Christmas Songs to Play at Your Winter Wedding"
 description: "Get everyone in the holiday spirit at your winter wedding when you play these 5 favorite Christmas songs to sing and dance along to."
 url: "https://wedding.allwomenstalk.com/5-christmas-songs-to-play-at-your-winter-wedding/"
 category: "wedding"
-last_updated: "2026-12-22"
+last_updated: "2026-12-24"
 ---
 
 # 5 Christmas Songs to Play at Your Winter Wedding
