@@ -3,7 +3,7 @@ title: "5 Cozy Winter Weddings to Heat up Your Fire!"
 description: "There is something so sweet about a winter wedding."
 url: "https://wedding.allwomenstalk.com/5-cozy-winter-weddings-to-heat-up-your-fire/"
 category: "wedding"
-last_updated: "2026-12-22"
+last_updated: "2026-12-24"
 ---
 
 # 5 Cozy Winter Weddings to Heat up Your Fire!
