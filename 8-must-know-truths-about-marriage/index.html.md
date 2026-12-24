@@ -1,12 +1,12 @@
 ---
-title: "8 Must Know Truths about Marriage ..."
-description: "You Will Compromise; You Will Get Disappointed; You Will Not Have Sex as Often as You Thought; You Will Get Bored"
+title: "8 Must Know Truths about Marriage"
+description: "Most young people get married with stars in their eyes. They believe they have found their soul mates and now they will live happily ever after."
 url: "https://wedding.allwomenstalk.com/8-must-know-truths-about-marriage/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 8 Must Know Truths about Marriage ...
+# 8 Must Know Truths about Marriage
 
 Most young people get married with stars in their eyes. They believe they have found their soul mates and now they will live happily ever after. Unfortunately they are in for a rude shock. Marriage is not all fun and games and here are 8 must know truths about it.
 
@@ -44,22 +44,20 @@ Finally if things are turning out to be too much to handle, there is no harm in 
 
 A wedding is about decadent decorations, indulgent food, merriment, fun and laughter. A marriage is very different. It’s about commitment, compromise and hard work. Making sure you go into it with your eyes wide open is the first step to a long and happy marriage.
 
-Top image source: [media.onsugar.com](https://web.archive.org/web/http://media.onsugar.com/files/2010/10/42/5/301/3019466/232ff5aa3c1b6c45_93491261.preview.jpg)
-
 ## Related Posts
 
-- [lifestyle merge](https://love.allwomenstalk.com/relationship-tips-ways-to-merge-your-lifestyles-in-a-relationship/)
-- [Marriage Does Not Always Equate to Romance...](https://celebs.allwomenstalk.com/marriage-does-not-always-equate-to-romance/)
-- [bff relationship](https://lifestyle.allwomenstalk.com/7-relationship-tips-for-your-bffs/)
-- [7 Daily Relationship Tips for Your Mom ...](https://lifestyle.allwomenstalk.com/daily-relationship-tips-for-your-mom/)
-- [8 Things Celebs Can Teach You about Dating ...](https://celebs.allwomenstalk.com/things-celebs-can-teach-you-about-dating/)
-- [talking stages in a relationship](https://love.allwomenstalk.com/basic-stages-of-a-relationship/)
-- [7 Outdated Relationship Rules Not to Follow ...](https://love.allwomenstalk.com/outdated-relationship-rules-not-to-follow/)
+- [8 Things Celebs Can Teach You about Dating](https://celebs.allwomenstalk.com/things-celebs-can-teach-you-about-dating/)
+- [Marriage Does Not Always Equate to Romance](https://celebs.allwomenstalk.com/marriage-does-not-always-equate-to-romance/)
 - [how to work through relationship issues](https://lifestyle.allwomenstalk.com/classic-relationship-issues-and-ways-to-overcome-them/)
-- [8 Common Relationship Fights to Avoid ...](https://love.allwomenstalk.com/common-relationship-fights-to-avoid/)
-- [7 Ways to Survive the Holiday Stress as a Couple ....](https://love.allwomenstalk.com/ways-to-survive-the-holiday-stress-as-a-couple/)
-- [9 Secrets to a Long Marriage ...](https://love.allwomenstalk.com/secrets-to-a-long-marriage/)
-- [8 Tricks to a Great Marriage ...](https://allwomenstalk.com/8-tricks-to-a-great-marriage/)
+- [bff relationship](https://lifestyle.allwomenstalk.com/7-relationship-tips-for-your-bffs/)
+- [7 Daily Relationship Tips for Your Mom](https://lifestyle.allwomenstalk.com/daily-relationship-tips-for-your-mom/)
+- [8 Common Relationship Fights to Avoid](https://love.allwomenstalk.com/common-relationship-fights-to-avoid/)
+- [talking stages in a relationship](https://love.allwomenstalk.com/basic-stages-of-a-relationship/)
+- [7 Outdated Relationship Rules Not to Follow](https://love.allwomenstalk.com/outdated-relationship-rules-not-to-follow/)
+- [7 Ways to Survive the Holiday Stress as a Couple](https://love.allwomenstalk.com/ways-to-survive-the-holiday-stress-as-a-couple/)
+- [lifestyle merge](https://love.allwomenstalk.com/relationship-tips-ways-to-merge-your-lifestyles-in-a-relationship/)
+- [9 Secrets to a Long Marriage](https://love.allwomenstalk.com/secrets-to-a-long-marriage/)
+- [8 Tricks to a Great Marriage](https://allwomenstalk.com/8-tricks-to-a-great-marriage/)
 
 ## Site Information
 
