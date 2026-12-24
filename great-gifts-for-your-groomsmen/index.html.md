@@ -3,7 +3,7 @@ title: "4 Great Gifts for Your Groomsmen"
 description: "We're always thinking about the perfect gifts for the bridesmaids, but we can't forget that the groomsmen are just as important."
 url: "https://wedding.allwomenstalk.com/great-gifts-for-your-groomsmen/"
 category: "wedding"
-last_updated: "2026-12-22"
+last_updated: "2026-12-24"
 ---
 
 # 4 Great Gifts for Your Groomsmen
