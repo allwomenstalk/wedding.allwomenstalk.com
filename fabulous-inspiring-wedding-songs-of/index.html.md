@@ -1,12 +1,12 @@
 ---
-title: "9 Fabulous & Inspiring Wedding Songs of 2011 ..."
-description: "Marry Me by Train; Marry You by Bruno Mars; Rhythm of Love by Plain White T's; Love Story by Taylor Swift; Mine by Taylor Swift"
+title: "9 Fabulous & Inspiring Wedding Songs of 2011"
+description: "Wedding Songs for 2011 are here! If you are looking for your perfect wedding song but haven't been able to find it yet, don't worry!"
 url: "https://wedding.allwomenstalk.com/fabulous-inspiring-wedding-songs-of/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 9 Fabulous & Inspiring Wedding Songs of 2011 ...
+# 9 Fabulous & Inspiring Wedding Songs of 2011
 
 Wedding Songs for 2011 are here! If you are looking for your perfect wedding song but haven't been able to find it yet, don't worry! I've got the top 9 wedding songs of 2011 that will blow your mind a bit. I know that when I get married – there are a few wedding songs of 2011 that will be played at my wedding – no matter when it is!
 
@@ -48,22 +48,20 @@ Not all wedding songs of 2011 have to be extremely poppy and fun, there are song
 
 So there you have it brides! Those are my top 9 inspiring wedding songs of 2011, that should definitely show up in any reception. For me, The Script, Taylor Swift and Bruno Mars steal the cake every time. What about you? What wedding songs of 2011 are your favorite?
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/15746882)
-
 ## Related Posts
 
-- [katy perry tracklist](https://lifestyle.allwomenstalk.com/katy-perry-songs-i-love/)
-- [the best movie songs](https://movies.allwomenstalk.com/incredibly-moving-movie-theme-songs/)
 - [upbeat work music](https://weightloss.allwomenstalk.com/upbeat-songs-to-work-out-to/)
-- [songs to blast](https://lifestyle.allwomenstalk.com/songs-to-blast-while-in-the-car/)
-- [songs that get stuck in your head](https://lifestyle.allwomenstalk.com/top-songs-that-get-stuck-in-your-head/)
-- [Exercise Music: 9 New Workout Songs to Boost Your ...](https://health.allwomenstalk.com/exercise-music-new-workout-songs-to-boost-your-energy/)
-- [9 Musicals I Never Tire of ...](https://movies.allwomenstalk.com/musicals-i-never-tire-of/)
+- [9 Musicals I Never Tire of](https://movies.allwomenstalk.com/musicals-i-never-tire-of/)
+- [the best movie songs](https://movies.allwomenstalk.com/incredibly-moving-movie-theme-songs/)
 - [i like some of the gaga songs](https://celebs.allwomenstalk.com/favourite-lady-gaga-songs/)
-- [happy songs to start the day](https://lifestyle.allwomenstalk.com/best-songs-to-make-your-day-better/)
 - [music plants like](https://gardening.allwomenstalk.com/5-songs-your-plants-will-like/)
-- [5 Celebrity Weddings of Spring 2011 ...](https://wedding.allwomenstalk.com/celebrity-weddings-of-spring/)
-- [7 Celebrity Weddings to Watch for in 2011 ...](https://celebs.allwomenstalk.com/celebrity-weddings-to-watch-for-in/)
+- [Exercise Music: 9 New Workout Songs to Boost Your Energy](https://health.allwomenstalk.com/exercise-music-new-workout-songs-to-boost-your-energy/)
+- [songs to blast](https://lifestyle.allwomenstalk.com/songs-to-blast-while-in-the-car/)
+- [katy perry tracklist](https://lifestyle.allwomenstalk.com/katy-perry-songs-i-love/)
+- [happy songs to start the day](https://lifestyle.allwomenstalk.com/best-songs-to-make-your-day-better/)
+- [songs that get stuck in your head](https://lifestyle.allwomenstalk.com/top-songs-that-get-stuck-in-your-head/)
+- [5 Celebrity Weddings of Spring 2011](https://wedding.allwomenstalk.com/celebrity-weddings-of-spring/)
+- [7 Celebrity Weddings to Watch for in 2011](https://celebs.allwomenstalk.com/celebrity-weddings-to-watch-for-in/)
 
 ## Site Information
 
