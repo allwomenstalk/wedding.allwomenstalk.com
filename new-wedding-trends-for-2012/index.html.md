@@ -1,12 +1,12 @@
 ---
-title: "9 New and Exquisitely Stylish Wedding Trends for 2012 ..."
-description: "Outdoor Venues; Good Night Station; Faux Flower Décor; Full-Scale Themes; Dessert Tables"
+title: "9 New and Exquisitely Stylish Wedding Trends for 2012"
+description: "Wedding Trends can be really hard to follow."
 url: "https://wedding.allwomenstalk.com/new-wedding-trends-for-2012/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 9 New and Exquisitely Stylish Wedding Trends for 2012 ...
+# 9 New and Exquisitely Stylish Wedding Trends for 2012
 
 Wedding Trends can be really hard to follow. If you're a blushing bride and are looking for wedding trends for 2012 – you must be going crazy trying to plan! Don't worry brides, I'm the ultimate wedding planner and I got the low-down on the wedding trends for 2012 – just stay tuned below!
 
@@ -48,22 +48,20 @@ I've seen cake pops everywhere! I swear – even Starbucks sells these things no
 
 I know it's tough to keep up with the wedding trends each year but you don't have to follow every trend you see. Not a huge sweets person? Nix the candy station! It's all about you and your fiance – so make it your own! What other wedding trends have you guys seen lately? I'm dying to know!!
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/16901713)
-
 ## Related Posts
 
-- [hair trends 2011](https://hair.allwomenstalk.com/hair-trends-for-the-fall/)
-- [site:fashion.allwomenstalk.com](https://fashion.allwomenstalk.com/affordable-spring-trends/)
-- [Fall Fashion Trends ...](https://allwomenstalk.com/fall-fashion-trends/)
-- [7 New and Hot Makeup Trends to Follow ...](https://makeup.allwomenstalk.com/new-and-hot-makeup-trends-to-follow/)
-- [food trends 2012](https://food.allwomenstalk.com/food-trends-that-will-feature-big-in/)
 - [2011 wedding trends](https://wedding.allwomenstalk.com/hot-color-palette-trends-for-your-wedding/)
-- [5 Flowers for 2011 ...](https://gardening.allwomenstalk.com/flowers-for/)
-- [fashion of 2007](https://allwomenstalk.com/fashion-trends-nersels-designer-trendy-gold-jewelry/)
-- [8 Essential Jewelry Fashions for 2012 ...](https://jewelry.allwomenstalk.com/essential-jewelry-fashions-for/)
 - [trends of 2012](https://fashion.allwomenstalk.com/must-do-trends-for/)
-- [5 Celebrity Weddings of Spring 2011 ...](https://wedding.allwomenstalk.com/celebrity-weddings-of-spring/)
-- [9 Fabulous & Inspiring Wedding Songs of 2011 ...](https://wedding.allwomenstalk.com/fabulous-inspiring-wedding-songs-of/)
+- [site:fashion.allwomenstalk.com](https://fashion.allwomenstalk.com/affordable-spring-trends/)
+- [7 New and Hot Makeup Trends to Follow](https://makeup.allwomenstalk.com/new-and-hot-makeup-trends-to-follow/)
+- [5 Flowers for 2011](https://gardening.allwomenstalk.com/flowers-for/)
+- [food trends 2012](https://food.allwomenstalk.com/food-trends-that-will-feature-big-in/)
+- [hair trends 2011](https://hair.allwomenstalk.com/hair-trends-for-the-fall/)
+- [8 Essential Jewelry Fashions for 2012](https://jewelry.allwomenstalk.com/essential-jewelry-fashions-for/)
+- [Fall Fashion Trends](https://allwomenstalk.com/fall-fashion-trends/)
+- [fashion of 2007](https://allwomenstalk.com/fashion-trends-nersels-designer-trendy-gold-jewelry/)
+- [5 Celebrity Weddings of Spring 2011](https://wedding.allwomenstalk.com/celebrity-weddings-of-spring/)
+- [9 Fabulous & Inspiring Wedding Songs of 2011](https://wedding.allwomenstalk.com/fabulous-inspiring-wedding-songs-of/)
 
 ## Site Information
 
