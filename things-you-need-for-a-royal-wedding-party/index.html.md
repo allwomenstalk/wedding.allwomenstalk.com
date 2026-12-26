@@ -1,12 +1,12 @@
 ---
-title: "5 Things You Need for a Royal Wedding Party ..."
-description: "Royal Food...; Don't Be Late for Tea...; British Decorations...; Jam and Scones...; Fancy Feathers..."
+title: "5 Things You Need for a Royal Wedding Party"
+description: "Tomorrow is the big day and what better way to celebrate the Royal Wedding than hosting your own viewing party!"
 url: "https://wedding.allwomenstalk.com/things-you-need-for-a-royal-wedding-party/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2022-07-19"
 ---
 
-# 5 Things You Need for a Royal Wedding Party ...
+# 5 Things You Need for a Royal Wedding Party
 
 Tomorrow is the big day and what better way to celebrate the **Royal Wedding** than hosting your own viewing party! Maybe you won't be up at 4am to watch [Kate Middleton](https://wedding.allwomenstalk.com/7-designer-bridal-gown-sketches-for-kate-middleton/)and [Prince William's](https://wedding.allwomenstalk.com/4-ways-to-be-inspired-by-the-royal-wedding/)big day, but you can DVR it and invite your friends over for a party even the Queen would love....
 
@@ -54,18 +54,18 @@ Follow the trends of [Kate Middleton](https://wedding.allwomenstalk.com/4-bridal
 
 ## Related Posts
 
+- [outdoor wedding tips](https://wedding.allwomenstalk.com/tips-for-planning-a-garden-wedding/)
+- [non white bridal dresses](https://wedding.allwomenstalk.com/colors-to-wear-if-youre-not-the-bride/)
 - [wedding colors in october](https://wedding.allwomenstalk.com/perfect-combinations-for-fall-wedding-colors/)
 - [2012 wedding dresses](https://wedding.allwomenstalk.com/wedding-trend-preview/)
-- [black and white wedding theme](https://wedding.allwomenstalk.com/7-theme-wedding-ideas-that-rock/)
-- [6 Ways to Color a Star Spangled Wedding ...](https://wedding.allwomenstalk.com/ways-to-color-a-star-spangled-wedding/)
-- [outdoor wedding tips](https://wedding.allwomenstalk.com/tips-for-planning-a-garden-wedding/)
-- [berries in flower bouquet](https://wedding.allwomenstalk.com/5-beautiful-wedding-bouquets-filled-with-berries/)
 - [dresses for 8 year olds weddings](https://wedding.allwomenstalk.com/8-things-people-hate-about-weddings/)
-- [non white bridal dresses](https://wedding.allwomenstalk.com/colors-to-wear-if-youre-not-the-bride/)
 - [where to register for a wedding](https://wedding.allwomenstalk.com/6-places-to-register-your-wedding/)
+- [black and white wedding theme](https://wedding.allwomenstalk.com/7-theme-wedding-ideas-that-rock/)
+- [berries in flower bouquet](https://wedding.allwomenstalk.com/5-beautiful-wedding-bouquets-filled-with-berries/)
 - [rainbow wedding ideas](https://wedding.allwomenstalk.com/ways-to-color-your-rainbow-themed-wedding/)
-- [5 Unique Things for Your Bridesmaids to Carry ...](https://wedding.allwomenstalk.com/5-unique-things-for-your-bridesmaids-to-carry/)
-- [8 Tips on Having the Perfect Wedding ...](https://wedding.allwomenstalk.com/8-tips-on-having-the-perfect-wedding/)
+- [6 Ways to Color a Star Spangled Wedding](https://wedding.allwomenstalk.com/ways-to-color-a-star-spangled-wedding/)
+- [5 Unique Things for Your Bridesmaids to Carry](https://wedding.allwomenstalk.com/5-unique-things-for-your-bridesmaids-to-carry/)
+- [8 Tips on Having the Perfect Wedding](https://wedding.allwomenstalk.com/8-tips-on-having-the-perfect-wedding/)
 
 ## Site Information
 

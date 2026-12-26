@@ -1,12 +1,12 @@
 ---
-title: "7 Things to Consider when Picking a Wedding Venue ..."
-description: "Location, Location, Location; How Much Bang for Your Buck?; The Size of the Venue; Ceremony Vs. Reception; How's about Those Hidden Fees?"
+title: "7 Things to Consider when Picking a Wedding Venue"
+description: "I'm pleased to say that Heather and I have decided where to get married, but let me tell you, picking a wedding venue is tough!"
 url: "https://wedding.allwomenstalk.com/things-to-consider-when-picking-a-wedding-venue/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Things to Consider when Picking a Wedding Venue ...
+# 7 Things to Consider when Picking a Wedding Venue
 
 I'm pleased to say that Heather and I have decided where to get married, but let me tell you, picking a wedding venue is tough! There are so many things to consider, from what you and your partner want out of your venue, to the things that are offered, the price, the location in terms of beauty, the location in terms of proximity – whew! If you're planning your wedding and you're having some trouble picking a wedding venue, hopefully these tips will help you put the most important things into perspective!
 
@@ -42,18 +42,18 @@ Heather and I really lucked out as we were picking a wedding venue. We were both
 
 ## Related Posts
 
-- [wedding weekend activities](https://wedding.allwomenstalk.com/wedding-weekend-events-that-will-make-the-fun-last/)
-- [the monument seating chart](https://wedding.allwomenstalk.com/helpful-tips-on-how-to-make-a-seating-chart-for-your-wedding/)
-- [@amazing.maiid](https://wedding.allwomenstalk.com/great-ways-to-be-an-amazing-maid-of-honor/)
+- [7 Super Fabulous Wedding Blogs That You Will Fall in Love with](https://wedding.allwomenstalk.com/super-fabulous-wedding-blogs-that-you-will-fall-in-love-with/)
 - [how to write a good toast](https://wedding.allwomenstalk.com/amazing-tips-for-writing-a-wedding-toast/)
-- [city hall wedding ideas](https://wedding.allwomenstalk.com/magnificent-ideas-for-a-city-hall-wedding/)
-- [7 Super Fabulous Wedding Blogs That You Will Fall ...](https://wedding.allwomenstalk.com/super-fabulous-wedding-blogs-that-you-will-fall-in-love-with/)
-- [9 Ways to Avoid Post-wedding Blues ...](https://wedding.allwomenstalk.com/ways-to-avoid-post-wedding-blues/)
+- [wedding weekend activities](https://wedding.allwomenstalk.com/wedding-weekend-events-that-will-make-the-fun-last/)
 - [reasons to elope](https://wedding.allwomenstalk.com/best-reasons-to-elope/)
-- [7 Great Reasons to Plan a Destination Wedding ...](https://wedding.allwomenstalk.com/great-reasons-to-plan-a-destination-wedding/)
 - [things to think about when planning a wedding](https://wedding.allwomenstalk.com/things-to-think-about-before-planning-a-wedding/)
-- [8 Ideas on How to Make Your Wedding a Memorable Ev...](https://wedding.allwomenstalk.com/8-ideas-on-how-to-make-your-wedding-a-memorable-event/)
-- [7 Things to Think about when Choosing Your Wedding...](https://wedding.allwomenstalk.com/7-things-to-think-about-when-choosing-your-wedding-photographer/)
+- [city hall wedding ideas](https://wedding.allwomenstalk.com/magnificent-ideas-for-a-city-hall-wedding/)
+- [the monument seating chart](https://wedding.allwomenstalk.com/helpful-tips-on-how-to-make-a-seating-chart-for-your-wedding/)
+- [7 Great Reasons to Plan a Destination Wedding](https://wedding.allwomenstalk.com/great-reasons-to-plan-a-destination-wedding/)
+- [@amazing.maiid](https://wedding.allwomenstalk.com/great-ways-to-be-an-amazing-maid-of-honor/)
+- [9 Ways to Avoid Post-wedding Blues](https://wedding.allwomenstalk.com/ways-to-avoid-post-wedding-blues/)
+- [8 Ideas on How to Make Your Wedding a Memorable Event](https://wedding.allwomenstalk.com/8-ideas-on-how-to-make-your-wedding-a-memorable-event/)
+- [7 Things to Think about when Choosing Your Wedding Photographer](https://wedding.allwomenstalk.com/7-things-to-think-about-when-choosing-your-wedding-photographer/)
 
 ## Site Information
 

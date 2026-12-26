@@ -1,12 +1,12 @@
 ---
-title: "7 Interesting Non-Cake Wedding Cake Ideas ..."
-description: "Rice Krispie Treat Wedding Cake...; Welsh Cakes...; Homemade Pie...; Macaron Tower...; Donut Stand..."
+title: "7 Interesting Non-Cake Wedding Cake Ideas"
+description: "Who doesn't love cake, right?"
 url: "https://wedding.allwomenstalk.com/interesting-non-cake-wedding-cake-ideas/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 7 Interesting Non\-Cake Wedding Cake Ideas ...
+# 7 Interesting Non\-Cake Wedding Cake Ideas
 
 Who doesn't love cake, right? However, today I have something other than wedding cake for you, I have interesting tasty treats that I think you will love just has much! If you are looking for something fun, quirky, and unique for your sweets table that will catch everyone's eye think outside the box when it's time to pick a wedding cake. Take a look at these 7 Interesting Non-Cake Wedding Cake Ideas and tell us which one you love the most...
 
@@ -66,18 +66,18 @@ Whether you want to replace your wedding cake with these non-cake alternatives o
 
 ## Related Posts
 
-- [chevron maxi dress](https://wedding.allwomenstalk.com/chic-ideas-for-a-chevron-themed-wedding/)
-- [feather invitation](https://wedding.allwomenstalk.com/clever-ideas-for-your-feather-themed-wedding/)
 - [black and green wedding cake](https://wedding.allwomenstalk.com/ways-to-plan-a-mint-green-wedding/)
+- [chevron maxi dress](https://wedding.allwomenstalk.com/chic-ideas-for-a-chevron-themed-wedding/)
 - [parties after weddings](https://wedding.allwomenstalk.com/fun-wedding-after-party-ideas/)
-- [bohemian theme wedding](https://wedding.allwomenstalk.com/bohemian-chic-wedding-ideas/)
 - [big marriage](https://wedding.allwomenstalk.com/reasons-to-have-a-big-wedding/)
-- [writing your own wedding vows](https://wedding.allwomenstalk.com/tips-for-writing-your-own-wedding-vows/)
-- [wedding ideas christmas](https://wedding.allwomenstalk.com/charming-ideas-for-a-christmas-wedding/)
+- [bohemian theme wedding](https://wedding.allwomenstalk.com/bohemian-chic-wedding-ideas/)
 - [how to deny a wedding invitation](https://wedding.allwomenstalk.com/ways-to-decline-a-wedding-invitation/)
 - [2010 wedding songs](https://wedding.allwomenstalk.com/of-the-best-classic-wedding-songs/)
-- [7 Amazing Wedding Cake Designs ...](https://baking.allwomenstalk.com/7-amazing-wedding-cake-designs/)
-- [5 Awesome Cakes Your Groom Will Love ...](https://wedding.allwomenstalk.com/5-awesome-cakes-your-groom-will-love/)
+- [wedding ideas christmas](https://wedding.allwomenstalk.com/charming-ideas-for-a-christmas-wedding/)
+- [writing your own wedding vows](https://wedding.allwomenstalk.com/tips-for-writing-your-own-wedding-vows/)
+- [feather invitation](https://wedding.allwomenstalk.com/clever-ideas-for-your-feather-themed-wedding/)
+- [7 Amazing Wedding Cake Designs](https://baking.allwomenstalk.com/7-amazing-wedding-cake-designs/)
+- [5 Awesome Cakes Your Groom Will Love](https://wedding.allwomenstalk.com/5-awesome-cakes-your-groom-will-love/)
 
 ## Site Information
 

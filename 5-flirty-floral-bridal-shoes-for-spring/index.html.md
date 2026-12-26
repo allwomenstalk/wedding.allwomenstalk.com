@@ -1,9 +1,9 @@
 ---
 title: "5 Flirty Floral Bridal Shoes for Spring!"
-description: "Red Hot...; Adorable Flat...; Flirty Flower...; Snake Skinned...; Floral All over..."
+description: "Right now I'm obsessed with** floral print** for weddings and today being Tuesday ShoesDay I'm in love with all shoes with floral print!"
 url: "https://wedding.allwomenstalk.com/5-flirty-floral-bridal-shoes-for-spring/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2026-11-13"
 ---
 
 # 5 Flirty Floral Bridal Shoes for Spring!
@@ -57,17 +57,17 @@ This is a must **floral print heel** whether your a **bride** or just a girl loo
 
 ## Related Posts
 
-- [4 Wedding Shoes to Fit Your Mood ...](https://wedding.allwomenstalk.com/4-wedding-shoes-to-fit-your-mood/)
-- [stylo smoky amour](https://shoes.allwomenstalk.com/10-shoes-i-love-but-probably-couldnt-wear/)
-- [weeding boots](https://wedding.allwomenstalk.com/4-stylish-boots-for-your-wedding-day-shoe/)
-- [bridal wedge heels](https://wedding.allwomenstalk.com/5-wedge-shoes-to-strut-your-bridal-stuff-in/)
-- [bow detail shoes](https://shoes.allwomenstalk.com/7-bow-detail-shoes/)
-- [wedding night cd](https://wedding.allwomenstalk.com/5-hot-pairs-of-shoes-to-spark-up-your-wedding-night/)
-- [8 Peep-Toe Pumps ...](https://shoes.allwomenstalk.com/8-peep-toe-pumps/)
-- [espadrilles tennis shoes](https://shoes.allwomenstalk.com/7-pretty-espadrilles/)
 - [kate middleton bridal shoes](https://wedding.allwomenstalk.com/beautiful-bridal-shoes-for-kate-middleton/)
+- [4 Wedding Shoes to Fit Your Mood](https://wedding.allwomenstalk.com/4-wedding-shoes-to-fit-your-mood/)
 - [prettiest wedding shoes](https://wedding.allwomenstalk.com/8-fab-shoes-to-get-married-in/)
-- [4 Chic Heels That Will Ruffle Your Wedding Feather...](https://wedding.allwomenstalk.com/4-chic-heels-that-will-ruffle-your-wedding-feathers/)
+- [weeding boots](https://wedding.allwomenstalk.com/4-stylish-boots-for-your-wedding-day-shoe/)
+- [wedding night cd](https://wedding.allwomenstalk.com/5-hot-pairs-of-shoes-to-spark-up-your-wedding-night/)
+- [bridal wedge heels](https://wedding.allwomenstalk.com/5-wedge-shoes-to-strut-your-bridal-stuff-in/)
+- [8 Peep-Toe Pumps](https://shoes.allwomenstalk.com/8-peep-toe-pumps/)
+- [espadrilles tennis shoes](https://shoes.allwomenstalk.com/7-pretty-espadrilles/)
+- [stylo smoky amour](https://shoes.allwomenstalk.com/10-shoes-i-love-but-probably-couldnt-wear/)
+- [bow detail shoes](https://shoes.allwomenstalk.com/7-bow-detail-shoes/)
+- [4 Chic Heels That Will Ruffle Your Wedding Feathers](https://wedding.allwomenstalk.com/4-chic-heels-that-will-ruffle-your-wedding-feathers/)
 - [4 Unique Wedding Shoes You'll Dream about!](https://wedding.allwomenstalk.com/4-unique-wedding-shoes-youll-dream-about/)
 
 ## Site Information

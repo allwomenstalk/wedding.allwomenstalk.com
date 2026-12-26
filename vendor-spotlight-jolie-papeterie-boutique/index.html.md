@@ -1,12 +1,12 @@
 ---
-title: "Vendor Spotlight: Jolie Papeterie Boutique ..."
-description: "Sometimes you meet people in the wedding industry or in any industry and you can feel their passion for what they do and the satisfying feeling they get when…"
+title: "Vendor Spotlight: Jolie Papeterie Boutique"
+description: "Sometimes you meet people in the wedding industry or in any industry and you can feel their passion for what they do and the satisfying feeling they get…"
 url: "https://wedding.allwomenstalk.com/vendor-spotlight-jolie-papeterie-boutique/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2022-07-19"
 ---
 
-# Vendor Spotlight: Jolie Papeterie Boutique ...
+# Vendor Spotlight: Jolie Papeterie Boutique
 
 Sometimes you meet people in the **wedding industry** or in any industry and you can feel their passion for what they do and the satisfying feeling they get when their product makes other people happy. It may be by chance that you interact but when you get to know them you can't wait to share their story with everyone else. That's how I feel about Nicola and Stephane of [Jolie Papeterie Boutique](http://www.joliepapeterie.com/), who specialize in custom handmade **wedding**, corporate, and **special events** **stationery**...
 Getting to Know Jolie Papeterie Boutique...
@@ -38,18 +38,18 @@ Photo Credit: Candice Davidson from [Make a Memory Photography](https://web.arch
 
 ## Related Posts
 
-- [babies r us costumes](https://parenting.allwomenstalk.com/great-items-from-babiesrus/)
 - [butterflies release for weddings](https://wedding.allwomenstalk.com/vendor-spotlight-rice-butterflies/)
-- [Shopping Tips: 8 Adorably Charming Things You Can ...](https://money.allwomenstalk.com/shopping-tips-adorably-charming-things-you-can-buy-used/)
-- [Shopping Tips: 8 Lovely and Indispensable Things Y...](https://money.allwomenstalk.com/shopping-tips-lovely-and-indispensable-things-you-should-always-buy-new/)
-- [timati new girlfriend](https://twilight.allwomenstalk.com/5-best-video-games-with-cool-guns/)
 - [spotlight wedding garter](https://wedding.allwomenstalk.com/vendor-spotlight-vow-muse/)
-- [8 Childhood Products We Love ...](https://parenting.allwomenstalk.com/8-childhood-products-we-love/)
-- [5 Dragon Video Games to Buy ...](https://twilight.allwomenstalk.com/5-dragon-video-games-to-buy/)
+- [5 Dragon Video Games to Buy](https://twilight.allwomenstalk.com/5-dragon-video-games-to-buy/)
+- [timati new girlfriend](https://twilight.allwomenstalk.com/5-best-video-games-with-cool-guns/)
 - [wedding yard sale](https://money.allwomenstalk.com/things-you-should-buy-at-garage-yard-sales/)
+- [8 Childhood Products We Love](https://parenting.allwomenstalk.com/8-childhood-products-we-love/)
+- [Shopping Tips: 8 Adorably Charming Things You Can Buy Pre-Loved](https://money.allwomenstalk.com/shopping-tips-adorably-charming-things-you-can-buy-used/)
+- [babies r us costumes](https://parenting.allwomenstalk.com/great-items-from-babiesrus/)
+- [Shopping Tips: 8 Lovely and Indispensable Things You Should Always Buy New](https://money.allwomenstalk.com/shopping-tips-lovely-and-indispensable-things-you-should-always-buy-new/)
 - [coolest cars under 18000](https://money.allwomenstalk.com/great-cars-under-18000/)
-- [5 Handmade Wedding Items to Buy on Etsy ...](https://wedding.allwomenstalk.com/5-handmade-wedding-items-to-buy-on-etsy/)
-- [Vendor Spotlight: Wedding Stamps ...](https://wedding.allwomenstalk.com/vendor-spotlight-wedding-stamps/)
+- [5 Handmade Wedding Items to Buy on Etsy](https://wedding.allwomenstalk.com/5-handmade-wedding-items-to-buy-on-etsy/)
+- [Vendor Spotlight: Wedding Stamps](https://wedding.allwomenstalk.com/vendor-spotlight-wedding-stamps/)
 
 ## Site Information
 

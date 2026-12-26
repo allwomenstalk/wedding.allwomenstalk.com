@@ -1,9 +1,9 @@
 ---
 title: "9 Breathtaking Celebrity Weddings of 2013 We Still Think About"
-description: "Chris Kirkpatrick; Megan Hilty; Danielle Fishel; Rider Strong; Kelly Clarkson"
+description: "There were many celebrity weddings of 2013 that were more low key, as the newlyweds only shared their news after the ceremony took place."
 url: "https://wedding.allwomenstalk.com/beautiful-celebrity-weddings-of/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2026-05-25"
 ---
 
 # 9 Breathtaking Celebrity Weddings of 2013 We Still Think About
@@ -94,18 +94,18 @@ Which celebrity wedding of 2013 was your favorite? Will any of the gowns inspire
 
 ## Related Posts
 
-- [hard actors to guess](https://movies.allwomenstalk.com/actors-who-turned-down-legendary-roles/)
-- [greedy famous person](https://celebs.allwomenstalk.com/celebrities-who-embody-the-7-deadly-sins/)
-- [brittany murphy deces](https://celebs.allwomenstalk.com/of-the-most-sudden-celebrity-deaths/)
-- [british actors that do american accents](https://movies.allwomenstalk.com/british-actors-who-can-do-american-accents-perfectly/)
 - [celebrities that are 15](https://celebs.allwomenstalk.com/celebrities-who-are-a-lot-older-than-you-think/)
-- [historic actors](https://movies.allwomenstalk.com/celebrities-who-played-historical-figures-perfectly/)
+- [greedy famous person](https://celebs.allwomenstalk.com/celebrities-who-embody-the-7-deadly-sins/)
 - [tina fey daughter alice](https://celebs.allwomenstalk.com/celebrity-kids-who-looks-like-their-parents/)
+- [british actors that do american accents](https://movies.allwomenstalk.com/british-actors-who-can-do-american-accents-perfectly/)
+- [hard actors to guess](https://movies.allwomenstalk.com/actors-who-turned-down-legendary-roles/)
+- [hottest grey's anatomy characters](https://movies.allwomenstalk.com/hottest-guys-on-greys-anatomy-that-we-cant-help-but-love/)
+- [historic actors](https://movies.allwomenstalk.com/celebrities-who-played-historical-figures-perfectly/)
+- [brittany murphy deces](https://celebs.allwomenstalk.com/of-the-most-sudden-celebrity-deaths/)
 - [coolest celebrity tattoos](https://celebs.allwomenstalk.com/best-celebrity-tattoos-that-youre-sure-to-love/)
 - [celebs with big hair](https://celebs.allwomenstalk.com/celebrities-who-cut-their-long-hair-short/)
-- [hottest grey's anatomy characters](https://movies.allwomenstalk.com/hottest-guys-on-greys-anatomy-that-we-cant-help-but-love/)
-- [5 Celebrity Weddings of Spring 2011 ...](https://wedding.allwomenstalk.com/celebrity-weddings-of-spring/)
-- [9 Fabulous & Inspiring Wedding Songs of 2011 ...](https://wedding.allwomenstalk.com/fabulous-inspiring-wedding-songs-of/)
+- [5 Celebrity Weddings of Spring 2011](https://wedding.allwomenstalk.com/celebrity-weddings-of-spring/)
+- [9 Fabulous & Inspiring Wedding Songs of 2011](https://wedding.allwomenstalk.com/fabulous-inspiring-wedding-songs-of/)
 
 ## Site Information
 

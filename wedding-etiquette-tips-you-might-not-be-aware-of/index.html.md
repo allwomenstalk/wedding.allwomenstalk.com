@@ -1,12 +1,12 @@
 ---
-title: "10 Wedding Etiquette Tips You Might Not Be Aware of ..."
-description: "Who Pays for What?; Tasks for the Mother of the Groom; Responsibilities of the Maid of Honor; The save the Date Etiquette; Groom's Cake"
+title: "10 Wedding Etiquette Tips You Might Not Be Aware of"
+description: "Wedding Etiquette is not something that a whole lot of people truly pay attention to."
 url: "https://wedding.allwomenstalk.com/wedding-etiquette-tips-you-might-not-be-aware-of/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2022-07-19"
 ---
 
-# 10 Wedding Etiquette Tips You Might Not Be Aware of ...
+# 10 Wedding Etiquette Tips You Might Not Be Aware of
 
 Wedding Etiquette is not something that a whole lot of people truly pay attention to. Yeah, there are a lot of different variations of wedding etiquette out there but do you know who pays for what, who is supposed to throw what shower? After you read the list I have compiled below, I promise that you'll know all about the top 10 wedding etiquette rules that most people overlook!
 
@@ -58,16 +58,16 @@ Top Photo Credit: [data.whicdn.com](http://data.whicdn.com/images/14084016/uniqu
 
 - [winter wedding invitations cheap](https://wedding.allwomenstalk.com/amazingly-unique-ideas-for-winter-wedding-invitations/)
 - [elizabeth taylor on marriage](https://wedding.allwomenstalk.com/8-weddings-and-one-bride-a-tribute-to-elizabeth-taylor/)
-- [unique centerpieces](https://wedding.allwomenstalk.com/5-unique-vases-for-your-wedding-centerpieces/)
-- [pittsburgh steelers cake](https://wedding.allwomenstalk.com/5-awesome-cakes-your-groom-will-love/)
-- [Real Wedding: Tears Full of Happiness ...](https://wedding.allwomenstalk.com/real-wedding-tears-full-of-happiness/)
-- [4 Amazing Wedding Shots You Need to See!](https://wedding.allwomenstalk.com/4-amazing-wedding-shots-you-need-to-see/)
 - [colonial baptist church wintersville ohio](https://wedding.allwomenstalk.com/real-wedding-military-love-in-pittsburgh/)
 - [wedding catastrophe](https://wedding.allwomenstalk.com/8-potential-wedding-disasters/)
 - [do grooms have to wear a boutonniere](https://wedding.allwomenstalk.com/5-boutonnieres-for-your-groom-to-proudly-wear/)
+- [4 Amazing Wedding Shots You Need to See!](https://wedding.allwomenstalk.com/4-amazing-wedding-shots-you-need-to-see/)
+- [Real Wedding: Tears Full of Happiness](https://wedding.allwomenstalk.com/real-wedding-tears-full-of-happiness/)
 - [found lining a wedding aisle](https://wedding.allwomenstalk.com/6-creative-styles-for-your-wedding-aisle/)
-- [7 Travel Tips You Should Know ...](https://travel.allwomenstalk.com/travel-tips-you-should-know/)
-- [10 Style Tips on What to Wear to a Wedding ...](https://wedding.allwomenstalk.com/style-tips-on-what-to-wear-to-a-wedding/)
+- [pittsburgh steelers cake](https://wedding.allwomenstalk.com/5-awesome-cakes-your-groom-will-love/)
+- [unique centerpieces](https://wedding.allwomenstalk.com/5-unique-vases-for-your-wedding-centerpieces/)
+- [7 Travel Tips You Should Know](https://travel.allwomenstalk.com/travel-tips-you-should-know/)
+- [10 Style Tips on What to Wear to a Wedding](https://wedding.allwomenstalk.com/style-tips-on-what-to-wear-to-a-wedding/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Giveaway Contest Winner: Personalized Sand Writing Photo ..."
-description: "I really love exploring the different items on Etsy , you never know what unique and creative pieces you're going to come across. What makes it even more…"
+title: "Giveaway Contest Winner: Personalized Sand Writing Photo"
+description: "I really love exploring the different items on Etsy , you never know what unique and creative pieces you're going to come across."
 url: "https://wedding.allwomenstalk.com/giveaway-contest-personalized-sand-writing-photo/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# Giveaway Contest Winner: Personalized Sand Writing Photo ...
+# Giveaway Contest Winner: Personalized Sand Writing Photo
 
 I really love exploring the different items on [Etsy](https://goo.gl/5QvDhz), you never know what unique and creative pieces you're going to come across. What makes it even more exciting is when I can share these treasures with our readers and not only for a giveaway, but with a little insight of the people behind the shops. Today we have a wonderful **giveaway** contest from Sam Pierce's Etsy shop called [Igumas](http://www.etsy.com?ref=allwomenstalk.com), a **personalized sand writing** **photography** shop....
 Getting to Know More About Sam's Sand Writing...
@@ -35,18 +35,18 @@ Are you planning a **wedding**, hoping to propose soon, or looking for a great *
 
 ## Related Posts
 
-- [Worthy Clicks ...](https://allwomenstalk.com/worthy-clicks-10/)
-- [Organizing Your Photos](https://gadgets.allwomenstalk.com/organizing-your-photos/)
-- [sister pictures ideas](https://allwomenstalk.com/8-great-ideas-for-a-photo-shoot-with-your-sisters/)
-- [ben heines](https://allwomenstalk.com/8-photographers-that-will-blow-you-away/)
 - [twilight movie image](https://twilight.allwomenstalk.com/5-cool-twilight-pictures-of-edward-on-flicker-com/)
-- [zedo skincare](https://allwomenstalk.com/worthy-clicks-8/)
 - [cute family pictures ideas](https://parenting.allwomenstalk.com/cute-ideas-for-family-portraits/)
-- [81 Photos of Stand up to Cancer ...](https://celebs.allwomenstalk.com/stand-up-to-cancer/)
-- [stephen bobb photography](https://allwomenstalk.com/love-life-and-free-photography/)
+- [81 Photos of Stand up to Cancer](https://celebs.allwomenstalk.com/stand-up-to-cancer/)
 - [nikon coolpix s1100pj price](https://lifestyle.allwomenstalk.com/cameras-to-love/)
-- [Giveaway Winner: the Lucky Elephant Bridal Bracele...](https://wedding.allwomenstalk.com/giveaway-winner-the-lucky-elephant-bridal-bracelet/)
-- [Giveaway Closed: Signs by Andrea ...](https://wedding.allwomenstalk.com/giveaway-signs-by-andrea/)
+- [Worthy Clicks](https://allwomenstalk.com/worthy-clicks-10/)
+- [zedo skincare](https://allwomenstalk.com/worthy-clicks-8/)
+- [Organizing Your Photos](https://gadgets.allwomenstalk.com/organizing-your-photos/)
+- [stephen bobb photography](https://allwomenstalk.com/love-life-and-free-photography/)
+- [ben heines](https://allwomenstalk.com/8-photographers-that-will-blow-you-away/)
+- [sister pictures ideas](https://allwomenstalk.com/8-great-ideas-for-a-photo-shoot-with-your-sisters/)
+- [Giveaway Winner: the Lucky Elephant Bridal Bracelet](https://wedding.allwomenstalk.com/giveaway-winner-the-lucky-elephant-bridal-bracelet/)
+- [Giveaway Closed: Signs by Andrea](https://wedding.allwomenstalk.com/giveaway-signs-by-andrea/)
 
 ## Site Information
 

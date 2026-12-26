@@ -1,12 +1,12 @@
 ---
-title: "Vendor Spotlight: Oceanside Designs ..."
-description: "I am so excited to share with you the lovely Etsy shop, Oceanside Designs , of my sweet friend Mel who is also known as The Oceanside Bride . She recently got…"
+title: "Vendor Spotlight: Oceanside Designs"
+description: "I am so excited to share with you the lovely Etsy shop, Oceanside Designs , of my sweet friend Mel who is also known as The Oceanside Bride ."
 url: "https://wedding.allwomenstalk.com/vendor-spotlight-oceanside-designs/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# Vendor Spotlight: Oceanside Designs ...
+# Vendor Spotlight: Oceanside Designs
 
 I am so excited to share with you the lovely Etsy shop, [Oceanside Designs](http://www.etsy.com?ref=allwomenstalk.com), of my sweet friend Mel who is also known as [The Oceanside Bride](https://web.archive.org/web/http://theoceansidebride.com/). She recently got married on the beautiful beaches of Cabo San Lucas, Mexico with the help of wedding planner Jacin from [Lovely Little Details](https://www.hugedomains.com/domain_profile.cfm?d=lovelylittledetails.com)and photographers/videographers Steph & Robin of [BubbleRock Studio](https://web.archive.org/web/http://bubblerock.co.nz/) and she is now creating her own magic with her handmade coaster designs...
 Getting to know Mel of Oceanside Designs...
@@ -60,18 +60,18 @@ I am so happy and excited for Mel and want to send her a big congratulations on 
 
 ## Related Posts
 
-- [jolie girl boutique photos](https://wedding.allwomenstalk.com/vendor-spotlight-jolie-papeterie-boutique/)
-- [frog prince cake](https://wedding.allwomenstalk.com/vendor-spotlight-frg-prince-creative-cakes-cookies/)
-- [spotlight wedding garter](https://wedding.allwomenstalk.com/vendor-spotlight-vow-muse/)
-- [butterflies release for weddings](https://wedding.allwomenstalk.com/vendor-spotlight-rice-butterflies/)
-- [wedding yard sale](https://money.allwomenstalk.com/things-you-should-buy-at-garage-yard-sales/)
-- [Vendor Spotlight: the Favour Shoppe ...](https://wedding.allwomenstalk.com/vendor-spotlight-the-favour-shoppe/)
 - [most famous ferris wheels](https://travel.allwomenstalk.com/best-ferris-wheels-to-turn-your-world-upside-down/)
-- [5 Dragon Video Games to Buy ...](https://twilight.allwomenstalk.com/5-dragon-video-games-to-buy/)
-- [8 Childhood Products We Love ...](https://parenting.allwomenstalk.com/8-childhood-products-we-love/)
+- [Vendor Spotlight: the Favour Shoppe](https://wedding.allwomenstalk.com/vendor-spotlight-the-favour-shoppe/)
+- [frog prince cake](https://wedding.allwomenstalk.com/vendor-spotlight-frg-prince-creative-cakes-cookies/)
+- [jolie girl boutique photos](https://wedding.allwomenstalk.com/vendor-spotlight-jolie-papeterie-boutique/)
+- [butterflies release for weddings](https://wedding.allwomenstalk.com/vendor-spotlight-rice-butterflies/)
+- [spotlight wedding garter](https://wedding.allwomenstalk.com/vendor-spotlight-vow-muse/)
+- [5 Dragon Video Games to Buy](https://twilight.allwomenstalk.com/5-dragon-video-games-to-buy/)
 - [timati new girlfriend](https://twilight.allwomenstalk.com/5-best-video-games-with-cool-guns/)
-- [Getting to Know ETSY Shop: Vint Design ...](https://lifestyle.allwomenstalk.com/getting-to-know-etsy-shop-vint-design/)
-- [HOT Online Store Pick ...](https://allwomenstalk.com/hot-online-store-pick/)
+- [wedding yard sale](https://money.allwomenstalk.com/things-you-should-buy-at-garage-yard-sales/)
+- [8 Childhood Products We Love](https://parenting.allwomenstalk.com/8-childhood-products-we-love/)
+- [Getting to Know ETSY Shop: Vint Design](https://lifestyle.allwomenstalk.com/getting-to-know-etsy-shop-vint-design/)
+- [HOT Online Store Pick](https://allwomenstalk.com/hot-online-store-pick/)
 
 ## Site Information
 

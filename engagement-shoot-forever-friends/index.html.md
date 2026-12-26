@@ -1,12 +1,12 @@
 ---
-title: "Engagement Shoot: Forever Friends ..."
+title: "Engagement Shoot: Forever Friends"
 description: "Sometimes when you see a **couple **enjoying a night out you have to guess at what their story may be and you make things up about how long they've been…"
 url: "https://wedding.allwomenstalk.com/engagement-shoot-forever-friends/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2022-07-18"
 ---
 
-# Engagement Shoot: Forever Friends ...
+# Engagement Shoot: Forever Friends
 
 Sometimes when you see a **couple **enjoying a night out you have to guess at what their story may be and you make things up about how long they've been together and how well they really know each other. Not with this couple, not with this **love story **captured by[Frey Fotos](http://freyfotos85.blogspot.com/). When you look at Erin and Scott you can see their story in the way they look at each other; you can feel the friendship and the connection they share. A bond like theirs is one that will last forever....
 Big Green Tractor...
@@ -60,18 +60,18 @@ We can't wait to see photos from their** wedding day**, we're certain it will be
 
 ## Related Posts
 
-- [funny baby shower themes](https://parenting.allwomenstalk.com/adorable-baby-shower-themes/)
-- [8 Tear-Worthy Movie Weddings ...](https://movies.allwomenstalk.com/tear-worthy-movie-weddings/)
-- [romantic ideas for women](https://wedding.allwomenstalk.com/5-romantic-ideas-for-a-valentines-day-wedding/)
-- [single girl wedding photos](https://lifestyle.allwomenstalk.com/ways-for-the-single-girl-to-survive-a-wedding/)
-- [7 Wedding Planning Tips ...](https://love.allwomenstalk.com/wedding-planning-tips/)
 - [type of wedding themes](https://wedding.allwomenstalk.com/exotic-wedding-themes-your-guests-will-love/)
-- [late summer wedding flowers](https://gardening.allwomenstalk.com/flowers-to-use-for-summer-wedding-bouquets/)
-- [kevin and danielle jonas](https://celebs.allwomenstalk.com/25-most-expensive-celebrity-weddings/)
+- [romantic ideas for women](https://wedding.allwomenstalk.com/5-romantic-ideas-for-a-valentines-day-wedding/)
+- [8 Tear-Worthy Movie Weddings](https://movies.allwomenstalk.com/tear-worthy-movie-weddings/)
+- [funny baby shower themes](https://parenting.allwomenstalk.com/adorable-baby-shower-themes/)
 - [ginnifer goodwin beach](https://celebs.allwomenstalk.com/something-borrowed-on-the-beach/)
+- [kevin and danielle jonas](https://celebs.allwomenstalk.com/25-most-expensive-celebrity-weddings/)
+- [late summer wedding flowers](https://gardening.allwomenstalk.com/flowers-to-use-for-summer-wedding-bouquets/)
 - [bridesmaid duties](https://lifestyle.allwomenstalk.com/bridesmaid-duties-you-should-know-about/)
-- [Real Wedding: Tears Full of Happiness ...](https://wedding.allwomenstalk.com/real-wedding-tears-full-of-happiness/)
-- [Real Wedding: Playful & Romantic in Sacramento ...](https://wedding.allwomenstalk.com/real-wedding-playful-romantic-in-sacramento/)
+- [single girl wedding photos](https://lifestyle.allwomenstalk.com/ways-for-the-single-girl-to-survive-a-wedding/)
+- [7 Wedding Planning Tips](https://love.allwomenstalk.com/wedding-planning-tips/)
+- [Real Wedding: Tears Full of Happiness](https://wedding.allwomenstalk.com/real-wedding-tears-full-of-happiness/)
+- [Real Wedding: Playful & Romantic in Sacramento](https://wedding.allwomenstalk.com/real-wedding-playful-romantic-in-sacramento/)
 
 ## Site Information
 

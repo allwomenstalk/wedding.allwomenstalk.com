@@ -1,12 +1,12 @@
 ---
-title: "This Bride Was Surprised with a Flash Mob Wedding at the Mall! Watch It Happen! ..."
-description: "After being engaged for nearly five years, Christina McGinnis and Brian Green tied the knot this Christmas! They had been delaying the wedding planning…"
+title: "This Bride Was Surprised with a Flash Mob Wedding at the Mall! Watch It Happen!"
+description: "After being engaged for nearly five years, Christina McGinnis and Brian Green tied the knot this Christmas!"
 url: "https://wedding.allwomenstalk.com/this-bride-was-surprised-with-a-flash-mob-wedding-at-the-mall-watch-it-happen/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2018-10-23"
 ---
 
-# This Bride Was Surprised with a Flash Mob Wedding at the Mall! Watch It Happen! ...
+# This Bride Was Surprised with a Flash Mob Wedding at the Mall! Watch It Happen!
 
 After being engaged for nearly five years, Christina McGinnis and Brian Green tied the knot this Christmas! They had been delaying the wedding planning because it just became too stressful and expensive. "It took away the purpose and excitement of being married," Green told NBC 11 in Atlanta. "The wedding is just the ceremony. The marriage is what's important, so I just wanted to focus on the marriage." So true!
 
@@ -16,18 +16,18 @@ What'd you think about Brian and Christina's flash mob wedding?
 
 ## Related Posts
 
-- [garden wedding arches](https://wedding.allwomenstalk.com/wedding-arches-arbors-and-backdrops/)
-- [simple beach wedding ideas](https://wedding.allwomenstalk.com/a-fully-packed-ideas-book-for-a-beach-wedding/)
-- [nature themed wedding cakes](https://wedding.allwomenstalk.com/say-yes-to-these-outdoor-themed-rustic-wedding-cakes/)
-- [superhero groomsmen](https://wedding.allwomenstalk.com/an-album-of-some-of-the-funniest-wedding-photos-in-the-world-wait-till-you-see-40/)
 - [winter wedding quotes](https://wedding.allwomenstalk.com/advantages-of-a-winter-wedding/)
-- [outdoor church wedding](https://wedding.allwomenstalk.com/ideas-for-your-outdoor-wedding/)
 - [how to get in shape for a wedding](https://fitness.allwomenstalk.com/exercises-for-brides-to-be-to-whip-you-into-shape-for-wedding-day/)
 - [cringe proposal](https://funny.allwomenstalk.com/awful-marriage-proposals-that-will-make-you-cringe/)
 - [marriage in december](https://wedding.allwomenstalk.com/reasons-to-have-an-indian-wedding-in-december/)
+- [garden wedding arches](https://wedding.allwomenstalk.com/wedding-arches-arbors-and-backdrops/)
+- [outdoor church wedding](https://wedding.allwomenstalk.com/ideas-for-your-outdoor-wedding/)
 - [bye bye to bachelor life quotes](https://funny.allwomenstalk.com/adorably-silly-quotes-about-being-a-bride/)
-- [Real Wedding: Tears Full of Happiness ...](https://wedding.allwomenstalk.com/real-wedding-tears-full-of-happiness/)
-- [Engaged with a Cause: above and beyond the Wedding...](https://wedding.allwomenstalk.com/engaged-with-a-cause-above-and-beyond-the-wedding-industry/)
+- [simple beach wedding ideas](https://wedding.allwomenstalk.com/a-fully-packed-ideas-book-for-a-beach-wedding/)
+- [nature themed wedding cakes](https://wedding.allwomenstalk.com/say-yes-to-these-outdoor-themed-rustic-wedding-cakes/)
+- [superhero groomsmen](https://wedding.allwomenstalk.com/an-album-of-some-of-the-funniest-wedding-photos-in-the-world-wait-till-you-see-40/)
+- [Real Wedding: Tears Full of Happiness](https://wedding.allwomenstalk.com/real-wedding-tears-full-of-happiness/)
+- [Engaged with a Cause: above and beyond the Wedding Industry](https://wedding.allwomenstalk.com/engaged-with-a-cause-above-and-beyond-the-wedding-industry/)
 
 ## Site Information
 

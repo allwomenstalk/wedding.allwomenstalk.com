@@ -1,12 +1,12 @@
 ---
-title: "9 Tips for Putting Together Your Wedding Reception Playlist ..."
-description: "Stay True to You; And Your Partner Too; Compromise; Include Some Classics; Look for the Jams"
+title: "9 Tips for Putting Together Your Wedding Reception Playlist"
+description: "Putting together your wedding reception playlist may not seem like the most important part of your planning endeavors, but once you're finalizing the…"
 url: "https://wedding.allwomenstalk.com/tips-for-putting-together-your-wedding-reception-playlist/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# 9 Tips for Putting Together Your Wedding Reception Playlist ...
+# 9 Tips for Putting Together Your Wedding Reception Playlist
 
 Putting together your wedding reception playlist may not seem like the most important part of your planning endeavors, but once you're finalizing the reception and getting ready to sit down with your DJ, you'll start singing a different tune. See what I did there? Haaa, cleverness. But seriously, if music is an integral part of your ceremony and the following party, you'll really want to spend time on this. It's something you can discuss with your partner at random moments – while you're hanging out on the couch, over dinner, lying in bed – and it's worth doing it early. If you need some help getting started, never fear – putting together your wedding reception playlist will be ever so much easier if you consider these tips.
 
@@ -50,18 +50,18 @@ Above all else, if you and your partner are pleased with your music selection, t
 
 ## Related Posts
 
-- [choosing bridesmaids](https://wedding.allwomenstalk.com/things-to-consider-when-you-are-choosing-your-bridesmaids/)
-- [what is 40 year anniversary](https://wedding.allwomenstalk.com/special-wedding-anniversaries-and-what-to-buy/)
-- [timeless wedding band](https://wedding.allwomenstalk.com/wedding-bands-with-show-stopping-yet-timeless-style/)
 - [unique elopement ideas](https://wedding.allwomenstalk.com/unusual-places-to-elope-when-you-cant-stand-planning-a-wedding/)
-- [wedding dress shopping mistakes](https://wedding.allwomenstalk.com/common-wedding-dress-shopping-mistakes-to-stay-away-from/)
-- [wedding return gifts under 100](https://wedding.allwomenstalk.com/times-when-you-should-consider-returning-your-wedding-gifts/)
-- [wedding ben rector](https://music.allwomenstalk.com/unique-songs-to-play-on-your-wedding-day/)
-- [how to say yes to being a bridesmaid](https://wedding.allwomenstalk.com/things-you-should-know-about-being-a-bridesmaid-that-you-probably-dont/)
 - [how to pose in wedding photos](https://wedding.allwomenstalk.com/touching-poses-for-mother-daughter-wedding-photos/)
 - [wedding cliche sayings](https://wedding.allwomenstalk.com/wedding-cliches-to-consider-forgoing/)
-- [8 Ideas on How to Make Your Wedding a Memorable Ev...](https://wedding.allwomenstalk.com/8-ideas-on-how-to-make-your-wedding-a-memorable-event/)
-- [8 Tips on Having the Perfect Wedding ...](https://wedding.allwomenstalk.com/8-tips-on-having-the-perfect-wedding/)
+- [what is 40 year anniversary](https://wedding.allwomenstalk.com/special-wedding-anniversaries-and-what-to-buy/)
+- [wedding ben rector](https://music.allwomenstalk.com/unique-songs-to-play-on-your-wedding-day/)
+- [choosing bridesmaids](https://wedding.allwomenstalk.com/things-to-consider-when-you-are-choosing-your-bridesmaids/)
+- [wedding return gifts under 100](https://wedding.allwomenstalk.com/times-when-you-should-consider-returning-your-wedding-gifts/)
+- [how to say yes to being a bridesmaid](https://wedding.allwomenstalk.com/things-you-should-know-about-being-a-bridesmaid-that-you-probably-dont/)
+- [timeless wedding band](https://wedding.allwomenstalk.com/wedding-bands-with-show-stopping-yet-timeless-style/)
+- [wedding dress shopping mistakes](https://wedding.allwomenstalk.com/common-wedding-dress-shopping-mistakes-to-stay-away-from/)
+- [8 Ideas on How to Make Your Wedding a Memorable Event](https://wedding.allwomenstalk.com/8-ideas-on-how-to-make-your-wedding-a-memorable-event/)
+- [8 Tips on Having the Perfect Wedding](https://wedding.allwomenstalk.com/8-tips-on-having-the-perfect-wedding/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Important Things to Know before You Start Planning Your Wedding ..."
-description: "You Won’t Stop Talking about It; Quiet Middle Period; New Wedding Email Address; Prepare for Baby Questions; Everyone’s an Expert"
+title: "Important Things to Know before You Start Planning Your Wedding"
+description: "There are lots of things you should know before you start planning your wedding ."
 url: "https://wedding.allwomenstalk.com/things-you-should-know-before-you-start-planning-your-wedding/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Important Things to Know before You Start Planning Your Wedding ...
+# Important Things to Know before You Start Planning Your Wedding
 
 There are lots of **things you should know before you start planning your wedding**. If you are reading this blog post, then congratulations, it’s highly likely that you are engaged and looking for some wedding inspiration and advice! Once you have gotten over the excitement of the proposal, you need to get your thinking cap on and get down to business, because out of all life’s parties and celebrations, weddings can be the toughest to organise! Not only to do you have to worry about getting yourself ready for the big day, but you also need to keep in mind the people you are inviting and the overall budget. If you don’t go into it prepared, then things can get out of hand very quickly! Here are some **things you should know before you start planning your wedding**.
 
@@ -32,18 +32,18 @@ Be prepared to be bombarded with tips and advice from every single person that y
 
 ## Related Posts
 
-- [6 Ways to Be the Best Wedding Guest Ever ...](https://wedding.allwomenstalk.com/how-to-be-the-best-wedding-guest/)
-- [are save the dates really necessary](https://wedding.allwomenstalk.com/what-you-should-know-about-save-the-dates/)
-- [15 Ways to Hint You're Ready to Get Married ...](https://love.allwomenstalk.com/ways-to-hint-youre-ready-to-get-married/)
-- [Wedding Proposals in the USA ...](https://love.allwomenstalk.com/wedding-proposals-in-the-usa/)
+- [6 Ways to Be the Best Wedding Guest Ever](https://wedding.allwomenstalk.com/how-to-be-the-best-wedding-guest/)
+- [Perfect Ideas for How to Use Flowers in Your Wedding](https://wedding.allwomenstalk.com/perfect-ideas-for-how-to-use-flowers-in-your-wedding/)
+- [15 Ways to Hint You're Ready to Get Married](https://love.allwomenstalk.com/ways-to-hint-youre-ready-to-get-married/)
+- [3 Ways to Avoid Backlash when Asking for Cash Gifts for Your Wedding](https://wedding.allwomenstalk.com/ways-to-avoid-backlash-when-asking-for-cash-gifts-for-your-wedding/)
 - [questions to ask bride to be](https://wedding.allwomenstalk.com/questions-every-bride-to-be-needs-to-ask-when-booking-a-resort-wedding-venue/)
 - [how to write wedding vows](https://wedding.allwomenstalk.com/how-to-write-your-own-wedding-vows/)
-- [COVID-19 and Wedding Planning: What's a Girl to do...](https://love.allwomenstalk.com/covid-19-and-wedding-planning-whats-a-girl-to-do/)
-- [Steps You Should Consider for Protecting Your Enga...](https://allwomenstalk.com/steps-to-consider-for-protecting-your-engagement-ring/)
-- [3 Ways to Avoid Backlash when Asking for Cash Gift...](https://wedding.allwomenstalk.com/ways-to-avoid-backlash-when-asking-for-cash-gifts-for-your-wedding/)
-- [Perfect Ideas for How to Use Flowers in Your Weddi...](https://wedding.allwomenstalk.com/perfect-ideas-for-how-to-use-flowers-in-your-wedding/)
-- [7 Reasons to Have a Destination Wedding ...](https://wedding.allwomenstalk.com/reasons-to-have-a-destination-wedding/)
-- [8 Pros and Cons of a Destination Wedding ...](https://allwomenstalk.com/8-pros-and-cons-of-a-destination-wedding/)
+- [Wedding Proposals in the USA](https://love.allwomenstalk.com/wedding-proposals-in-the-usa/)
+- [are save the dates really necessary](https://wedding.allwomenstalk.com/what-you-should-know-about-save-the-dates/)
+- [COVID-19 and Wedding Planning: What's a Girl to do?](https://love.allwomenstalk.com/covid-19-and-wedding-planning-whats-a-girl-to-do/)
+- [Steps You Should Consider for Protecting Your Engagement Ring](https://allwomenstalk.com/steps-to-consider-for-protecting-your-engagement-ring/)
+- [7 Reasons to Have a Destination Wedding](https://wedding.allwomenstalk.com/reasons-to-have-a-destination-wedding/)
+- [8 Pros and Cons of a Destination Wedding](https://allwomenstalk.com/8-pros-and-cons-of-a-destination-wedding/)
 
 ## Site Information
 

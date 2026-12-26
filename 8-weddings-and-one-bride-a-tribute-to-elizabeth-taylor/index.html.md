@@ -1,12 +1,12 @@
 ---
-title: "8 Weddings and One Bride: a Tribute to Elizabeth Taylor ..."
-description: "Elizabeth & Larry...; Liz & John...; Elizabeth & Eddie...; Liz & Michael Todd...; Elizabeth & Michael Wilding..."
+title: "8 Weddings and One Bride: a Tribute to Elizabeth Taylor"
+description: "Elizabeth Taylor , as we all know, is a true beauty icon and will be missed by so many."
 url: "https://wedding.allwomenstalk.com/8-weddings-and-one-bride-a-tribute-to-elizabeth-taylor/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2022-08-02"
 ---
 
-# 8 Weddings and One Bride: a Tribute to Elizabeth Taylor ...
+# 8 Weddings and One Bride: a Tribute to Elizabeth Taylor
 
 **Elizabeth Taylor**, as we all know, is a true beauty icon and will be missed by so many. Her life in Hollywood was always in front of the camera and that was no different when it came to her **wedding** day, her many wedding days. This is a tribute to Liz; her beauty, her life, and her many beautiful wedding gowns. May she live on forever.
 
@@ -71,18 +71,18 @@ Top Photo: [Glamour.com](https://www.glamour.com/story/the-many-wedding-dresses-
 
 ## Related Posts
 
-- [unique centerpieces](https://wedding.allwomenstalk.com/5-unique-vases-for-your-wedding-centerpieces/)
-- [7 Tips I Would Give to Someone Just Getting Marrie...](https://wedding.allwomenstalk.com/7-tips-i-would-give-to-someone-just-getting-married/)
-- [4 Etsy Totes for Your Wedding That Give Back ...](https://wedding.allwomenstalk.com/4-etsy-totes-for-your-wedding-that-give-back/)
 - [colonial baptist church wintersville ohio](https://wedding.allwomenstalk.com/real-wedding-military-love-in-pittsburgh/)
 - [wedding catastrophe](https://wedding.allwomenstalk.com/8-potential-wedding-disasters/)
 - [do grooms have to wear a boutonniere](https://wedding.allwomenstalk.com/5-boutonnieres-for-your-groom-to-proudly-wear/)
 - [4 Amazing Wedding Shots You Need to See!](https://wedding.allwomenstalk.com/4-amazing-wedding-shots-you-need-to-see/)
-- [Real Wedding: Tears Full of Happiness ...](https://wedding.allwomenstalk.com/real-wedding-tears-full-of-happiness/)
+- [Real Wedding: Tears Full of Happiness](https://wedding.allwomenstalk.com/real-wedding-tears-full-of-happiness/)
 - [found lining a wedding aisle](https://wedding.allwomenstalk.com/6-creative-styles-for-your-wedding-aisle/)
 - [pittsburgh steelers cake](https://wedding.allwomenstalk.com/5-awesome-cakes-your-groom-will-love/)
-- [5 Celebrity Weddings of Spring 2011 ...](https://wedding.allwomenstalk.com/celebrity-weddings-of-spring/)
-- [7 Celebrity Weddings to Watch for in 2011 ...](https://celebs.allwomenstalk.com/celebrity-weddings-to-watch-for-in/)
+- [unique centerpieces](https://wedding.allwomenstalk.com/5-unique-vases-for-your-wedding-centerpieces/)
+- [7 Tips I Would Give to Someone Just Getting Married](https://wedding.allwomenstalk.com/7-tips-i-would-give-to-someone-just-getting-married/)
+- [4 Etsy Totes for Your Wedding That Give Back](https://wedding.allwomenstalk.com/4-etsy-totes-for-your-wedding-that-give-back/)
+- [5 Celebrity Weddings of Spring 2011](https://wedding.allwomenstalk.com/celebrity-weddings-of-spring/)
+- [7 Celebrity Weddings to Watch for in 2011](https://celebs.allwomenstalk.com/celebrity-weddings-to-watch-for-in/)
 
 ## Site Information
 

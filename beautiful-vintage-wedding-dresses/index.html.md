@@ -1,12 +1,12 @@
 ---
-title: "7 Beautiful Vintage Wedding Dresses ..."
-description: "1950s Lace Vintage Wedding Dress; 1960s Vintage Wedding Dress; 1970s Hippie Vintage Wedding Dress; 1970s Yellow Vintage Wedding Dress"
+title: "7 Beautiful Vintage Wedding Dresses"
+description: "I’m pretty sure I was born in the wrong decade, I am just crushing over these lovely vintage wedding dresses. what’s not to love!"
 url: "https://wedding.allwomenstalk.com/beautiful-vintage-wedding-dresses/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 7 Beautiful Vintage Wedding Dresses ...
+# 7 Beautiful Vintage Wedding Dresses
 
 I’m pretty sure I was born in the wrong decade, I am just crushing over these lovely vintage wedding dresses. Lace, sleeves, fun and flirty skirts...what’s not to love! Whether you are a hippie chick from the '70s, or love the poodle skirts of the '50s, I have vintage wedding dresses to show the retro bride in you who is ready to rock her favorite era...
 
@@ -56,18 +56,18 @@ So tell me, do these vintage wedding dresses speak to you? Are you thinking of p
 
 ## Related Posts
 
-- [2013 prom dress](https://fashion.allwomenstalk.com/prom-dress-styles-for/)
-- [monique lhuillier blush rosette backpacks](https://wedding.allwomenstalk.com/beautiful-blush-wedding-dresses/)
-- [gown pastel color](https://wedding.allwomenstalk.com/beautiful-pastel-wedding-gowns/)
 - [feminine floral dress](https://fashion.allwomenstalk.com/feminine-floral-dresses-for-spring/)
-- [maxi dresses spring](https://fashion.allwomenstalk.com/must-have-spring-maxi-dresses/)
-- [great gatsby pants for ladies](https://fashion.allwomenstalk.com/great-gatsby-inspired-dresses/)
-- [what types of dresses are there](https://fashion.allwomenstalk.com/types-of-dresses-every-woman-should-have-in-her-wardrobe/)
-- [festival dresses for girl](https://fashion.allwomenstalk.com/fun-festival-dresses/)
+- [2013 prom dress](https://fashion.allwomenstalk.com/prom-dress-styles-for/)
 - [what to wear with tunic dress](https://fashion.allwomenstalk.com/easy-to-wear-tunic-dresses/)
+- [gown pastel color](https://wedding.allwomenstalk.com/beautiful-pastel-wedding-gowns/)
 - [slinky silk dress](https://fashion.allwomenstalk.com/slinky-silk-dresses/)
-- [7 Wedding Dress Alternatives ...](https://wedding.allwomenstalk.com/7-wedding-dress-alternatives/)
-- [7 Lovely White by Vera Wang Bridesmaid Dresses ...](https://wedding.allwomenstalk.com/lovely-white-by-vera-wang-bridesmaid-dresses/)
+- [great gatsby pants for ladies](https://fashion.allwomenstalk.com/great-gatsby-inspired-dresses/)
+- [festival dresses for girl](https://fashion.allwomenstalk.com/fun-festival-dresses/)
+- [monique lhuillier blush rosette backpacks](https://wedding.allwomenstalk.com/beautiful-blush-wedding-dresses/)
+- [maxi dresses spring](https://fashion.allwomenstalk.com/must-have-spring-maxi-dresses/)
+- [what types of dresses are there](https://fashion.allwomenstalk.com/types-of-dresses-every-woman-should-have-in-her-wardrobe/)
+- [7 Wedding Dress Alternatives](https://wedding.allwomenstalk.com/7-wedding-dress-alternatives/)
+- [7 Lovely White by Vera Wang Bridesmaid Dresses](https://wedding.allwomenstalk.com/lovely-white-by-vera-wang-bridesmaid-dresses/)
 
 ## Site Information
 

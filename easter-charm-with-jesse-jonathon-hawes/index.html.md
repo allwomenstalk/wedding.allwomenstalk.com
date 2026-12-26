@@ -1,12 +1,12 @@
 ---
-title: "Discover What Jesse Jonathon Hawes Has Planned for Easter..."
-description: "Jesse's Magical Easter Tablescapes; The Taste of Easter; Inspiration Beyond Decor"
+title: "Discover What Jesse Jonathon Hawes Has Planned for Easter"
+description: "Easter - the sweetest escape from chaos - lets us bask in pure joy, wrapped in the warmth of friends, family, and way too much chocolate!"
 url: "https://wedding.allwomenstalk.com/easter-charm-with-jesse-jonathon-hawes/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2026-03-29"
 ---
 
-# Discover What Jesse Jonathon Hawes Has Planned for Easter...
+# Discover What Jesse Jonathon Hawes Has Planned for Easter
 
 **Easter** - the sweetest escape from chaos - lets us bask in pure joy, wrapped in the warmth of friends, family, and way too much chocolate! There's something intimate about this time of year, don't you think? It's the perfect blend of nostalgia and delight, making it an occasion filled with laughter and memories. Today, we're channeling that spirit with dazzling inspiration from [Jesse Jonathon Hawes](https://www.instagram.com/jonathonhawes/) and his fabulous Easter arrangements.
 

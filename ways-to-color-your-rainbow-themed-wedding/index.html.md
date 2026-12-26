@@ -1,12 +1,12 @@
 ---
-title: "6 Ways to Color Your Rainbow Themed Wedding ..."
-description: "Rainbow Confetti...; Taste the Rainbow...; Colorful Lanterns...; Rainbow Bright Ladies...; Love is in the Air..."
+title: "6 Ways to Color Your Rainbow Themed Wedding"
+description: "Some couples love to decorate their weddings with two beautiful contrasting colors like purple and green or aqua and yellow."
 url: "https://wedding.allwomenstalk.com/ways-to-color-your-rainbow-themed-wedding/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2022-08-02"
 ---
 
-# 6 Ways to Color Your Rainbow Themed Wedding ...
+# 6 Ways to Color Your Rainbow Themed Wedding
 
 Some couples love to decorate their weddings with two beautiful contrasting colors like [purple](https://wedding.allwomenstalk.com/ways-to-color-your-wedding-purple/)and [green](https://wedding.allwomenstalk.com/ways-to-color-your-wedding-green-with-envy/)or aqua and yellow. But this post is more than just combining two colors, it's about all of the colors of the **rainbow**! If you love color go bright, go big, and go bold with a colorful, **rainbow theme **from the cake topper to mix-matched bridesmaids walking down the aisle. Here are 6 ways for you to get **creative with color**...
 
@@ -62,18 +62,18 @@ We have rainbow bridesmaids, a colorful wedding cake, and an invitation that wil
 
 ## Related Posts
 
+- [6 Ways to Color a Star Spangled Wedding](https://wedding.allwomenstalk.com/ways-to-color-a-star-spangled-wedding/)
 - [blackening of the bride](https://wedding.allwomenstalk.com/zany-wedding-traditions-from-all-around-the-world/)
-- [type of wedding themes](https://wedding.allwomenstalk.com/exotic-wedding-themes-your-guests-will-love/)
-- [Engagement Shoot: Forever Friends ...](https://wedding.allwomenstalk.com/engagement-shoot-forever-friends/)
 - [etsy bridal registry](https://wedding.allwomenstalk.com/5-handmade-wedding-items-to-buy-on-etsy/)
-- [Being a plus Size Bridesmaid: Guest Blogger the Pr...](https://wedding.allwomenstalk.com/being-a-plus-size-bridesmaid-guest-blogger-the-pretty-pear-bride/)
-- [6 Ways to Color a Star Spangled Wedding ...](https://wedding.allwomenstalk.com/ways-to-color-a-star-spangled-wedding/)
 - [unusual save the date ideas](https://wedding.allwomenstalk.com/5-creative-ways-to-save-the-date/)
 - [garden theme wedding](https://wedding.allwomenstalk.com/4-lovely-weddings-to-inspire-your-garden-theme/)
+- [Being a plus Size Bridesmaid: Guest Blogger the Pretty Pear Bride](https://wedding.allwomenstalk.com/being-a-plus-size-bridesmaid-guest-blogger-the-pretty-pear-bride/)
 - [can your mom be your maid of honor](https://wedding.allwomenstalk.com/ways-to-celebrate-mom-on-your-wedding-day/)
-- [5 Tips on Technology and Wedding Planning ...](https://wedding.allwomenstalk.com/tips-on-technology-and-wedding-planning/)
-- [4 Inspiring Ways to Plan a Purple Wedding ...](https://wedding.allwomenstalk.com/4-inspiring-ways-to-plan-a-purple-wedding/)
-- [4 Ways to Mix up the Colors for Your Wedding ...](https://wedding.allwomenstalk.com/4-ways-to-mix-up-the-colors-for-your-wedding/)
+- [5 Tips on Technology and Wedding Planning](https://wedding.allwomenstalk.com/tips-on-technology-and-wedding-planning/)
+- [Engagement Shoot: Forever Friends](https://wedding.allwomenstalk.com/engagement-shoot-forever-friends/)
+- [type of wedding themes](https://wedding.allwomenstalk.com/exotic-wedding-themes-your-guests-will-love/)
+- [4 Inspiring Ways to Plan a Purple Wedding](https://wedding.allwomenstalk.com/4-inspiring-ways-to-plan-a-purple-wedding/)
+- [4 Ways to Mix up the Colors for Your Wedding](https://wedding.allwomenstalk.com/4-ways-to-mix-up-the-colors-for-your-wedding/)
 
 ## Site Information
 

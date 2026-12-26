@@ -1,12 +1,12 @@
 ---
-title: "10 Things Every Bridesmaid Should do ..."
-description: "Be Honest; Throw a Shower; Chaperone the Bachelorette Party; Be a Calming Presence; Let the Bride Vent"
+title: "10 Things Every Bridesmaid Should do"
+description: "Being a bridesmaid or maid/matron of honor is a huge responsibility."
 url: "https://wedding.allwomenstalk.com/10-things-every-bridesmaid-should-do/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2022-07-17"
 ---
 
-# 10 Things Every Bridesmaid Should do ...
+# 10 Things Every Bridesmaid Should do
 
 Being a bridesmaid or maid/matron of honor is a huge responsibility. You're typically a hugely important person in the bride's life, which is beautiful – but that also makes you responsible for a lot of stuff. Not everything, though, in spite of what all those featured [Bridezillas](https://www.wetv.com/bridezillas/)on [WEtv](https://www.wetv.com/) would have us think. To set the record straight, I put together the top 10 things every bridesmaid should do.
 
@@ -56,18 +56,18 @@ Top Photo Credit: [dave_apple](https://www.flickr.com/photos/dave_apple/74891889
 
 ## Related Posts
 
-- [unique winter wedding ideas](https://wedding.allwomenstalk.com/fantastic-winter-wedding-ideas/)
-- [country wedding food](https://wedding.allwomenstalk.com/4-ways-to-throw-a-country-wedding/)
-- [how to make money for a wedding](https://wedding.allwomenstalk.com/7-ways-to-raise-money-for-a-fabulous-honeymoon/)
-- [7 Innovative Bridal Shower Ideas ...](https://wedding.allwomenstalk.com/innovative-bridal-shower-ideas/)
-- [chandeliers wedding](https://wedding.allwomenstalk.com/4-ways-to-shine-with-wedding-chandeliers/)
-- [wedding toast tips](https://wedding.allwomenstalk.com/7-tips-for-writing-an-awesome-wedding-toast/)
-- [rustic diy wedding centerpieces](https://wedding.allwomenstalk.com/5-rustic-wedding-centerpiece-ideas/)
-- [geeky wedding](https://wedding.allwomenstalk.com/5-fun-ways-to-celebrate-your-nerdy-wedding/)
 - [examples](https://wedding.allwomenstalk.com/8-advantages-of-a-guest-free-wedding/)
+- [chandeliers wedding](https://wedding.allwomenstalk.com/4-ways-to-shine-with-wedding-chandeliers/)
+- [how to make money for a wedding](https://wedding.allwomenstalk.com/7-ways-to-raise-money-for-a-fabulous-honeymoon/)
 - [royal wedding party ideas](https://wedding.allwomenstalk.com/5-royal-wedding-looks-for-your-bridesmaids/)
-- [5 Unique Things for Your Bridesmaids to Carry ...](https://wedding.allwomenstalk.com/5-unique-things-for-your-bridesmaids-to-carry/)
-- [8 Tips on Choosing a Maid of Honor ...](https://wedding.allwomenstalk.com/8-tips-on-choosing-a-maid-of-honor/)
+- [geeky wedding](https://wedding.allwomenstalk.com/5-fun-ways-to-celebrate-your-nerdy-wedding/)
+- [7 Innovative Bridal Shower Ideas](https://wedding.allwomenstalk.com/innovative-bridal-shower-ideas/)
+- [unique winter wedding ideas](https://wedding.allwomenstalk.com/fantastic-winter-wedding-ideas/)
+- [rustic diy wedding centerpieces](https://wedding.allwomenstalk.com/5-rustic-wedding-centerpiece-ideas/)
+- [wedding toast tips](https://wedding.allwomenstalk.com/7-tips-for-writing-an-awesome-wedding-toast/)
+- [country wedding food](https://wedding.allwomenstalk.com/4-ways-to-throw-a-country-wedding/)
+- [5 Unique Things for Your Bridesmaids to Carry](https://wedding.allwomenstalk.com/5-unique-things-for-your-bridesmaids-to-carry/)
+- [8 Tips on Choosing a Maid of Honor](https://wedding.allwomenstalk.com/8-tips-on-choosing-a-maid-of-honor/)
 
 ## Site Information
 

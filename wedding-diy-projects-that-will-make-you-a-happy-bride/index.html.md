@@ -1,12 +1,12 @@
 ---
-title: "7 Wedding DIY Projects That Will Make You a Happy Bride ..."
-description: "Day Agenda; Signs; Will You Be My Bridesmaid Cards; Bouquets; Paper Flowers"
+title: "7 Wedding DIY Projects That Will Make You a Happy Bride"
+description: "When the wedding bells are getting ready to ring, it may be hard to imagine you'd have time for wedding DIY projects, but you can make the time!"
 url: "https://wedding.allwomenstalk.com/wedding-diy-projects-that-will-make-you-a-happy-bride/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Wedding DIY Projects That Will Make You a Happy Bride ...
+# 7 Wedding DIY Projects That Will Make You a Happy Bride
 
 When the wedding bells are getting ready to ring, it may be hard to imagine you'd have time for wedding DIY projects, but you can make the time! Making your own parts of the day will help do just that: make it your own. So read on for 7 great wedding DIY projects - that you won't want to pass up!
 
@@ -45,17 +45,17 @@ As a recently engaged chica, I'll definitely be trying a few of these! How about
 ## Related Posts
 
 - [wedding etiquette](https://wedding.allwomenstalk.com/points-of-wedding-etiquette-to-remember/)
-- [7 Ways to Deal with All Your Friends Getting Marri...](https://love.allwomenstalk.com/ways-to-deal-with-all-your-friends-getting-married/)
-- [7 Ways to Incorporate Flowers into Your Wedding .....](https://wedding.allwomenstalk.com/ways-to-incorporate-flowers-into-your-wedding/)
-- [7 Stunningly Sweet Wedding Trends for Spring ...](https://wedding.allwomenstalk.com/stunningly-sweet-wedding-trends-for-spring/)
-- [7 Wedding Expenses People Are Avoiding These Days ...](https://wedding.allwomenstalk.com/wedding-expenses-people-are-avoiding-these-days-and-you-should-too/)
-- [Best Wedding Gift: 7 Brothers Perform Epic Dance f...](https://wedding.allwomenstalk.com/best-wedding-gift-brothers-perform-epic-dance-for-their-sister/)
+- [Best Wedding Gift: 7 Brothers Perform Epic Dance for Their Sister](https://wedding.allwomenstalk.com/best-wedding-gift-brothers-perform-epic-dance-for-their-sister/)
+- [7 Ways to Prepare for the Wedding Season](https://wedding.allwomenstalk.com/ways-to-prepare-for-the-wedding-season/)
+- [7 Ways to Incorporate Flowers into Your Wedding](https://wedding.allwomenstalk.com/ways-to-incorporate-flowers-into-your-wedding/)
+- [7 Ways to Deal with All Your Friends Getting Married](https://love.allwomenstalk.com/ways-to-deal-with-all-your-friends-getting-married/)
 - [9 bridesmaids](https://wedding.allwomenstalk.com/planning-your-wedding-you-need-to-know-these-ways-to-make-your-bridesmaids-feel-special/)
-- [The Day of Your Dreams with a Backyard Wedding ...](https://wedding.allwomenstalk.com/the-day-of-your-dreams-with-a-backyard-wedding/)
-- [7 Ways to Prepare for the Wedding Season ...](https://wedding.allwomenstalk.com/ways-to-prepare-for-the-wedding-season/)
 - [bad weather wedding planning](https://wedding.allwomenstalk.com/ways-to-cope-with-rain-on-your-wedding-day-that-will-make-the-weather-no-issue/)
-- [7 Super Cute DIY Projects ...](https://lifestyle.allwomenstalk.com/super-cute-diy-projects/)
-- [5 Great DIY Projects to Bring Spring to Your Home ...](https://allwomenstalk.com/5-great-diy-projects-to-bring-spring-to-your-home/)
+- [7 Wedding Expenses People Are Avoiding These Days and You Should Too!](https://wedding.allwomenstalk.com/wedding-expenses-people-are-avoiding-these-days-and-you-should-too/)
+- [7 Stunningly Sweet Wedding Trends for Spring](https://wedding.allwomenstalk.com/stunningly-sweet-wedding-trends-for-spring/)
+- [The Day of Your Dreams with a Backyard Wedding](https://wedding.allwomenstalk.com/the-day-of-your-dreams-with-a-backyard-wedding/)
+- [7 Super Cute DIY Projects](https://lifestyle.allwomenstalk.com/super-cute-diy-projects/)
+- [5 Great DIY Projects to Bring Spring to Your Home](https://allwomenstalk.com/5-great-diy-projects-to-bring-spring-to-your-home/)
 
 ## Site Information
 

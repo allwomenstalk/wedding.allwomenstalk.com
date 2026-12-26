@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Celebrate an Irish Themed Wedding ..."
-description: "Green Bridesmaids...; An Irish Gift...; A Green Wedding Dress...; Irish Cupcakes...; Save the Date..."
+title: "7 Ways to Celebrate an Irish Themed Wedding"
+description: "St. Patty's Day is March 17th and it gives us every excuse to party and celebrate so why not celebrate your wedding day with the** luck of the Irish**!"
 url: "https://wedding.allwomenstalk.com/7-ways-to-celebrate-an-irish-themed-wedding/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 7 Ways to Celebrate an Irish Themed Wedding ...
+# 7 Ways to Celebrate an Irish Themed Wedding
 
 **St. Patty's Day** is March 17th and it gives us every excuse to party and celebrate so why not celebrate your wedding day with the** luck of the Irish**! There are so many ways you can go about decorating and accessorizing your **Irish theme**. You can go all out from top to bottom or give little hints of the holiday and heritage you love. Inspired by Nan and Dan @ [Dancy Days](http://dancydaysny.blogspot.com/)for their heritage and month long celebration...here are 7 ways to celebrate your **Irish Themed Wedding...**
 
@@ -73,17 +73,17 @@ Top Photo: [Luster Studios](https://web.archive.org/web/http://www.lusterstudios
 ## Related Posts
 
 - [honeymoon in jamaica](https://wedding.allwomenstalk.com/a-tropical-paradise-honeymoon-in-jamaica-guest-blogger-alicia-the-charity-wedding/)
-- [7 Things to Think about when Choosing Your Wedding...](https://wedding.allwomenstalk.com/7-things-to-think-about-when-choosing-your-wedding-photographer/)
 - [bridesmaids with fans](https://wedding.allwomenstalk.com/5-unique-things-for-your-bridesmaids-to-carry/)
 - [grey and purple wedding](https://wedding.allwomenstalk.com/4-inspiring-ways-to-plan-a-purple-wedding/)
-- [4 Ways to Mix up the Colors for Your Wedding ...](https://wedding.allwomenstalk.com/4-ways-to-mix-up-the-colors-for-your-wedding/)
-- [Engaged with a Cause: above and beyond the Wedding...](https://wedding.allwomenstalk.com/engaged-with-a-cause-above-and-beyond-the-wedding-industry/)
+- [4 Ways to Mix up the Colors for Your Wedding](https://wedding.allwomenstalk.com/4-ways-to-mix-up-the-colors-for-your-wedding/)
+- [8 Advice for Those Getting Married](https://wedding.allwomenstalk.com/8-advice-for-those-getting-married/)
+- [DIY Wedding Ideas on a Budget: Guest Blogger Poppies & Sunshine](https://wedding.allwomenstalk.com/diy-wedding-ideas-on-a-budget-guest-blogger-poppies-sunshine/)
 - [valentines wedding theme](https://wedding.allwomenstalk.com/5-wedding-inspiration-ideas-a-colorful-valentines-day/)
-- [8 Amazing Ideas for Wedding Invitations ...](https://wedding.allwomenstalk.com/8-amazing-ideas-for-wedding-invitations/)
-- [DIY Wedding Ideas on a Budget: Guest Blogger Poppi...](https://wedding.allwomenstalk.com/diy-wedding-ideas-on-a-budget-guest-blogger-poppies-sunshine/)
-- [8 Advice for Those Getting Married …](https://wedding.allwomenstalk.com/8-advice-for-those-getting-married/)
-- [7 Tips for Planning a Garden Wedding ...](https://wedding.allwomenstalk.com/tips-for-planning-a-garden-wedding/)
-- [8 Great Themed Wedding Ideas ...](https://allwomenstalk.com/8-great-themed-wedding-ideas/)
+- [7 Things to Think about when Choosing Your Wedding Photographer](https://wedding.allwomenstalk.com/7-things-to-think-about-when-choosing-your-wedding-photographer/)
+- [8 Amazing Ideas for Wedding Invitations](https://wedding.allwomenstalk.com/8-amazing-ideas-for-wedding-invitations/)
+- [Engaged with a Cause: above and beyond the Wedding Industry](https://wedding.allwomenstalk.com/engaged-with-a-cause-above-and-beyond-the-wedding-industry/)
+- [7 Tips for Planning a Garden Wedding](https://wedding.allwomenstalk.com/tips-for-planning-a-garden-wedding/)
+- [8 Great Themed Wedding Ideas](https://allwomenstalk.com/8-great-themed-wedding-ideas/)
 
 ## Site Information
 

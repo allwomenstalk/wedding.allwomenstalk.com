@@ -1,12 +1,12 @@
 ---
-title: "Trash the Dress: Live, Love, Laugh in Ocean City ..."
-description: "Ocean City, NJ has a special place in my heart and not just because it's our favorite family vacation spot. In 2008 my husband and I went there for a…"
+title: "Trash the Dress: Live, Love, Laugh in Ocean City"
+description: "Ocean City, NJ has a special place in my heart and not just because it's our favorite family vacation spot."
 url: "https://wedding.allwomenstalk.com/trash-the-dress-live-love-laugh-in-ocean-city/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2022-07-19"
 ---
 
-# Trash the Dress: Live, Love, Laugh in Ocean City ...
+# Trash the Dress: Live, Love, Laugh in Ocean City
 
 Ocean City, NJ has a special place in my heart and not just because it's our favorite family vacation spot. In 2008 my husband and I went there for a mini-vacation that I will never forget. We went for a walk on the beach and there in front of the **Ocean City **lifeguard boat he popped the question and I said yes! So when I saw [Allebach Photography's](https://allebachphotography.com/)**Trash the Dress **post on facebook I knew I had to share their beautiful photos of this lighthearted couple's fun day with our readers. Michelle (Chelley) and David have such a carefree spirit that jumps right off the page and a love that grabs your heart and pulls you close. After experiencing their amazing day together you'll want to be friends with them and their photographer!
 Riding Life Together...
@@ -101,18 +101,18 @@ Special thanks to **Mike **from [Allebach Photography](https://allebachphotograp
 
 ## Related Posts
 
-- [what are the powers in twilight](https://twilight.allwomenstalk.com/5-coolest-vampires-special-abilities-in-twilight/)
-- [signs by andrea](https://wedding.allwomenstalk.com/giveaway-signs-by-andrea/)
-- [reelzchannel](https://movies.allwomenstalk.com/reelzchannel-viewers-head-to-the-polls-for-harry-potter-movies/)
-- [Movienizer.com Announces the Release of Movienizer...](https://movies.allwomenstalk.com/movienizer-com-announces-the-release-of-movienizer-1-6-free-software-for-movie-fans-to-catalogue-track-and-research-movies/)
-- [Giveaway Contest Winner: $50.00 Gift Certificate t...](https://wedding.allwomenstalk.com/giveaway-contest-00-gift-certificate-to-save-the-date-store/)
-- [nmovies](https://movies.allwomenstalk.com/finally-a-chance-to-be-discovered-with-maken-movies/)
-- [8 Adorable Beach Totes ...](https://bags.allwomenstalk.com/adorable-beach-totes/)
 - [Breaking Dawn is Almost Here!](https://twilight.allwomenstalk.com/breaking-dawn-is-almost-here/)
+- [Giveaway Contest Winner: $50.00 Gift Certificate to save the Date Store!](https://wedding.allwomenstalk.com/giveaway-contest-00-gift-certificate-to-save-the-date-store/)
+- [signs by andrea](https://wedding.allwomenstalk.com/giveaway-signs-by-andrea/)
+- [what are the powers in twilight](https://twilight.allwomenstalk.com/5-coolest-vampires-special-abilities-in-twilight/)
+- [Giveaway Contest Winner: Bridal Hanger from Pimp My Name!](https://wedding.allwomenstalk.com/giveaway-contest-bridal-hanger-from-pimp-my-name/)
 - [yesmovie real husbands of hollywood](https://movies.allwomenstalk.com/the-yes-movie/)
-- [Giveaway Contest Winner: Bridal Hanger from Pimp M...](https://wedding.allwomenstalk.com/giveaway-contest-bridal-hanger-from-pimp-my-name/)
+- [nmovies](https://movies.allwomenstalk.com/finally-a-chance-to-be-discovered-with-maken-movies/)
+- [reelzchannel](https://movies.allwomenstalk.com/reelzchannel-viewers-head-to-the-polls-for-harry-potter-movies/)
+- [Movienizer.com Announces the Release of Movienizer 1.6, Free Software for Movie Fans to Catalogue, Track and Research Movies](https://movies.allwomenstalk.com/movienizer-com-announces-the-release-of-movienizer-1-6-free-software-for-movie-fans-to-catalogue-track-and-research-movies/)
+- [8 Adorable Beach Totes](https://bags.allwomenstalk.com/adorable-beach-totes/)
 - [Real Wedding: Get Your Party on in New Jersey!](https://wedding.allwomenstalk.com/real-wedding-get-your-party-on-in-new-jersey/)
-- [Real Wedding: Sweethearts in San Francisco ...](https://wedding.allwomenstalk.com/real-wedding-sweethearts-in-san-francisco/)
+- [Real Wedding: Sweethearts in San Francisco](https://wedding.allwomenstalk.com/real-wedding-sweethearts-in-san-francisco/)
 
 ## Site Information
 

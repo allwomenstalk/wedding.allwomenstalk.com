@@ -1,12 +1,12 @@
 ---
-title: "7 Questions to Ask Yourself when Creating Your Wedding Guest List ..."
-description: "How Many Guests Can I Invite?; Is the Person a Close Relative or a Close Friend?; Am I Inviting Co-Workers?; Are Children Invited?; Do Singles Get a +1?"
+title: "7 Questions to Ask Yourself when Creating Your Wedding Guest List"
+description: "Creating your wedding guest list is perhaps the most stressful thing about planning a wedding."
 url: "https://wedding.allwomenstalk.com/questions-to-ask-yourself-when-creating-your-wedding-guest-list/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Questions to Ask Yourself when Creating Your Wedding Guest List ...
+# 7 Questions to Ask Yourself when Creating Your Wedding Guest List
 
 Creating your wedding guest list is perhaps the most stressful thing about planning a wedding. Apart from your budget and the size of the venue, you also have to take people’s feelings into account, including your own. Whether you like it or not, you may have to deal with a few angry looks here and there. When creating your wedding guest list, asking yourself these questions might help to make decisions.
 
@@ -42,18 +42,18 @@ Decisions, decisions… They’re not easy to make, especially when it comes to 
 
 ## Related Posts
 
-- [7 Good Reasons to Take Wedding Selfies ...](https://wedding.allwomenstalk.com/good-reasons-to-take-wedding-selfies/)
-- [The Definitive Checklist for Booking Your Wedding ...](https://wedding.allwomenstalk.com/questions-to-ask-about-your-wedding-venue/)
-- [12 Formal Tables You Can Copy for Any Event ...](https://diy.allwomenstalk.com/formal-tables-you-can-copy-for-any-event/)
-- [how to choose a wedding hairstyle](https://wedding.allwomenstalk.com/things-to-consider-before-choosing-a-wedding-hairstyle/)
-- [7 Ways to Have a Charming Coastal Wedding ...](https://wedding.allwomenstalk.com/ways-to-have-a-charming-coastal-wedding/)
-- [kitchen registry list](https://wedding.allwomenstalk.com/kitchen-essentials-to-include-in-your-wedding-registry/)
 - [cut your wedding guest list](https://wedding.allwomenstalk.com/questions-to-ask-yourself-when-cutting-down-your-wedding-guest-list/)
-- [22 Stunning Wedding Aisle Ideas for Your Big Day ....](https://wedding.allwomenstalk.com/stunning-wedding-aisle-ideas-for-your-big-day/)
-- [7 Awesome Freebies to save Money at Your Wedding ....](https://wedding.allwomenstalk.com/awesome-freebies-to-save-money-at-your-wedding/)
-- [7 Important Things to Check off Your to-do List wh...](https://wedding.allwomenstalk.com/important-things-to-check-off-your-to-do-list-when-you-get-engaged/)
-- [7 Wedding Planning Tips ...](https://love.allwomenstalk.com/wedding-planning-tips/)
-- [7 Wedding Guest Errors to Avoid ...](https://wedding.allwomenstalk.com/wedding-guest-errors-to-avoid/)
+- [kitchen registry list](https://wedding.allwomenstalk.com/kitchen-essentials-to-include-in-your-wedding-registry/)
+- [The Definitive Checklist for Booking Your Wedding Venue](https://wedding.allwomenstalk.com/questions-to-ask-about-your-wedding-venue/)
+- [22 Stunning Wedding Aisle Ideas for Your Big Day](https://wedding.allwomenstalk.com/stunning-wedding-aisle-ideas-for-your-big-day/)
+- [7 Good Reasons to Take Wedding Selfies](https://wedding.allwomenstalk.com/good-reasons-to-take-wedding-selfies/)
+- [7 Important Things to Check off Your to-do List when You Get Engaged](https://wedding.allwomenstalk.com/important-things-to-check-off-your-to-do-list-when-you-get-engaged/)
+- [7 Ways to Have a Charming Coastal Wedding](https://wedding.allwomenstalk.com/ways-to-have-a-charming-coastal-wedding/)
+- [12 Formal Tables You Can Copy for Any Event](https://diy.allwomenstalk.com/formal-tables-you-can-copy-for-any-event/)
+- [7 Awesome Freebies to save Money at Your Wedding](https://wedding.allwomenstalk.com/awesome-freebies-to-save-money-at-your-wedding/)
+- [how to choose a wedding hairstyle](https://wedding.allwomenstalk.com/things-to-consider-before-choosing-a-wedding-hairstyle/)
+- [7 Wedding Planning Tips](https://love.allwomenstalk.com/wedding-planning-tips/)
+- [7 Wedding Guest Errors to Avoid](https://wedding.allwomenstalk.com/wedding-guest-errors-to-avoid/)
 
 ## Site Information
 

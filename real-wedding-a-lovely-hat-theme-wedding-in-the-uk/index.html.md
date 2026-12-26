@@ -1,12 +1,12 @@
 ---
-title: "Real Wedding: a Lovely Hat Theme Wedding in the UK ..."
-description: "Getting Ready...; The Guests...; Beautiful Details...; Looking through the Hats...; Kiss the Bride..."
+title: "Real Wedding: a Lovely Hat Theme Wedding in the UK"
+description: "I am so happy to share the unique story of this beautiful UK wedding from Kiss the Frog x Photography ."
 url: "https://wedding.allwomenstalk.com/real-wedding-a-lovely-hat-theme-wedding-in-the-uk/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2022-07-19"
 ---
 
-# Real Wedding: a Lovely Hat Theme Wedding in the UK ...
+# Real Wedding: a Lovely Hat Theme Wedding in the UK
 
 I am so happy to share the unique story of this beautiful **UK wedding** from [Kiss the Frog x Photography](http://www.kissthefrogx.com/). I contacted Andrea about posting one of her **real weddings** and she sent me the most lovely photos from Hester and Phil's **hat themed wedding**.
 
@@ -60,18 +60,18 @@ A great photo and a great way to end a hat themed wedding! Are you and your swee
 
 ## Related Posts
 
-- [lowkey wedding](https://wedding.allwomenstalk.com/real-wedding-a-delightful-low-key-backyard-party/)
-- [4 Wedding Inspiration Ideas: Home Decor ...](https://wedding.allwomenstalk.com/4-wedding-inspiration-ideas-home-decor/)
-- [royal wedding party ideas](https://wedding.allwomenstalk.com/things-you-need-for-a-royal-wedding-party/)
-- [classic wedding presents](https://wedding.allwomenstalk.com/classic-wedding-gift-ideas-you-cant-go-wrong-with/)
-- [non white bridal dresses](https://wedding.allwomenstalk.com/colors-to-wear-if-youre-not-the-bride/)
 - [wedding cake designs ideas](https://wedding.allwomenstalk.com/wedding-cake-ideas-your-guests-will-love/)
-- [8 Wedding Attire Must-Haves ...](https://wedding.allwomenstalk.com/8-wedding-attire-must-haves/)
-- [theperfectwedding](https://wedding.allwomenstalk.com/8-tips-on-having-the-perfect-wedding/)
-- [outdoor wedding tips](https://wedding.allwomenstalk.com/tips-for-planning-a-garden-wedding/)
+- [classic wedding presents](https://wedding.allwomenstalk.com/classic-wedding-gift-ideas-you-cant-go-wrong-with/)
 - [yellow beach wedding dress](https://wedding.allwomenstalk.com/3-ways-to-celebrate-a-black-and-yellow-wedding/)
-- [3 Amazing Offbeat Weddings ...](https://wedding.allwomenstalk.com/3-amazing-offbeat-weddings/)
-- [5 Lovely Bridal Gowns from BHLDN ...](https://wedding.allwomenstalk.com/5-lovely-bridal-gowns-from-bhldn/)
+- [theperfectwedding](https://wedding.allwomenstalk.com/8-tips-on-having-the-perfect-wedding/)
+- [4 Wedding Inspiration Ideas: Home Decor](https://wedding.allwomenstalk.com/4-wedding-inspiration-ideas-home-decor/)
+- [8 Wedding Attire Must-Haves](https://wedding.allwomenstalk.com/8-wedding-attire-must-haves/)
+- [lowkey wedding](https://wedding.allwomenstalk.com/real-wedding-a-delightful-low-key-backyard-party/)
+- [royal wedding party ideas](https://wedding.allwomenstalk.com/things-you-need-for-a-royal-wedding-party/)
+- [outdoor wedding tips](https://wedding.allwomenstalk.com/tips-for-planning-a-garden-wedding/)
+- [non white bridal dresses](https://wedding.allwomenstalk.com/colors-to-wear-if-youre-not-the-bride/)
+- [3 Amazing Offbeat Weddings](https://wedding.allwomenstalk.com/3-amazing-offbeat-weddings/)
+- [5 Lovely Bridal Gowns from BHLDN](https://wedding.allwomenstalk.com/5-lovely-bridal-gowns-from-bhldn/)
 
 ## Site Information
 

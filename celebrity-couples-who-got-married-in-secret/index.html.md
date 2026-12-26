@@ -1,12 +1,12 @@
 ---
-title: "21 Celebrity Couples Who Got Married in Secret ..."
-description: "Jennifer Aniston and Justin Theroux; Johnny Depp and Amber Heard; Megan Fox and Brian Austin Green; Emily Maynard and Tyler Johnson"
+title: "21 Celebrity Couples Who Got Married in Secret"
+description: "Celebrities must get tired of every move they make being in the spotlight? Wouldn't you?"
 url: "https://wedding.allwomenstalk.com/celebrity-couples-who-got-married-in-secret/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2015-09-20"
 ---
 
-# 21 Celebrity Couples Who Got Married in Secret ...
+# 21 Celebrity Couples Who Got Married in Secret
 
 Celebrities must get tired of every move they make being in the spotlight? Wouldn't you? That's why so many of them get hitched without anyone being the wiser. Sometimes you get to see photos, but more often than not, these people want to keep their wedding private and something that belongs to them. While there are certainly celebrity couples who aren't afraid to share their big day with the world, these are celebrities who kept their wedding a secret.
 
@@ -99,17 +99,17 @@ Which wedding would you have wanted to be at? What other celebrities do you know
 ## Related Posts
 
 - [valerie bertinelli boston marathon](https://running.allwomenstalk.com/celebs-thatll-inspire-you-to-start-running/)
-- [tobey maguire las vegas parano](https://movies.allwomenstalk.com/unexpected-cameos-from-your-favorite-celebrities/)
-- [Actor Re-Creates Other Celeb's Looks, is Generally...](https://celebs.allwomenstalk.com/actor-re-creates-other-celebs-looks-is-generally-hilarious/)
 - [fav couples](https://celebs.allwomenstalk.com/how-of-our-fav-celeb-celebrity-couples-met/)
-- [Kardashian Christmases Throughout the Years ...](https://celebs.allwomenstalk.com/kardashian-christmases-throughout-the-years/)
-- [11 Celebrity Reactions about the Deadly Paris Atta...](https://celebs.allwomenstalk.com/celebrity-reactions-about-the-deadly-paris-attacks-prayforparis/)
-- [Celebs That Should Inspire You in All Areas of Lif...](https://celebs.allwomenstalk.com/celebs-that-should-inspire-you-in-all-areas-of-life/)
-- [You Won't Believe the Secret Identity of Your 27 F...](https://celebs.allwomenstalk.com/you-wont-believe-the-secret-identity-of-your-fav-celebrities/)
-- [Best Celeb Couples of All Time Are ...](https://celebs.allwomenstalk.com/best-celeb-couples-of-all-time-are/)
-- [You Have to See How These Celebs Party during the ...](https://celebs.allwomenstalk.com/you-have-to-see-how-these-celebs-party-during-the-holidays/)
-- [7 Biggest Celebrity Weddings ...](https://wedding.allwomenstalk.com/biggest-celebrity-weddings/)
-- [7 Celebrity Weddings to Watch for in 2011 ...](https://celebs.allwomenstalk.com/celebrity-weddings-to-watch-for-in/)
+- [11 Celebrity Reactions about the Deadly Paris Attacks, #PrayforParis](https://celebs.allwomenstalk.com/celebrity-reactions-about-the-deadly-paris-attacks-prayforparis/)
+- [Celebs That Should Inspire You in All Areas of Life](https://celebs.allwomenstalk.com/celebs-that-should-inspire-you-in-all-areas-of-life/)
+- [Kardashian Christmases Throughout the Years](https://celebs.allwomenstalk.com/kardashian-christmases-throughout-the-years/)
+- [You Have to See How These Celebs Party during the Holidays](https://celebs.allwomenstalk.com/you-have-to-see-how-these-celebs-party-during-the-holidays/)
+- [You Won't Believe the Secret Identity of Your 27 Fav Celebrities](https://celebs.allwomenstalk.com/you-wont-believe-the-secret-identity-of-your-fav-celebrities/)
+- [tobey maguire las vegas parano](https://movies.allwomenstalk.com/unexpected-cameos-from-your-favorite-celebrities/)
+- [Best Celeb Couples of All Time Are](https://celebs.allwomenstalk.com/best-celeb-couples-of-all-time-are/)
+- [Actor Re-Creates Other Celeb's Looks, is Generally Hilarious](https://celebs.allwomenstalk.com/actor-re-creates-other-celebs-looks-is-generally-hilarious/)
+- [7 Biggest Celebrity Weddings](https://wedding.allwomenstalk.com/biggest-celebrity-weddings/)
+- [7 Celebrity Weddings to Watch for in 2011](https://celebs.allwomenstalk.com/celebrity-weddings-to-watch-for-in/)
 
 ## Site Information
 

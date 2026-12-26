@@ -1,12 +1,12 @@
 ---
-title: "7 Must-Haves to Help Plan Your Hunger Games Wedding ..."
-description: "The Invitations; The Hairstyles; The Bouquet; The Centerpieces; The Photography"
+title: "7 Must-Haves to Help Plan Your Hunger Games Wedding"
+description: "The brand new Hunger Games movie is coming out in November and that made me think, what must-haves do you need to plan yourself a fantastic Hunger Games…"
 url: "https://wedding.allwomenstalk.com/must-haves-to-help-plan-your-hunger-games-wedding/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Must\-Haves to Help Plan Your Hunger Games Wedding ...
+# 7 Must\-Haves to Help Plan Your Hunger Games Wedding
 
 The brand new Hunger Games movie is coming out in November and that made me think, what must-haves do you need to plan yourself a fantastic Hunger Games wedding? This type of wedding is my favorite. It's not only beautiful, but it's so unique and different! If you're thinking about planning a Hunger Games wedding, take a look at all of the must-haves you'll need so that your theme really comes across beautifully!
 
@@ -57,17 +57,17 @@ So, these are just a few examples of what a beautiful Hunger Games wedding could
 ## Related Posts
 
 - [tropical ombre cake](https://wedding.allwomenstalk.com/amazing-ombre-wedding-cakes/)
-- [how to deal with bridezilla](https://wedding.allwomenstalk.com/ways-to-avoid-being-a-bridezilla/)
-- [literary themed wedding](https://wedding.allwomenstalk.com/absolutely-splendid-ideas-for-a-literary-themed-wedding/)
-- [bridezilla meaning](https://wedding.allwomenstalk.com/tips-on-how-to-avoid-becoming-a-bridezilla/)
-- [rustic wedding ideas bridesmaids](https://wedding.allwomenstalk.com/unique-ways-to-rock-the-rustic-wedding-theme/)
 - [summer wedding theme ideas](https://wedding.allwomenstalk.com/summer-wedding-themes/)
-- [bar pros](https://wedding.allwomenstalk.com/pros-and-cons-of-having-an-open-bar-at-your-reception/)
-- [paris themed wedding](https://wedding.allwomenstalk.com/fabulous-ways-to-plan-a-french-themed-wedding-that-will-wow-your-guests/)
-- [pingg invitations](https://lifestyle.allwomenstalk.com/perks-of-using-digital-invitations-for-your-party/)
 - [bridal shower color scheme](https://lifestyle.allwomenstalk.com/fantastic-bridal-shower-themes-that-no-one-will-forget/)
-- [7 Fabulous Ideas to Dress up Your Dinner Table ...](https://cooking.allwomenstalk.com/7-fabulous-ideas-to-dress-up-your-dinner-table/)
-- [7 Tips for Hosting an Awesome Potluck Meal ...](https://cooking.allwomenstalk.com/7-tips-for-hosting-an-awesome-potluck-meal/)
+- [how to deal with bridezilla](https://wedding.allwomenstalk.com/ways-to-avoid-being-a-bridezilla/)
+- [bar pros](https://wedding.allwomenstalk.com/pros-and-cons-of-having-an-open-bar-at-your-reception/)
+- [rustic wedding ideas bridesmaids](https://wedding.allwomenstalk.com/unique-ways-to-rock-the-rustic-wedding-theme/)
+- [literary themed wedding](https://wedding.allwomenstalk.com/absolutely-splendid-ideas-for-a-literary-themed-wedding/)
+- [pingg invitations](https://lifestyle.allwomenstalk.com/perks-of-using-digital-invitations-for-your-party/)
+- [bridezilla meaning](https://wedding.allwomenstalk.com/tips-on-how-to-avoid-becoming-a-bridezilla/)
+- [paris themed wedding](https://wedding.allwomenstalk.com/fabulous-ways-to-plan-a-french-themed-wedding-that-will-wow-your-guests/)
+- [7 Fabulous Ideas to Dress up Your Dinner Table](https://cooking.allwomenstalk.com/7-fabulous-ideas-to-dress-up-your-dinner-table/)
+- [7 Tips for Hosting an Awesome Potluck Meal](https://cooking.allwomenstalk.com/7-tips-for-hosting-an-awesome-potluck-meal/)
 
 ## Site Information
 

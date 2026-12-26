@@ -1,12 +1,12 @@
 ---
-title: "7 Great Reasons to Plan a Small and Intimate Wedding ..."
-description: "Less Sticker Shock; More Unique Venue Options; A Streamlined Guest List; Simplified Planning; A Smaller Wedding Party"
+title: "7 Great Reasons to Plan a Small and Intimate Wedding"
+description: "As tempting as it can be to invite everyone you’ve ever known to share in the excitement of your big day, there are actually plenty of great reasons to…"
 url: "https://wedding.allwomenstalk.com/great-reasons-to-plan-a-small-and-intimate-wedding/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2013-09-14"
 ---
 
-# 7 Great Reasons to Plan a Small and Intimate Wedding ...
+# 7 Great Reasons to Plan a Small and Intimate Wedding
 
 As tempting as it can be to invite everyone you’ve ever known to share in the excitement of your big day, there are actually plenty of great reasons to plan a small and intimate wedding, whether you interpret that to mean one with 10, 50 or even 100 guests. Can’t decide what size celebration is right for you? Check out the following seven reasons to plan a small and intimate wedding, and then continue weighing the pros and cons in order to make whatever decision is best for you, your partner and your families.
 
@@ -42,18 +42,18 @@ Are there any other good reasons to plan a small and intimate wedding that you�
 
 ## Related Posts
 
-- [best sites for wedding registry](https://wedding.allwomenstalk.com/of-the-best-places-to-put-on-your-bridal-registry/)
-- [alternative weddings](https://wedding.allwomenstalk.com/wedding-planning-tips-for-people-who-dont-like-weddings/)
-- [how to plan a quick wedding](https://wedding.allwomenstalk.com/great-advantages-of-planning-a-quick-wedding/)
-- [how to choose a wedding florist](https://wedding.allwomenstalk.com/top-tips-for-choosing-a-wedding-florist/)
-- [fall wedding trends](https://wedding.allwomenstalk.com/cute-fall-wedding-trends-youll-totally-love/)
 - [hawaii wedding favors](https://wedding.allwomenstalk.com/fun-hawaiian-wedding-ideas-for-tying-the-knot-in-paradise/)
-- [diy winter wedding ideas](https://wedding.allwomenstalk.com/charming-winter-wedding-ideas-for-the-wedding-of-your-dreams/)
-- [flashmob wedding proposals](https://wedding.allwomenstalk.com/amazing-marriage-proposals/)
 - [family fights quotes](https://wedding.allwomenstalk.com/ways-to-avoid-family-fights-at-your-wedding/)
+- [fall wedding trends](https://wedding.allwomenstalk.com/cute-fall-wedding-trends-youll-totally-love/)
+- [how to choose a wedding florist](https://wedding.allwomenstalk.com/top-tips-for-choosing-a-wedding-florist/)
+- [flashmob wedding proposals](https://wedding.allwomenstalk.com/amazing-marriage-proposals/)
 - [divorce party outfit](https://love.allwomenstalk.com/tips-to-throwing-a-great-divorce-party/)
-- [7 Tips for Planning a Garden Wedding ...](https://wedding.allwomenstalk.com/tips-for-planning-a-garden-wedding/)
-- [7 Reasons to Have a Destination Wedding ...](https://wedding.allwomenstalk.com/reasons-to-have-a-destination-wedding/)
+- [best sites for wedding registry](https://wedding.allwomenstalk.com/of-the-best-places-to-put-on-your-bridal-registry/)
+- [diy winter wedding ideas](https://wedding.allwomenstalk.com/charming-winter-wedding-ideas-for-the-wedding-of-your-dreams/)
+- [how to plan a quick wedding](https://wedding.allwomenstalk.com/great-advantages-of-planning-a-quick-wedding/)
+- [alternative weddings](https://wedding.allwomenstalk.com/wedding-planning-tips-for-people-who-dont-like-weddings/)
+- [7 Tips for Planning a Garden Wedding](https://wedding.allwomenstalk.com/tips-for-planning-a-garden-wedding/)
+- [7 Reasons to Have a Destination Wedding](https://wedding.allwomenstalk.com/reasons-to-have-a-destination-wedding/)
 
 ## Site Information
 

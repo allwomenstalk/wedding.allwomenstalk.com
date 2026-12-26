@@ -1,12 +1,12 @@
 ---
-title: "7 Alternatives to a Floral Wedding Bouquet ..."
-description: "Button It up; Feathery Feathers; Dried Rye; Fan Yourself; Pinecone Bouquet"
+title: "7 Alternatives to a Floral Wedding Bouquet"
+description: "If you consider yourself an ‘offbeat’ kind of bride and you want to include your own personal touches to your wedding day without being too zany, a great…"
 url: "https://wedding.allwomenstalk.com/alternatives-to-a-floral-wedding-bouquet/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2024-08-02"
 ---
 
-# 7 Alternatives to a Floral Wedding Bouquet ...
+# 7 Alternatives to a Floral Wedding Bouquet
 
 If you consider yourself an ‘offbeat’ kind of bride and you want to include your own personal touches to your wedding day without being too zany, a great idea is to consider alternatives to a floral wedding bouquet. If you’re like me, you want to keep with traditions to a certain degree, but you want to put your own personal stamp on your big day. Here are a few fun, whimsical and even funky alternatives to a floral wedding bouquet for you to consider.
 
@@ -42,18 +42,18 @@ While flowers are always acceptable to carry down the aisle, sometime a fresh ta
 
 ## Related Posts
 
-- [biggest money wasters](https://wedding.allwomenstalk.com/biggest-wedding-money-wasters/)
+- [beach theme wedding invitations](https://wedding.allwomenstalk.com/lovely-lesbian-wedding-invitations/)
 - [where to buy wedding decorations](https://wedding.allwomenstalk.com/places-to-shop-for-wedding-decor/)
 - [cat wedding cake toppers](https://wedding.allwomenstalk.com/same-sex-wedding-cake-toppers/)
-- [beach theme wedding invitations](https://wedding.allwomenstalk.com/lovely-lesbian-wedding-invitations/)
-- [what is cold feet before marriage](https://wedding.allwomenstalk.com/reasons-youve-got-cold-feet-before-your-wedding/)
-- [weird wedding ideas](https://wedding.allwomenstalk.com/crazy-wedding-ideas-youll-never-forget/)
-- [8 year anniversary gift traditional](https://wedding.allwomenstalk.com/first-wedding-anniversary-gift-ideas/)
-- [work wedding shower games](https://wedding.allwomenstalk.com/fun-bridal-shower-games/)
-- [fun wedding photo ideas](https://wedding.allwomenstalk.com/top-most-romantic-wedding-photo-ideas/)
 - [bridal shower toilet paper game](https://wedding.allwomenstalk.com/bridal-shower-games-your-guests-will-love/)
-- [6 Unique Wedding Bouquets That Will Last Forever ....](https://wedding.allwomenstalk.com/6-unique-wedding-bouquets-that-will-last-forever/)
-- [4 Sweet & Simple Wedding Bouquets ...](https://wedding.allwomenstalk.com/4-sweet-simple-wedding-bouquets/)
+- [fun wedding photo ideas](https://wedding.allwomenstalk.com/top-most-romantic-wedding-photo-ideas/)
+- [weird wedding ideas](https://wedding.allwomenstalk.com/crazy-wedding-ideas-youll-never-forget/)
+- [work wedding shower games](https://wedding.allwomenstalk.com/fun-bridal-shower-games/)
+- [biggest money wasters](https://wedding.allwomenstalk.com/biggest-wedding-money-wasters/)
+- [8 year anniversary gift traditional](https://wedding.allwomenstalk.com/first-wedding-anniversary-gift-ideas/)
+- [what is cold feet before marriage](https://wedding.allwomenstalk.com/reasons-youve-got-cold-feet-before-your-wedding/)
+- [6 Unique Wedding Bouquets That Will Last Forever](https://wedding.allwomenstalk.com/6-unique-wedding-bouquets-that-will-last-forever/)
+- [4 Sweet & Simple Wedding Bouquets](https://wedding.allwomenstalk.com/4-sweet-simple-wedding-bouquets/)
 
 ## Site Information
 

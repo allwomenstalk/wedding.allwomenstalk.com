@@ -1,12 +1,12 @@
 ---
-title: "Swoon! These 27 Same-sex Wedding Photos Prove That Love is Love ..."
-description: "Federica & Giulia; Mrs. & Mrs; Bicycle Built for 2; Black and White; The Great Outdoors"
+title: "Swoon! These 27 Same-sex Wedding Photos Prove That Love is Love"
+description: "Love is love, and it knows no boundaries. That's what these super-sweet and swoon-worthy same-sex wedding photos prove, and then some."
 url: "https://wedding.allwomenstalk.com/swoon-these-same-sex-wedding-photos-prove-that-love-is-love/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# Swoon! These 27 Same\-sex Wedding Photos Prove That Love is Love ...
+# Swoon! These 27 Same\-sex Wedding Photos Prove That Love is Love
 
 Love is love, and it knows no boundaries. That's what these super-sweet and swoon-worthy same-sex wedding photos prove, and then some.
 
@@ -144,18 +144,18 @@ Source: [Dressing the Grooms Same Sex](https://web.archive.org/web/http://www.sc
 
 ## Related Posts
 
-- [celebrity rehearsal dinner dress](https://wedding.allwomenstalk.com/overly-elaborate-and-expensive-celebrity-weddings/)
 - [indian wedding girl photo](https://wedding.allwomenstalk.com/how-to-prep-if-invited-to-an-indian-wedding/)
-- [engagement phases](https://wedding.allwomenstalk.com/experiences-you-go-through-when-you-get-engaged/)
-- [angled cut](https://hair.allwomenstalk.com/married-to-the-bob-variations-on-the-classic-cut/)
-- [masculine wedding cakes](https://wedding.allwomenstalk.com/unusual-wedding-cakes-that-you-have-to-see-to-believe/)
-- [kid from wedding crashers](https://wedding.allwomenstalk.com/steal-these-wedding-ideas-from-your-favorite-movies/)
 - [tall groom short bride](https://wedding.allwomenstalk.com/these-are-the-must-take-photos-of-your-wedding-dress/)
-- [watch muriel's wedding online free](https://movies.allwomenstalk.com/wedding-movies-thatll-make-you-yearn-for-the-big-day/)
-- [7 Things to Ask Your Fiancé before Setting a Weddi...](https://wedding.allwomenstalk.com/ask-your-fiance-these-things-before-you-set-the-date/)
+- [engagement phases](https://wedding.allwomenstalk.com/experiences-you-go-through-when-you-get-engaged/)
+- [kid from wedding crashers](https://wedding.allwomenstalk.com/steal-these-wedding-ideas-from-your-favorite-movies/)
+- [masculine wedding cakes](https://wedding.allwomenstalk.com/unusual-wedding-cakes-that-you-have-to-see-to-believe/)
+- [celebrity rehearsal dinner dress](https://wedding.allwomenstalk.com/overly-elaborate-and-expensive-celebrity-weddings/)
+- [7 Things to Ask Your Fiancé before Setting a Wedding Date](https://wedding.allwomenstalk.com/ask-your-fiance-these-things-before-you-set-the-date/)
 - [aita for "outshining" the bride?](https://wedding.allwomenstalk.com/how-to-look-your-best-at-a-wedding-without-overshadowing-the-bride/)
-- [3 Amazing Offbeat Weddings ...](https://wedding.allwomenstalk.com/3-amazing-offbeat-weddings/)
-- [Real Wedding: Sweethearts in San Francisco ...](https://wedding.allwomenstalk.com/real-wedding-sweethearts-in-san-francisco/)
+- [watch muriel's wedding online free](https://movies.allwomenstalk.com/wedding-movies-thatll-make-you-yearn-for-the-big-day/)
+- [angled cut](https://hair.allwomenstalk.com/married-to-the-bob-variations-on-the-classic-cut/)
+- [3 Amazing Offbeat Weddings](https://wedding.allwomenstalk.com/3-amazing-offbeat-weddings/)
+- [Real Wedding: Sweethearts in San Francisco](https://wedding.allwomenstalk.com/real-wedding-sweethearts-in-san-francisco/)
 
 ## Site Information
 

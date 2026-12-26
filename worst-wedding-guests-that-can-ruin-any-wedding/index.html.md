@@ -1,12 +1,12 @@
 ---
-title: "7 Worst Wedding Guests That Can Ruin Any Wedding ..."
-description: "The Ex; The Crazy Relative; The Girl Who Wants to Upstage You; The Boozer; The Kids"
+title: "7 Worst Wedding Guests That Can Ruin Any Wedding"
+description: "Nothing can ruin a wedding faster than having one of the worst wedding guests in attendance."
 url: "https://wedding.allwomenstalk.com/worst-wedding-guests-that-can-ruin-any-wedding/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Worst Wedding Guests That Can Ruin Any Wedding ...
+# 7 Worst Wedding Guests That Can Ruin Any Wedding
 
 Nothing can ruin a wedding faster than having one of the worst wedding guests in attendance. There are several types that can make your day all about them instead of you, and those are the people you want to leave off the invitation list. As the day approaches, be on the lookout and cut down your guest list by eliminating the worst wedding guests.
 
@@ -42,18 +42,18 @@ If your wedding is coming up, examine your invitation list and be careful not to
 
 ## Related Posts
 
-- [grey and blue wedding theme](https://wedding.allwomenstalk.com/gorgeous-wedding-color-schemes-for/)
-- [harry potter wedding centerpieces](https://wedding.allwomenstalk.com/magical-ways-to-have-a-harry-potter-wedding/)
-- [lisa robertson marriage](https://wedding.allwomenstalk.com/ways-to-handle-pressure-to-get-married/)
-- [i have cold feet about getting married](https://wedding.allwomenstalk.com/things-to-do-if-you-get-cold-feet-before-your-wedding/)
-- [best dance moves to break out at a wedding](https://wedding.allwomenstalk.com/best-wedding-dance-videos/)
-- [outdoor wedding flower decorations](https://wedding.allwomenstalk.com/stunning-wedding-flower-arrangements-to-inspire-you/)
-- [how much did kim kardashian's wedding cost](https://celebs.allwomenstalk.com/ridiculous-things-about-kim-kardashians-wedding/)
-- [alternative marriage arrangements](https://love.allwomenstalk.com/alternatives-to-traditional-marriage-many-women-are-embracing/)
-- [briana evigan married](https://wedding.allwomenstalk.com/beautiful-wedding-videos-that-will-make-you-teary-eyed/)
 - [the week before the wedding](https://wedding.allwomenstalk.com/things-you-should-do-the-week-before-your-wedding/)
-- [8 Potential Wedding Disasters …](https://wedding.allwomenstalk.com/8-potential-wedding-disasters/)
-- [7 No-Nos at a Bachelorette Party ...](https://wedding.allwomenstalk.com/7-no-nos-at-a-bachelorette-party/)
+- [best dance moves to break out at a wedding](https://wedding.allwomenstalk.com/best-wedding-dance-videos/)
+- [grey and blue wedding theme](https://wedding.allwomenstalk.com/gorgeous-wedding-color-schemes-for/)
+- [briana evigan married](https://wedding.allwomenstalk.com/beautiful-wedding-videos-that-will-make-you-teary-eyed/)
+- [alternative marriage arrangements](https://love.allwomenstalk.com/alternatives-to-traditional-marriage-many-women-are-embracing/)
+- [lisa robertson marriage](https://wedding.allwomenstalk.com/ways-to-handle-pressure-to-get-married/)
+- [harry potter wedding centerpieces](https://wedding.allwomenstalk.com/magical-ways-to-have-a-harry-potter-wedding/)
+- [i have cold feet about getting married](https://wedding.allwomenstalk.com/things-to-do-if-you-get-cold-feet-before-your-wedding/)
+- [how much did kim kardashian's wedding cost](https://celebs.allwomenstalk.com/ridiculous-things-about-kim-kardashians-wedding/)
+- [outdoor wedding flower decorations](https://wedding.allwomenstalk.com/stunning-wedding-flower-arrangements-to-inspire-you/)
+- [8 Potential Wedding Disasters](https://wedding.allwomenstalk.com/8-potential-wedding-disasters/)
+- [7 No-Nos at a Bachelorette Party](https://wedding.allwomenstalk.com/7-no-nos-at-a-bachelorette-party/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "A Spunk Filled Engagement Shoot in NYC ..."
-description: "A Colorful Setting...; Laughter in the Air...; Smile...; Food Truck Heaven...; We All Scream..."
+title: "A Spunk Filled Engagement Shoot in NYC"
+description: "When you have ice cream, food trucks, New York City , and spunky personalities like these two wonderful souls, there isn't anything else you need but…"
 url: "https://wedding.allwomenstalk.com/a-spunk-filled-engagement-shoot-in-nyc/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2022-07-17"
 ---
 
-# A Spunk Filled Engagement Shoot in NYC ...
+# A Spunk Filled Engagement Shoot in NYC
 
 When you have ice cream, food trucks, **New York City**, and spunky personalities like these two wonderful souls, there isn't anything else you need but fantastic **photographers** like Kristin and Steven from [Photomuse](https://www.photomuse.com/). As soon as I saw these fun, creative **engagement photos** I knew I had to share them and wait until you see their wedding...coming up later today!
 
@@ -68,18 +68,18 @@ This photo just says to me, "Are you looking at us?"...."Are we done yet, we wou
 
 ## Related Posts
 
-- [niecy nash photos](https://celebs.allwomenstalk.com/nash-wears-yellow-on-live/)
-- [kourtney kardashian mude](https://celebs.allwomenstalk.com/kourtney-keeps-it-fashionable/)
 - [bethenny frankel pregnancy](https://celebs.allwomenstalk.com/bethenny-pregnant-in-the-city/)
-- [emma thompson photos](https://celebs.allwomenstalk.com/5-photos-of-emma-in-london/)
 - [6 Photos of Happy Birthday Claire!](https://celebs.allwomenstalk.com/happy-birthday-claire-2/)
-- [amandah dominic](https://celebs.allwomenstalk.com/amanda-and-dominic-check-in/)
 - [cast of the backup plan movie](https://celebs.allwomenstalk.com/the-back-up-plan-premiere/)
+- [kourtney kardashian mude](https://celebs.allwomenstalk.com/kourtney-keeps-it-fashionable/)
 - [ringless finger](https://celebs.allwomenstalk.com/winslets-ringless-finger/)
-- [serena william hot](https://celebs.allwomenstalk.com/serenas-day-at-the-beach/)
 - [yasmine zeroc](https://celebs.allwomenstalk.com/camilla-gets-a-push/)
+- [amandah dominic](https://celebs.allwomenstalk.com/amanda-and-dominic-check-in/)
+- [emma thompson photos](https://celebs.allwomenstalk.com/5-photos-of-emma-in-london/)
+- [serena william hot](https://celebs.allwomenstalk.com/serenas-day-at-the-beach/)
+- [niecy nash photos](https://celebs.allwomenstalk.com/nash-wears-yellow-on-live/)
 - [Real Wedding: Get Your Party on in New Jersey!](https://wedding.allwomenstalk.com/real-wedding-get-your-party-on-in-new-jersey/)
-- [Real Wedding: Sweethearts in San Francisco ...](https://wedding.allwomenstalk.com/real-wedding-sweethearts-in-san-francisco/)
+- [Real Wedding: Sweethearts in San Francisco](https://wedding.allwomenstalk.com/real-wedding-sweethearts-in-san-francisco/)
 
 ## Site Information
 

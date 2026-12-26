@@ -1,12 +1,12 @@
 ---
-title: "7 Wedding Decisions That He Should Be Making or Have Input on ..."
-description: "Honeymoon Location; His Best Man; Flavor of the Cake; The Music; The Gift Registry"
+title: "7 Wedding Decisions That He Should Be Making or Have Input on"
+description: "Even if your guy claims he is fine with any decision you make for the wedding, there are some wedding decisions that he should be making or at least have…"
 url: "https://wedding.allwomenstalk.com/wedding-decisions-that-he-should-be-making-or-have-input-on/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Wedding Decisions That He Should Be Making or Have Input on ...
+# 7 Wedding Decisions That He Should Be Making or Have Input on
 
 Even if your guy claims he is fine with any decision you make for the wedding, there are some wedding decisions that he should be making or at least have an input on. Some of the wedding decisions are things he probably won’t care about. Usually those are things such as what colors you choose or the flowers you like. But other things will matter to him. Let’s talk about a few of those.
 
@@ -42,18 +42,18 @@ There are a lot of details that most grooms are happy to leave to their brides. 
 
 ## Related Posts
 
-- [7 Reasons to Hire a Wedding Planner and Avoid Beco...](https://wedding.allwomenstalk.com/reasons-to-hire-a-wedding-planner-and-avoid-becoming-a-bridezilla/)
-- [cut your wedding guest list](https://wedding.allwomenstalk.com/questions-to-ask-yourself-when-cutting-down-your-wedding-guest-list/)
-- [wedding guest list test](https://wedding.allwomenstalk.com/questions-to-ask-yourself-when-creating-your-wedding-guest-list/)
-- [kitchen registry list](https://wedding.allwomenstalk.com/kitchen-essentials-to-include-in-your-wedding-registry/)
-- [The Definitive Checklist for Booking Your Wedding ...](https://wedding.allwomenstalk.com/questions-to-ask-about-your-wedding-venue/)
-- [7 Ways to Be a Happier Bride ...](https://wedding.allwomenstalk.com/ways-to-be-a-happier-bride/)
-- [7 Subtle Personalized Touches to Add to Your Weddi...](https://wedding.allwomenstalk.com/subtle-personalized-touches-to-add-to-your-wedding/)
-- [la maximalist eyeshadow primped](https://wedding.allwomenstalk.com/ways-to-add-fragrance-in-your-wedding/)
+- [7 Wedding Checklists You Need to Make](https://wedding.allwomenstalk.com/wedding-checklists-you-need-to-make/)
+- [7 Reasons to Hire a Wedding Planner and Avoid Becoming a Bridezilla](https://wedding.allwomenstalk.com/reasons-to-hire-a-wedding-planner-and-avoid-becoming-a-bridezilla/)
 - [planning outdoor wedding](https://wedding.allwomenstalk.com/things-to-consider-when-youre-planning-an-outdoor-wedding/)
-- [7 Wedding Checklists You Need to Make ...](https://wedding.allwomenstalk.com/wedding-checklists-you-need-to-make/)
-- [7 Life Lessons to Teach Your Son ...](https://parenting.allwomenstalk.com/7-life-lessons-to-teach-your-son/)
-- [7 Mistakes Couples Sometimes Make ...](https://allwomenstalk.com/7-mistakes-couples-sometimes-make/)
+- [7 Ways to Be a Happier Bride](https://wedding.allwomenstalk.com/ways-to-be-a-happier-bride/)
+- [la maximalist eyeshadow primped](https://wedding.allwomenstalk.com/ways-to-add-fragrance-in-your-wedding/)
+- [7 Subtle Personalized Touches to Add to Your Wedding](https://wedding.allwomenstalk.com/subtle-personalized-touches-to-add-to-your-wedding/)
+- [wedding guest list test](https://wedding.allwomenstalk.com/questions-to-ask-yourself-when-creating-your-wedding-guest-list/)
+- [cut your wedding guest list](https://wedding.allwomenstalk.com/questions-to-ask-yourself-when-cutting-down-your-wedding-guest-list/)
+- [kitchen registry list](https://wedding.allwomenstalk.com/kitchen-essentials-to-include-in-your-wedding-registry/)
+- [The Definitive Checklist for Booking Your Wedding Venue](https://wedding.allwomenstalk.com/questions-to-ask-about-your-wedding-venue/)
+- [7 Life Lessons to Teach Your Son](https://parenting.allwomenstalk.com/7-life-lessons-to-teach-your-son/)
+- [7 Mistakes Couples Sometimes Make](https://allwomenstalk.com/7-mistakes-couples-sometimes-make/)
 
 ## Site Information
 

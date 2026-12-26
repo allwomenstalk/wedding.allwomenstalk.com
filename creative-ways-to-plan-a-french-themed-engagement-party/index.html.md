@@ -1,12 +1,12 @@
 ---
-title: "9 Creative Ways to Plan a French-themed Engagement Party ..."
-description: "An Ode to Love Locks; Au Cafe; Wine Country; Eiffel Tower Centerpieces; Les Macarons"
+title: "9 Creative Ways to Plan a French-themed Engagement Party"
+description: "Whether you are French or an enthusiastic francophile, you will surely get a kick out of these creative ways to plan a French-themed engagement party!"
 url: "https://wedding.allwomenstalk.com/creative-ways-to-plan-a-french-themed-engagement-party/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 9 Creative Ways to Plan a French\-themed Engagement Party ...
+# 9 Creative Ways to Plan a French\-themed Engagement Party
 
 Whether you are French or an enthusiastic francophile, you will surely get a kick out of these creative ways to plan a French-themed engagement party! You can always go the traditional route and book a venue in one of the popular tourist destinations in France. However, the best way to be kind to your wallet and save money for your actual wedding is by calling inspiration from this beautiful country instead. This list of ideas for a French-themed engagement party will keep you in tune with your inventive and travel-savvy side!
 
@@ -52,16 +52,16 @@ Because of my French heritage, I find myself excited at the thought of these Fre
 
 - [his unforgettable fiancee](https://wedding.allwomenstalk.com/unforgettable-wedding-gifts-your-fiance-will-love/)
 - [edgy updos](https://hair.allwomenstalk.com/wedding-updos-you-dont-want-to-miss/)
-- [family fights quotes](https://wedding.allwomenstalk.com/ways-to-avoid-family-fights-at-your-wedding/)
-- [fall wedding trends](https://wedding.allwomenstalk.com/cute-fall-wedding-trends-youll-totally-love/)
 - [vow writing tips](https://wedding.allwomenstalk.com/invaluable-wedding-vow-tips-that-will-help-you-write-your-own/)
-- [hawaii wedding favors](https://wedding.allwomenstalk.com/fun-hawaiian-wedding-ideas-for-tying-the-knot-in-paradise/)
 - [unique centerpieces wedding](https://wedding.allwomenstalk.com/creative-and-unusual-wedding-centerpiece-ideas-to-try/)
 - [wedding registry essentials](https://wedding.allwomenstalk.com/classic-home-essentials-to-include-in-your-wedding-registry/)
 - [carnival wedding theme](https://wedding.allwomenstalk.com/awesome-carnival-wedding-ideas-for-the-best-day-ever/)
 - [intimate wedding benefits](https://wedding.allwomenstalk.com/great-reasons-to-plan-a-small-and-intimate-wedding/)
-- [6 Ways to Plan a Fairytale Wedding ...](https://wedding.allwomenstalk.com/ways-to-plan-a-fairytale-wedding/)
-- [7 Things to do with Your Fiancé ...](https://allwomenstalk.com/7-things-to-do-with-your-fiance/)
+- [hawaii wedding favors](https://wedding.allwomenstalk.com/fun-hawaiian-wedding-ideas-for-tying-the-knot-in-paradise/)
+- [family fights quotes](https://wedding.allwomenstalk.com/ways-to-avoid-family-fights-at-your-wedding/)
+- [fall wedding trends](https://wedding.allwomenstalk.com/cute-fall-wedding-trends-youll-totally-love/)
+- [6 Ways to Plan a Fairytale Wedding](https://wedding.allwomenstalk.com/ways-to-plan-a-fairytale-wedding/)
+- [7 Things to do with Your Fiancé](https://allwomenstalk.com/7-things-to-do-with-your-fiance/)
 
 ## Site Information
 

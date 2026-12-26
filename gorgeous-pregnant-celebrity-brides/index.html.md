@@ -1,12 +1,12 @@
 ---
-title: "7 Gorgeous Pregnant Celebrity Brides ..."
-description: "Drew Barrymore...; Bethenny Frankel...; Julianna Margulies...; Alicia Keys...; Lily Allen..."
+title: "7 Gorgeous Pregnant Celebrity Brides"
+description: "Sometimes brides get engaged and have a little surprise before they walk down the aisle and in many cases they like to keep it a secret if they can."
 url: "https://wedding.allwomenstalk.com/gorgeous-pregnant-celebrity-brides/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Gorgeous Pregnant Celebrity Brides ...
+# 7 Gorgeous Pregnant Celebrity Brides
 
 Sometimes brides get engaged and have a little surprise before they walk down the aisle and in many cases they like to keep it a secret if they can. Some of these **pregnant celebrity brides** embraced their bump while others tried to find a dress that would cover up their impending baby news. Here are** 7 Gorgeous Pregnant Celebrity Brides** who were glowing as mommies-to-be...
 
@@ -64,18 +64,18 @@ Whether you embrace your bump in a tight, belly hugging gown or you decide to hi
 
 ## Related Posts
 
-- [celebs with rosacea](https://skincare.allwomenstalk.com/hot-celebs-with-skincare-issues/)
-- [is natalie portman smart](https://celebs.allwomenstalk.com/super-smart-celebrities/)
-- [celebrity girl crush list](https://celebs.allwomenstalk.com/fabulous-celebrities-its-okay-to-have-a-girl-crush-on/)
-- [dilf celebs](https://celebs.allwomenstalk.com/gorgeous-celebrities-both-men-and-women-drool-over/)
-- [stephenie meyer twilight cameo](https://movies.allwomenstalk.com/writers-who-made-a-cameo-appearance/)
-- [edward cullen sixpack](https://celebs.allwomenstalk.com/top-hot-actors-who-should-play-christian-grey/)
-- [hot hollywood news](https://celebs.allwomenstalk.com/hot-hollywood-stars-with-troubled-pasts/)
 - [rihanna no make up](https://celebs.allwomenstalk.com/no-makeup-celebrities-that-look-great/)
+- [hot hollywood news](https://celebs.allwomenstalk.com/hot-hollywood-stars-with-troubled-pasts/)
+- [stephenie meyer twilight cameo](https://movies.allwomenstalk.com/writers-who-made-a-cameo-appearance/)
+- [dilf celebs](https://celebs.allwomenstalk.com/gorgeous-celebrities-both-men-and-women-drool-over/)
+- [edward cullen sixpack](https://celebs.allwomenstalk.com/top-hot-actors-who-should-play-christian-grey/)
 - [best front men](https://celebs.allwomenstalk.com/hottest-band-front-men/)
+- [is natalie portman smart](https://celebs.allwomenstalk.com/super-smart-celebrities/)
+- [celebs with rosacea](https://skincare.allwomenstalk.com/hot-celebs-with-skincare-issues/)
+- [celebrity girl crush list](https://celebs.allwomenstalk.com/fabulous-celebrities-its-okay-to-have-a-girl-crush-on/)
 - [celebrities in trouble with the law](https://celebs.allwomenstalk.com/celebrities-who-have-been-in-trouble-with-the-law/)
-- [5 Real Brides That Will Catch Your Eye ...](https://wedding.allwomenstalk.com/5-real-brides-that-will-catch-your-eye/)
-- [5 Bridal Looks Right from the Golden Globes ...](https://wedding.allwomenstalk.com/5-bridal-looks-right-from-the-golden-globes/)
+- [5 Real Brides That Will Catch Your Eye](https://wedding.allwomenstalk.com/5-real-brides-that-will-catch-your-eye/)
+- [5 Bridal Looks Right from the Golden Globes](https://wedding.allwomenstalk.com/5-bridal-looks-right-from-the-golden-globes/)
 
 ## Site Information
 

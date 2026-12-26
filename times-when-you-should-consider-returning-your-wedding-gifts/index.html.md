@@ -1,12 +1,12 @@
 ---
-title: "7 Times when You Should Consider Returning Your Wedding Gifts ..."
-description: "You Have Duplicates; You Really Hate It; It Doesn’t Go with Anything; It Isn’t Practical; You Have Something Very Similar"
+title: "7 Times when You Should Consider Returning Your Wedding Gifts"
+description: "Returning your wedding gifts can be a difficult decision to make. You may feel guilty if you return a wedding gift."
 url: "https://wedding.allwomenstalk.com/times-when-you-should-consider-returning-your-wedding-gifts/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Times when You Should Consider Returning Your Wedding Gifts ...
+# 7 Times when You Should Consider Returning Your Wedding Gifts
 
 Returning your wedding gifts can be a difficult decision to make. You may feel guilty if you return a wedding gift. But the truth is that the gift is yours and it is your decision to make. These are 7 times when you should consider returning your wedding gifts and there are others, too. I hope it offers you some reassurance in your decision to keep or return a wedding gift.
 
@@ -42,18 +42,18 @@ These are 7 times when you may want to choose to return a wedding gift. What oth
 
 ## Related Posts
 
-- [divergent theme](https://wedding.allwomenstalk.com/ways-to-have-a-divergent-themed-wedding/)
-- [wedding shape](https://fitness.allwomenstalk.com/easy-ways-to-shape-up-for-your-wedding-day/)
-- [best dance moves to break out at a wedding](https://wedding.allwomenstalk.com/best-wedding-dance-videos/)
-- [unconventional wedding venues](https://wedding.allwomenstalk.com/unconventional-wedding-venues-that-are-absolutely-beautiful/)
+- [how to say yes to being a bridesmaid](https://wedding.allwomenstalk.com/things-you-should-know-about-being-a-bridesmaid-that-you-probably-dont/)
+- [timeless wedding band](https://wedding.allwomenstalk.com/wedding-bands-with-show-stopping-yet-timeless-style/)
 - [wedding dress shopping mistakes](https://wedding.allwomenstalk.com/common-wedding-dress-shopping-mistakes-to-stay-away-from/)
 - [groom carries bride across threshold](https://wedding.allwomenstalk.com/wedding-traditions-and-their-origins/)
-- [timeless wedding band](https://wedding.allwomenstalk.com/wedding-bands-with-show-stopping-yet-timeless-style/)
-- [the week before the wedding](https://wedding.allwomenstalk.com/things-you-should-do-the-week-before-your-wedding/)
+- [wedding shape](https://fitness.allwomenstalk.com/easy-ways-to-shape-up-for-your-wedding-day/)
+- [divergent theme](https://wedding.allwomenstalk.com/ways-to-have-a-divergent-themed-wedding/)
+- [unconventional wedding venues](https://wedding.allwomenstalk.com/unconventional-wedding-venues-that-are-absolutely-beautiful/)
 - [wedding crashers negativity](https://wedding.allwomenstalk.com/worst-wedding-guests-that-can-ruin-any-wedding/)
-- [how to say yes to being a bridesmaid](https://wedding.allwomenstalk.com/things-you-should-know-about-being-a-bridesmaid-that-you-probably-dont/)
-- [7 Tips for Buying Wedding Gifts ...](https://wedding.allwomenstalk.com/7-tips-for-buying-wedding-gifts/)
-- [6 Classic Wedding Gift Ideas You Can't Go Wrong wi...](https://wedding.allwomenstalk.com/classic-wedding-gift-ideas-you-cant-go-wrong-with/)
+- [the week before the wedding](https://wedding.allwomenstalk.com/things-you-should-do-the-week-before-your-wedding/)
+- [best dance moves to break out at a wedding](https://wedding.allwomenstalk.com/best-wedding-dance-videos/)
+- [7 Tips for Buying Wedding Gifts](https://wedding.allwomenstalk.com/7-tips-for-buying-wedding-gifts/)
+- [6 Classic Wedding Gift Ideas You Can't Go Wrong with](https://wedding.allwomenstalk.com/classic-wedding-gift-ideas-you-cant-go-wrong-with/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "15 Swoon-worthy Indian Wedding Dresses You Need to See to Believe ..."
-description: "It’s All in the Details; Princess Vibes; Say Yes to Royal Blue!; Traditional Red; Icy Tones and Intricate Details"
+title: "15 Swoon-worthy Indian Wedding Dresses You Need to See to Believe"
+description: "I love looking at gorgeous Indian wedding dresses . They are so beautiful, so much fun, with so much color!"
 url: "https://wedding.allwomenstalk.com/swoon-worthy-indian-wedding-dresses-you-need-to-see-to-believe/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2017-08-05"
 ---
 
-# 15 Swoon\-worthy Indian Wedding Dresses You Need to See to Believe ...
+# 15 Swoon\-worthy Indian Wedding Dresses You Need to See to Believe
 
 I love looking at gorgeous **Indian wedding dresses**. They are so beautiful, so much fun, with so much color! Indian dresses are also all about those details. They can be very versatile, ranging from a simple white gown to a colorful floral garden! Who knows you might get some inspo for your very own wedding dress or maybe an evening gown. Feast your eyes on these gorgeous Indian wedding gowns!
 
@@ -76,18 +76,18 @@ Photo credits: @TheCrimsonbride and @Wedmegood (Instagram)
 
 ## Related Posts
 
+- [sharon stone turtleneck](https://fashion.allwomenstalk.com/dresses-throughout-history-that-have-caused-timeless-scandals/)
 - [plus size halloween costumes for couples](https://lifestyle.allwomenstalk.com/flattering-halloween-costumes-for-plus-size-women/)
-- [perfect wedding dress](https://wedding.allwomenstalk.com/wedding-dress-tips-you-should-consider-to-pick-the-perfect-dress/)
-- [bohemian gown for wedding](https://wedding.allwomenstalk.com/bohemian-bridal-gown-inspiration/)
 - [red dress model](https://fashion.allwomenstalk.com/how-to-wear-a-red-dress-like-a-model/)
 - [maykool dresses](https://fashion.allwomenstalk.com/sexy-dresses-for-valentines-day/)
-- [sharon stone turtleneck](https://fashion.allwomenstalk.com/dresses-throughout-history-that-have-caused-timeless-scandals/)
-- [beautiful bridesmaids](https://wedding.allwomenstalk.com/bridesmaid-dresses-youll-want-to-wear/)
-- [wedding dress silhouette guide](https://wedding.allwomenstalk.com/wedding-dress-style-guide/)
-- [what mother of the bride should wear](https://wedding.allwomenstalk.com/what-should-the-mother-of-the-bride-wear/)
 - [costumes around the world images](https://fashion.allwomenstalk.com/traditional-costumes-around-the-world/)
-- [5 Real Brides That Will Catch Your Eye ...](https://wedding.allwomenstalk.com/5-real-brides-that-will-catch-your-eye/)
-- [5 Wedding Dresses to Inspire Your Inner Princess ....](https://wedding.allwomenstalk.com/5-wedding-dresses-to-inspire-your-inner-princess/)
+- [bohemian gown for wedding](https://wedding.allwomenstalk.com/bohemian-bridal-gown-inspiration/)
+- [beautiful bridesmaids](https://wedding.allwomenstalk.com/bridesmaid-dresses-youll-want-to-wear/)
+- [perfect wedding dress](https://wedding.allwomenstalk.com/wedding-dress-tips-you-should-consider-to-pick-the-perfect-dress/)
+- [what mother of the bride should wear](https://wedding.allwomenstalk.com/what-should-the-mother-of-the-bride-wear/)
+- [wedding dress silhouette guide](https://wedding.allwomenstalk.com/wedding-dress-style-guide/)
+- [5 Real Brides That Will Catch Your Eye](https://wedding.allwomenstalk.com/5-real-brides-that-will-catch-your-eye/)
+- [5 Wedding Dresses to Inspire Your Inner Princess](https://wedding.allwomenstalk.com/5-wedding-dresses-to-inspire-your-inner-princess/)
 
 ## Site Information
 

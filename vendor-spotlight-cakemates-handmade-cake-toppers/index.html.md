@@ -1,12 +1,12 @@
 ---
-title: "Vendor Spotlight: \"CakeMates\" Handmade Cake Toppers ..."
-description: "Handmade work always amazes me and when I came across CakeMates , who started following me on twitter, I was just in awe of Kylie's gorgeous personalized cake…"
+title: "Vendor Spotlight: \"CakeMates\" Handmade Cake Toppers"
+description: "Handmade work always amazes me and when I came across CakeMates , who started following me on twitter, I was just in awe of Kylie's gorgeous personalized…"
 url: "https://wedding.allwomenstalk.com/vendor-spotlight-cakemates-handmade-cake-toppers/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2022-07-19"
 ---
 
-# Vendor Spotlight: "CakeMates" Handmade Cake Toppers ...
+# Vendor Spotlight: "CakeMates" Handmade Cake Toppers
 
 Handmade work always amazes me and when I came across [CakeMates](http://survey-smiles.com/), who started following me on twitter, I was just in awe of Kylie's gorgeous **personalized cake toppers**. The beautiful details, the quirky accessories, the smiles of the clay bride and groom, all just warmed my heart with happiness! How incredible is the newlywed couple on the elephant...continue reading to find out more about this cake topper and our **Vendor Spotlight** on [CakeMates](http://www.cakemates.co.uk/)**Handmade Cake Toppers**...
 Getting to Know CakeMates...
@@ -59,18 +59,18 @@ We're so happy to learn more about Kylie and her beautiful handmade cake toppers
 
 ## Related Posts
 
-- [Vendor Spotlight: Wedding Stamps ...](https://wedding.allwomenstalk.com/vendor-spotlight-wedding-stamps/)
-- [Vendor Spotlight: Rice Butterflies ...](https://wedding.allwomenstalk.com/vendor-spotlight-rice-butterflies/)
-- [Vendor Spotlight: the Favour Shoppe ...](https://wedding.allwomenstalk.com/vendor-spotlight-the-favour-shoppe/)
-- [Vendor Spotlight: Vow Muse ...](https://wedding.allwomenstalk.com/vendor-spotlight-vow-muse/)
-- [Real Wedding: Handmade with Love ...](https://wedding.allwomenstalk.com/real-wedding-handmade-with-love/)
-- [Vendor Spotlight: Jolie Papeterie Boutique ...](https://wedding.allwomenstalk.com/vendor-spotlight-jolie-papeterie-boutique/)
-- [Vendor Spotlight: Invitations by Dawn ...](https://wedding.allwomenstalk.com/vendor-spotlight-invitations-by-dawn/)
-- [Vendor Spotlight: Oceanside Designs ...](https://wedding.allwomenstalk.com/vendor-spotlight-oceanside-designs/)
-- [Getting to Know Charmaine's Cupcakes ...](https://thecrepescafe.com/getting-to-know-charmaines-cupcakes/)
-- [Giveaway Contest: CupcakeTree Handmade Rubber Stam...](https://lifestyle.allwomenstalk.com/giveaway-contest-cupcaketree-handmade-rubber-stamp/)
-- [Giveaway Contest Winner: Cupcake Tree Handmade Sta...](https://lifestyle.allwomenstalk.com/giveaway-contest-winner-cupcake-tree-handmade-stamp/)
-- [13 Darling DIY Gift Toppers ...](https://diy.allwomenstalk.com/darling-diy-gift-toppers/)
+- [Vendor Spotlight: Wedding Stamps](https://wedding.allwomenstalk.com/vendor-spotlight-wedding-stamps/)
+- [Vendor Spotlight: Rice Butterflies](https://wedding.allwomenstalk.com/vendor-spotlight-rice-butterflies/)
+- [Vendor Spotlight: the Favour Shoppe](https://wedding.allwomenstalk.com/vendor-spotlight-the-favour-shoppe/)
+- [Vendor Spotlight: Vow Muse](https://wedding.allwomenstalk.com/vendor-spotlight-vow-muse/)
+- [Real Wedding: Handmade with Love](https://wedding.allwomenstalk.com/real-wedding-handmade-with-love/)
+- [Vendor Spotlight: Jolie Papeterie Boutique](https://wedding.allwomenstalk.com/vendor-spotlight-jolie-papeterie-boutique/)
+- [Vendor Spotlight: Invitations by Dawn](https://wedding.allwomenstalk.com/vendor-spotlight-invitations-by-dawn/)
+- [Vendor Spotlight: Oceanside Designs](https://wedding.allwomenstalk.com/vendor-spotlight-oceanside-designs/)
+- [Getting to Know Charmaine's Cupcakes](https://thecrepescafe.com/getting-to-know-charmaines-cupcakes/)
+- [Giveaway Contest: CupcakeTree Handmade Rubber Stamp](https://lifestyle.allwomenstalk.com/giveaway-contest-cupcaketree-handmade-rubber-stamp/)
+- [Giveaway Contest Winner: Cupcake Tree Handmade Stamp](https://lifestyle.allwomenstalk.com/giveaway-contest-winner-cupcake-tree-handmade-stamp/)
+- [13 Darling DIY Gift Toppers](https://diy.allwomenstalk.com/darling-diy-gift-toppers/)
 
 ## Site Information
 

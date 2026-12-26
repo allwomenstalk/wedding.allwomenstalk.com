@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons You've Got Cold Feet before Your Wedding ..."
-description: "The Right Person…; What if It’s a Disaster…; Hidden Motives…; Did I Pick the Right Dress…; Am I Ready…"
+title: "7 Reasons You've Got Cold Feet before Your Wedding"
+description: "Did you get cold feet before your wedding?"
 url: "https://wedding.allwomenstalk.com/reasons-youve-got-cold-feet-before-your-wedding/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2013-03-30"
 ---
 
-# 7 Reasons You've Got Cold Feet before Your Wedding ...
+# 7 Reasons You've Got Cold Feet before Your Wedding
 
 Did you get cold feet before your wedding? Whether you’ve been looking forward to your big day since you were a little girl or you didn’t really think about it until your other half popped the question, getting married is undeniably a big event. Not only are you making a lifetime commitment to your relationship, but you’ve got a whole day planned, and family and friends often travel from miles away to attend. Wedding jitters don’t signify a disaster, though – here are the top reasons for getting cold feet before your wedding.
 
@@ -42,18 +42,18 @@ Remember that it can be very easy to confuse excitement and anxiety with wedding
 
 ## Related Posts
 
-- [all white wedding ideas](https://wedding.allwomenstalk.com/wedding-themes-that-everyone-will-love/)
-- [what to prepare for a catholic wedding](https://wedding.allwomenstalk.com/tips-on-how-to-plan-a-catholic-wedding/)
-- [memorial table ideas](https://wedding.allwomenstalk.com/heartfelt-wedding-memorial-ideas/)
-- [castel germania](https://wedding.allwomenstalk.com/wonderful-castles-for-romantic-weddings/)
-- [wedding escort card ideas](https://wedding.allwomenstalk.com/unique-wedding-escort-card-ideas/)
-- [metallic wedding theme](https://wedding.allwomenstalk.com/gorgeous-ideas-for-metallic-wedding-theme/)
-- [marriage problems quotes](https://wedding.allwomenstalk.com/of-the-best-quotes-about-marriage/)
-- [retro style wedding](https://wedding.allwomenstalk.com/ideas-for-a-retro-themed-wedding/)
-- [best gift for friend's wedding female](https://wedding.allwomenstalk.com/wedding-gifts-for-your-best-friends/)
 - [good ideas for wedding registry](https://wedding.allwomenstalk.com/unique-wedding-registry-ideas/)
-- [7 Signs You Should Call off the Wedding... ...](https://wedding.allwomenstalk.com/7-signs-you-should-call-off-the-wedding/)
-- [7 Reasons to Not Get Married ...](https://love.allwomenstalk.com/reasons-to-not-get-married/)
+- [metallic wedding theme](https://wedding.allwomenstalk.com/gorgeous-ideas-for-metallic-wedding-theme/)
+- [wedding escort card ideas](https://wedding.allwomenstalk.com/unique-wedding-escort-card-ideas/)
+- [all white wedding ideas](https://wedding.allwomenstalk.com/wedding-themes-that-everyone-will-love/)
+- [marriage problems quotes](https://wedding.allwomenstalk.com/of-the-best-quotes-about-marriage/)
+- [what to prepare for a catholic wedding](https://wedding.allwomenstalk.com/tips-on-how-to-plan-a-catholic-wedding/)
+- [retro style wedding](https://wedding.allwomenstalk.com/ideas-for-a-retro-themed-wedding/)
+- [castel germania](https://wedding.allwomenstalk.com/wonderful-castles-for-romantic-weddings/)
+- [best gift for friend's wedding female](https://wedding.allwomenstalk.com/wedding-gifts-for-your-best-friends/)
+- [memorial table ideas](https://wedding.allwomenstalk.com/heartfelt-wedding-memorial-ideas/)
+- [7 Signs You Should Call off the Wedding](https://wedding.allwomenstalk.com/7-signs-you-should-call-off-the-wedding/)
+- [7 Reasons to Not Get Married](https://love.allwomenstalk.com/reasons-to-not-get-married/)
 
 ## Site Information
 

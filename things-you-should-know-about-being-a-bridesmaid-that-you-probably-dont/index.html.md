@@ -1,12 +1,12 @@
 ---
-title: "7 Things You Should Know about Being a Bridesmaid (That You Probably Don't) ..."
-description: "You Don’t Have to Say YES; There is No Such Thing as NO; You WILL Have Your Hair and Makeup Done; It WILL Be Expensive; Schedule out Time"
+title: "7 Things You Should Know about Being a Bridesmaid (That You Probably Don't)"
+description: "So I’ve spent about a year and a half being my best friend’s Maid Of Honor, and with that I’ve picked up on a few tips, so I’ve created a list of the 7…"
 url: "https://wedding.allwomenstalk.com/things-you-should-know-about-being-a-bridesmaid-that-you-probably-dont/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# 7 Things You Should Know about Being a Bridesmaid \(That You Probably Don't\) ...
+# 7 Things You Should Know about Being a Bridesmaid \(That You Probably Don't\)
 
 So I’ve spent about a year and a half being my best friend’s Maid Of Honor, and with that I’ve picked up on a few tips, so I’ve created a list of the 7 things you should know about being a bridesmaid that (that you probably don’t). I don’t promise to be an expert, but I’ve definitely had my fair share of learning experiences. I hope my list of the 7 things you should know about being a bridesmaid helps mitigate some shock and surprise.
 
@@ -42,18 +42,18 @@ So I hope my list was a bit helpful, while you decide on your answer to being in
 
 ## Related Posts
 
-- [wedding shape](https://fitness.allwomenstalk.com/easy-ways-to-shape-up-for-your-wedding-day/)
-- [groom carries bride across threshold](https://wedding.allwomenstalk.com/wedding-traditions-and-their-origins/)
+- [timeless wedding band](https://wedding.allwomenstalk.com/wedding-bands-with-show-stopping-yet-timeless-style/)
 - [wedding dress shopping mistakes](https://wedding.allwomenstalk.com/common-wedding-dress-shopping-mistakes-to-stay-away-from/)
-- [the week before the wedding](https://wedding.allwomenstalk.com/things-you-should-do-the-week-before-your-wedding/)
-- [grey and blue wedding theme](https://wedding.allwomenstalk.com/gorgeous-wedding-color-schemes-for/)
+- [groom carries bride across threshold](https://wedding.allwomenstalk.com/wedding-traditions-and-their-origins/)
+- [wedding shape](https://fitness.allwomenstalk.com/easy-ways-to-shape-up-for-your-wedding-day/)
 - [divergent theme](https://wedding.allwomenstalk.com/ways-to-have-a-divergent-themed-wedding/)
 - [unconventional wedding venues](https://wedding.allwomenstalk.com/unconventional-wedding-venues-that-are-absolutely-beautiful/)
 - [wedding crashers negativity](https://wedding.allwomenstalk.com/worst-wedding-guests-that-can-ruin-any-wedding/)
+- [the week before the wedding](https://wedding.allwomenstalk.com/things-you-should-do-the-week-before-your-wedding/)
 - [best dance moves to break out at a wedding](https://wedding.allwomenstalk.com/best-wedding-dance-videos/)
-- [timeless wedding band](https://wedding.allwomenstalk.com/wedding-bands-with-show-stopping-yet-timeless-style/)
-- [10 Things Every Bridesmaid Should do ...](https://wedding.allwomenstalk.com/10-things-every-bridesmaid-should-do/)
-- [10 Wedding Etiquette Tips You Might Not Be Aware o...](https://wedding.allwomenstalk.com/wedding-etiquette-tips-you-might-not-be-aware-of/)
+- [grey and blue wedding theme](https://wedding.allwomenstalk.com/gorgeous-wedding-color-schemes-for/)
+- [10 Things Every Bridesmaid Should do](https://wedding.allwomenstalk.com/10-things-every-bridesmaid-should-do/)
+- [10 Wedding Etiquette Tips You Might Not Be Aware of](https://wedding.allwomenstalk.com/wedding-etiquette-tips-you-might-not-be-aware-of/)
 
 ## Site Information
 

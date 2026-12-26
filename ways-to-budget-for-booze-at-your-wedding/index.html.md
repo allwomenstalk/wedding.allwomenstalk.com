@@ -1,12 +1,12 @@
 ---
-title: "Genius Ideas on How to Budget for Booze at Your Wedding ..."
-description: "Lower the Bar; Purchase Your Own Alcohol; Pay by Headcount (not Drink Count); Create a Signature Cocktail; (Don’t) Pop the Bubbly"
+title: "Genius Ideas on How to Budget for Booze at Your Wedding"
+description: "Are you trying to figure out some ways to budget for booze at your wedding ? Your wedding is the biggest party you’ll ever host."
 url: "https://wedding.allwomenstalk.com/ways-to-budget-for-booze-at-your-wedding/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2022-08-01"
 ---
 
-# Genius Ideas on How to Budget for Booze at Your Wedding ...
+# Genius Ideas on How to Budget for Booze at Your Wedding
 
 Are you trying to figure out some **ways to budget for booze at your wedding**? Your wedding is the biggest party you’ll ever host. So much goes into planning this party, from the flowers to the seating chart and the menu to the color scheme. Most brides and grooms agree that the devil is in the details, but one of the best parts of planning their big day was to plan the cocktail hour and the menu. However, cutting back on cocktail costs can be a sobering experience.
 
@@ -52,18 +52,18 @@ Raise your glass to cutting your alcohol costs for your wedding.
 
 ## Related Posts
 
-- [yourstrulymedia](https://wedding.allwomenstalk.com/yours-truly-media-on-creating-a-safe-environment-at-your-wedding-amidst-covid-19/)
 - [wedding dress regret](https://wedding.allwomenstalk.com/things-youll-regret-doing-on-your-wedding-day/)
-- [wedding invitation design layout](https://wedding.allwomenstalk.com/wedding-invitation-design-and-layout-tips/)
 - [best wedding tips ever](https://wedding.allwomenstalk.com/best-ever-wedding-planning-tips/)
-- [efficient event coordination](https://lifestyle.allwomenstalk.com/amazing-cost-effective-event-planning-tips/)
+- [what do day of coordinators do](https://wedding.allwomenstalk.com/what-does-a-day-of-wedding-coordinator-do-and-why-all-brides-should-consider-getting-one/)
 - [69 million wedding](https://wedding.allwomenstalk.com/most-expensive-weddings-ever/)
 - [wedding dress pockets](https://wedding.allwomenstalk.com/worthwhile-things-to-keep-in-your-pocketed-wedding-dress/)
+- [tips for choosing the perfect designer dress for a wedding guest](https://fashion.allwomenstalk.com/top-tips-for-choosing-the-perfect-wedding-guest-outfit/)
+- [efficient event coordination](https://lifestyle.allwomenstalk.com/amazing-cost-effective-event-planning-tips/)
+- [wedding invitation design layout](https://wedding.allwomenstalk.com/wedding-invitation-design-and-layout-tips/)
+- [yourstrulymedia](https://wedding.allwomenstalk.com/yours-truly-media-on-creating-a-safe-environment-at-your-wedding-amidst-covid-19/)
 - [wedding invitation trends](https://wedding.allwomenstalk.com/top-wedding-invitation-trends/)
-- [what do day of coordinators do](https://wedding.allwomenstalk.com/what-does-a-day-of-wedding-coordinator-do-and-why-all-brides-should-consider-getting-one/)
-- [tips for choosing the perfect designer dress for a...](https://fashion.allwomenstalk.com/top-tips-for-choosing-the-perfect-wedding-guest-outfit/)
-- [How to save Money on a Wedding ...](https://allwomenstalk.com/how-to-save-money-on-a-wedding/)
-- [5 Ways to Stick to Your Wedding Budget ...](https://allwomenstalk.com/5-ways-to-stick-to-your-wedding-budget/)
+- [How to save Money on a Wedding](https://allwomenstalk.com/how-to-save-money-on-a-wedding/)
+- [5 Ways to Stick to Your Wedding Budget](https://allwomenstalk.com/5-ways-to-stick-to-your-wedding-budget/)
 
 ## Site Information
 

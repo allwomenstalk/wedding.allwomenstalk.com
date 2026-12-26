@@ -1,12 +1,12 @@
 ---
-title: "How to Trim Your Wedding Guest List without Going Crazy ..."
-description: "Is This Person Family?; Have You Seen This Person in the Last Year?; Are They a Friend or an Acquaintance?; Would You Receive an Invitation to Their Wedding?"
+title: "How to Trim Your Wedding Guest List without Going Crazy"
+description: "Cutting down your wedding guest list can be difficult. After all, you want to share this beautiful day with everyone."
 url: "https://wedding.allwomenstalk.com/questions-to-ask-yourself-when-cutting-down-your-wedding-guest-list/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# How to Trim Your Wedding Guest List without Going Crazy ...
+# How to Trim Your Wedding Guest List without Going Crazy
 
 Cutting down your wedding guest list can be difficult. After all, you want to share this beautiful day with everyone. But sometimes that isn’t possible. When that happens, these are some questions you can ask yourself to determine whom to cut when cutting down your wedding guest list.
 
@@ -42,18 +42,18 @@ I hope these questions help you to make the decisions you have to make about cut
 
 ## Related Posts
 
-- [how to choose a wedding hairstyle](https://wedding.allwomenstalk.com/things-to-consider-before-choosing-a-wedding-hairstyle/)
-- [12 Formal Tables You Can Copy for Any Event ...](https://diy.allwomenstalk.com/formal-tables-you-can-copy-for-any-event/)
 - [kitchen registry list](https://wedding.allwomenstalk.com/kitchen-essentials-to-include-in-your-wedding-registry/)
-- [7 Ways to Have a Charming Coastal Wedding ...](https://wedding.allwomenstalk.com/ways-to-have-a-charming-coastal-wedding/)
-- [identify the place shown in the picture. photograp...](https://wedding.allwomenstalk.com/ways-to-handle-family-tension-at-a-wedding/)
-- [7 Awesome Freebies to save Money at Your Wedding ....](https://wedding.allwomenstalk.com/awesome-freebies-to-save-money-at-your-wedding/)
-- [The Definitive Checklist for Booking Your Wedding ...](https://wedding.allwomenstalk.com/questions-to-ask-about-your-wedding-venue/)
-- [7 Important Things to Check off Your to-do List wh...](https://wedding.allwomenstalk.com/important-things-to-check-off-your-to-do-list-when-you-get-engaged/)
-- [7 Good Reasons to Take Wedding Selfies ...](https://wedding.allwomenstalk.com/good-reasons-to-take-wedding-selfies/)
-- [22 Stunning Wedding Aisle Ideas for Your Big Day ....](https://wedding.allwomenstalk.com/stunning-wedding-aisle-ideas-for-your-big-day/)
-- [8 Tips on Having the Perfect Wedding ...](https://wedding.allwomenstalk.com/8-tips-on-having-the-perfect-wedding/)
-- [8 Ways to Handle Pre-Wedding Jitters ...](https://wedding.allwomenstalk.com/8-ways-to-handle-pre-wedding-jitters/)
+- [The Definitive Checklist for Booking Your Wedding Venue](https://wedding.allwomenstalk.com/questions-to-ask-about-your-wedding-venue/)
+- [22 Stunning Wedding Aisle Ideas for Your Big Day](https://wedding.allwomenstalk.com/stunning-wedding-aisle-ideas-for-your-big-day/)
+- [7 Good Reasons to Take Wedding Selfies](https://wedding.allwomenstalk.com/good-reasons-to-take-wedding-selfies/)
+- [7 Important Things to Check off Your to-do List when You Get Engaged](https://wedding.allwomenstalk.com/important-things-to-check-off-your-to-do-list-when-you-get-engaged/)
+- [7 Ways to Have a Charming Coastal Wedding](https://wedding.allwomenstalk.com/ways-to-have-a-charming-coastal-wedding/)
+- [12 Formal Tables You Can Copy for Any Event](https://diy.allwomenstalk.com/formal-tables-you-can-copy-for-any-event/)
+- [7 Awesome Freebies to save Money at Your Wedding](https://wedding.allwomenstalk.com/awesome-freebies-to-save-money-at-your-wedding/)
+- [how to choose a wedding hairstyle](https://wedding.allwomenstalk.com/things-to-consider-before-choosing-a-wedding-hairstyle/)
+- [identify the place shown in the picture. photograph of a pyramid with the background of mountain and white cloud sky a. machu picchu b. copán c. teotihuacán d. la sagrada familia](https://wedding.allwomenstalk.com/ways-to-handle-family-tension-at-a-wedding/)
+- [8 Tips on Having the Perfect Wedding](https://wedding.allwomenstalk.com/8-tips-on-having-the-perfect-wedding/)
+- [8 Ways to Handle Pre-Wedding Jitters](https://wedding.allwomenstalk.com/8-ways-to-handle-pre-wedding-jitters/)
 
 ## Site Information
 

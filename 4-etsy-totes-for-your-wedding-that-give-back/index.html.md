@@ -1,12 +1,12 @@
 ---
-title: "4 Etsy Totes for Your Wedding That Give Back ..."
-description: "What the World Needs Now...; Rustic Chic...; Vintage Romance...; Bright & Floral..."
+title: "4 Etsy Totes for Your Wedding That Give Back"
+description: "The tragic events that have been taking place in Japan since March 11th have touched all of us whether we know someone there or not."
 url: "https://wedding.allwomenstalk.com/4-etsy-totes-for-your-wedding-that-give-back/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2026-11-13"
 ---
 
-# 4 Etsy Totes for Your Wedding That Give Back ...
+# 4 Etsy Totes for Your Wedding That Give Back
 
 The tragic events that have been taking place in **Japan** since March 11th have touched all of us whether we know someone there or not. I really wanted to do a post to dedicate a piece of my heart to them. We may not all have money to donate, but maybe there is something we can do to let others know we care. Post a note on your blog, on facebook, or on twitter to let others know how they can help, give back if they can, and just share the love. At first I went on [Etsy](https://compare.sovrn.co/?cp=DM&cpUrl=http%3A%2F%2Fwww.etsy.com%2F&key=a7330d1bba7bc7d258ecc1463a1b25b1&opt=false&parentSid=mwesfsddtb0025vh00000)to find inspirational wedding items that would show your** **love for Japan during your big day, but then I found out about the sellers who are giving proceeds** from your purchase to relief funds**. Here are** **4 [Etsy](https://compare.sovrn.co/?cp=DM&cpUrl=http%3A%2F%2Fwww.etsy.com%2Fsearch%2Fhandmade%3Fq%3Drelief%2B&key=a7330d1bba7bc7d258ecc1463a1b25b1&opt=false&parentSid=mwesp47zsk0025vh00000)totes for your wedding that will help spread the love and **give back to those in need**...
 
@@ -51,17 +51,17 @@ Photo: [Etsy.com/shop/Kirschbits](https://compare.sovrn.co/?cp=DM&cpUrl=http%3A%
 ## Related Posts
 
 - [wedding day banners](https://wedding.allwomenstalk.com/3-ways-to-bunt-or-banner-your-wedding-day/)
-- [pretty wedding cakes](https://wedding.allwomenstalk.com/6-amazing-wedding-cakes-too-pretty-to-eat/)
 - [diy wedding scrapbook ideas](https://wedding.allwomenstalk.com/4-diy-wedding-card-ideas/)
-- [emmy's bridal](https://wedding.allwomenstalk.com/real-wedding-fireworks-in-ohio/)
-- [marthastewart weddings](https://wedding.allwomenstalk.com/5-inspiring-ideas-from-martha-stewart-weddings/)
 - [wedding blog guest post](https://wedding.allwomenstalk.com/favourite-weddings-guest-blogger-diana-from-express-o/)
 - [rain on wedding day quotes](https://wedding.allwomenstalk.com/wedding-superstitions-from-around-the-world/)
-- [5 Peony Bouquets to Brighten up Your Wedding Day ....](https://wedding.allwomenstalk.com/peony-bouquets-to-brighten-up-your-wedding-day/)
+- [5 Peony Bouquets to Brighten up Your Wedding Day](https://wedding.allwomenstalk.com/peony-bouquets-to-brighten-up-your-wedding-day/)
 - [loreal paris color le stylo eye shadow spark](https://wedding.allwomenstalk.com/ways-to-color-your-beach-wedding/)
-- [how to plan a wedding in 3 months with a small bud...](https://wedding.allwomenstalk.com/steps-to-plan-a-wedding-in-30-days/)
-- [5 Handmade Wedding Items to Buy on Etsy ...](https://wedding.allwomenstalk.com/5-handmade-wedding-items-to-buy-on-etsy/)
-- [Vendor Spotlight: Wedding Stamps ...](https://wedding.allwomenstalk.com/vendor-spotlight-wedding-stamps/)
+- [how to plan a wedding in 3 months with a small budget](https://wedding.allwomenstalk.com/steps-to-plan-a-wedding-in-30-days/)
+- [emmy's bridal](https://wedding.allwomenstalk.com/real-wedding-fireworks-in-ohio/)
+- [pretty wedding cakes](https://wedding.allwomenstalk.com/6-amazing-wedding-cakes-too-pretty-to-eat/)
+- [marthastewart weddings](https://wedding.allwomenstalk.com/5-inspiring-ideas-from-martha-stewart-weddings/)
+- [5 Handmade Wedding Items to Buy on Etsy](https://wedding.allwomenstalk.com/5-handmade-wedding-items-to-buy-on-etsy/)
+- [Vendor Spotlight: Wedding Stamps](https://wedding.allwomenstalk.com/vendor-spotlight-wedding-stamps/)
 
 ## Site Information
 

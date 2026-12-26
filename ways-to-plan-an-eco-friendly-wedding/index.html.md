@@ -1,12 +1,12 @@
 ---
-title: "5 Ways to Plan an Eco-Friendly Wedding ..."
-description: "Going Green Gown...; Eco-Friendly Favors...; Going Green Registry...; Eco-Friendly Honeymoon...; Bridesmaid Gift..."
+title: "5 Ways to Plan an Eco-Friendly Wedding"
+description: "To celebrate Earth Day today I thought it would be a great idea to share different ideas for an eco-friendly wedding ."
 url: "https://wedding.allwomenstalk.com/ways-to-plan-an-eco-friendly-wedding/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2026-11-13"
 ---
 
-# 5 Ways to Plan an Eco\-Friendly Wedding ...
+# 5 Ways to Plan an Eco\-Friendly Wedding
 
 To celebrate [Earth Day](https://www.earthday.org/)today I thought it would be a great idea to share different ideas for an **eco-friendly wedding**. Even if you're not searching for how to **"go green"** for your wedding, there are little things you can do to prevent more waste. Check out these great ideas on how to do your part....
 
@@ -46,18 +46,18 @@ You can do more than just make your wedding day eco-friendly, now you can go on 
 
 ## Related Posts
 
-- [6 Ways to Color Your Wedding Bright with Yellow .....](https://wedding.allwomenstalk.com/ways-to-color-your-wedding-bright-with-yellow/)
+- [6 Ways to Color Your Wedding Bright with Yellow](https://wedding.allwomenstalk.com/ways-to-color-your-wedding-bright-with-yellow/)
 - [cinderella wedding invitation](https://wedding.allwomenstalk.com/ways-to-plan-a-fairytale-wedding/)
-- [who should be your maid of honor](https://wedding.allwomenstalk.com/8-tips-on-choosing-a-maid-of-honor/)
-- [4 Wedding Details to Get Your Groom Involved with ...](https://wedding.allwomenstalk.com/4-wedding-details-to-get-your-groom-involved-with/)
+- [4 Wedding Details to Get Your Groom Involved with](https://wedding.allwomenstalk.com/4-wedding-details-to-get-your-groom-involved-with/)
 - [fire themed wedding](https://wedding.allwomenstalk.com/5-cozy-winter-weddings-to-heat-up-your-fire/)
-- [8 Ideas on How to Make Your Wedding a Memorable Ev...](https://wedding.allwomenstalk.com/8-ideas-on-how-to-make-your-wedding-a-memorable-event/)
 - [christmas songs you can dance to](https://wedding.allwomenstalk.com/5-christmas-songs-to-play-at-your-winter-wedding/)
 - [balloons for wedding reception](https://wedding.allwomenstalk.com/4-ways-to-be-inspired-by-wedding-balloons/)
-- [7 Reasons to Hire a Wedding Planner ...](https://wedding.allwomenstalk.com/7-reasons-to-hire-a-wedding-planner/)
 - [loreal stylo enchanted](https://wedding.allwomenstalk.com/5-real-brides-that-will-catch-your-eye/)
-- [5 Ways to Find Ideas outside the Wedding Box ...](https://wedding.allwomenstalk.com/5-ways-to-find-ideas-outside-the-wedding-box/)
-- [5 Creative Ways to save the Date ...](https://wedding.allwomenstalk.com/5-creative-ways-to-save-the-date/)
+- [who should be your maid of honor](https://wedding.allwomenstalk.com/8-tips-on-choosing-a-maid-of-honor/)
+- [7 Reasons to Hire a Wedding Planner](https://wedding.allwomenstalk.com/7-reasons-to-hire-a-wedding-planner/)
+- [8 Ideas on How to Make Your Wedding a Memorable Event](https://wedding.allwomenstalk.com/8-ideas-on-how-to-make-your-wedding-a-memorable-event/)
+- [5 Ways to Find Ideas outside the Wedding Box](https://wedding.allwomenstalk.com/5-ways-to-find-ideas-outside-the-wedding-box/)
+- [5 Creative Ways to save the Date](https://wedding.allwomenstalk.com/5-creative-ways-to-save-the-date/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Totally Extravagant Weddings of the past ..."
-description: "Atilla the Hun and Idico (453 CE); Margaret of York and Charles the Bold (1468); Prince Rainier of Monaco and Grace Kelly (1956)"
+title: "7 Totally Extravagant Weddings of the past"
+description: "Extravagant weddings are really something!"
 url: "https://wedding.allwomenstalk.com/totally-extravagant-weddings-of-the-past/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Totally Extravagant Weddings of the past ...
+# 7 Totally Extravagant Weddings of the past
 
 Extravagant weddings are really something! These days it can cost a small fortune to put together and arrange even a small wedding for you, your loved one and your families. But some people tend to go overboard and throw extravagant weddings that go on for days. Weddings can suddenly add up to a huge amount of money, but you are not planning a wedding on a budget, you can have the most excessive wedding you like. With some of the most outrageous weddings in history blowing your entire budget on the cake, here is a chance to see 7 Totally Extravagant Weddings of the Past.
 
@@ -46,22 +46,20 @@ There are really a few kinds of extravagant weddings in this life, ranging from 
 
 to the simply offensive wedding when the bridal couple start spending an entire country’s national budget on wine, women and song. If you were able to attend an excessive wedding, which one of these 7 Totally Extravagant Weddings of the Past would you like to have gone to?
 
-Top Image Source: [pinterest.com](https://www.pinterest.com/pin/205054589254078576/)
-
 ## Related Posts
 
-- [wedding titles ideas](https://wedding.allwomenstalk.com/unconventional-wedding-ideas/)
-- [glow in the dark wedding dresses](https://wedding.allwomenstalk.com/ways-to-plan-a-neon-wedding/)
-- [who do you invite to a bachelorette party](https://wedding.allwomenstalk.com/tips-for-planning-the-perfect-bachelorette-party/)
-- [mr adorable](https://wedding.allwomenstalk.com/adorable-mr-mrs-wedding-items-to-buy/)
-- [unique wedding venue](https://wedding.allwomenstalk.com/unusual-locations-for-a-wedding/)
-- [how was your wedding](https://wedding.allwomenstalk.com/truths-to-know-about-your-wedding-day/)
-- [selling bridal gowns](https://wedding.allwomenstalk.com/best-sites-to-sell-your-used-wedding-dress/)
-- [diy wedding present](https://wedding.allwomenstalk.com/diy-gifts-for-a-bride-and-groom/)
 - [pros and cons of a courthouse wedding](https://wedding.allwomenstalk.com/reasons-to-get-married-at-the-courthouse/)
+- [selling bridal gowns](https://wedding.allwomenstalk.com/best-sites-to-sell-your-used-wedding-dress/)
+- [who do you invite to a bachelorette party](https://wedding.allwomenstalk.com/tips-for-planning-the-perfect-bachelorette-party/)
+- [glow in the dark wedding dresses](https://wedding.allwomenstalk.com/ways-to-plan-a-neon-wedding/)
+- [how was your wedding](https://wedding.allwomenstalk.com/truths-to-know-about-your-wedding-day/)
 - [rustic invitations](https://wedding.allwomenstalk.com/unique-rustic-wedding-invitations/)
-- [7 Wackiest Proposals Ever ...](https://wedding.allwomenstalk.com/7-wackiest-proposals-ever/)
-- [7 Theme Wedding Ideas That Rock ...](https://wedding.allwomenstalk.com/7-theme-wedding-ideas-that-rock/)
+- [unique wedding venue](https://wedding.allwomenstalk.com/unusual-locations-for-a-wedding/)
+- [wedding titles ideas](https://wedding.allwomenstalk.com/unconventional-wedding-ideas/)
+- [diy wedding present](https://wedding.allwomenstalk.com/diy-gifts-for-a-bride-and-groom/)
+- [mr adorable](https://wedding.allwomenstalk.com/adorable-mr-mrs-wedding-items-to-buy/)
+- [7 Wackiest Proposals Ever](https://wedding.allwomenstalk.com/7-wackiest-proposals-ever/)
+- [7 Theme Wedding Ideas That Rock](https://wedding.allwomenstalk.com/7-theme-wedding-ideas-that-rock/)
 
 ## Site Information
 

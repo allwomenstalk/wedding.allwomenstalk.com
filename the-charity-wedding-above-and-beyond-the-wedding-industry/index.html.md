@@ -1,12 +1,12 @@
 ---
-title: "The Charity Wedding: above and beyond the Wedding Industry ..."
-description: "Why Did You Decide to do This for Your Wedding?...; What Are the Charities That You Donated to?; What Vendors Helped Donate or Give Cheaper Services?"
+title: "The Charity Wedding: above and beyond the Wedding Industry"
+description: "I've always known that Alicia from The Charity Wedding blog was a kind, sweet, wonderful person."
 url: "https://wedding.allwomenstalk.com/the-charity-wedding-above-and-beyond-the-wedding-industry/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2026-11-13"
 ---
 
-# The Charity Wedding: above and beyond the Wedding Industry ...
+# The Charity Wedding: above and beyond the Wedding Industry
 
 I've always known that Alicia from [The Charity Wedding](http://thecharitywedding.com/)blog was a kind, sweet, wonderful person. But it wasn't until I read the email of her guest post that I realized how wonderful Alicia and her husband really are. They kept going with their idea even when some people told them it was crazy and that takes strength, heart, and perseverance. Read how **Alicia's wedding gave back** and how this beautiful couple **continues to give back...**
 
@@ -51,17 +51,17 @@ Congratulations to Alicia and Kyle...thank you for an inspiring story and weddin
 ## Related Posts
 
 - [girls loving dogs](https://wedding.allwomenstalk.com/1-guy-1-girl-1-dog-a-fun-loving-engagement-shoot-in-florida/)
-- [Warm up Your Winter Wedding with These Tasteful Tr...](https://twilight.allwomenstalk.com/5-cool-places-to-read-twilight/)
-- [new years eve anniversary](https://wedding.allwomenstalk.com/5-ways-to-celebrate-your-new-years-eve-wedding/)
 - [pink brides](https://wedding.allwomenstalk.com/ways-to-tickle-your-wedding-pink/)
-- [loreal paris color stylo silver](https://wedding.allwomenstalk.com/wedding-centerpiece-ideas-that-look-amazing/)
 - [daisies wedding](https://wedding.allwomenstalk.com/sweet-ideas-for-a-daisy-themed-wedding/)
+- [Warm up Your Winter Wedding with These Tasteful Tricks](https://twilight.allwomenstalk.com/5-cool-places-to-read-twilight/)
+- [new years eve anniversary](https://wedding.allwomenstalk.com/5-ways-to-celebrate-your-new-years-eve-wedding/)
 - [bachelorette party wild](https://wedding.allwomenstalk.com/7-no-nos-at-a-bachelorette-party/)
-- [7 Tips for Buying Wedding Gifts ...](https://wedding.allwomenstalk.com/7-tips-for-buying-wedding-gifts/)
-- [whimsical fall](https://wedding.allwomenstalk.com/great-ideas-for-a-whimsical-fall-wedding/)
 - [honeymoon of a lifetime](https://wedding.allwomenstalk.com/honeymoon-of-a-lifetime-guest-blogger-terri-try-anything-once/)
-- [Real Wedding: Tears Full of Happiness ...](https://wedding.allwomenstalk.com/real-wedding-tears-full-of-happiness/)
-- [Jars of Love: above and beyond the Wedding Industr...](https://wedding.allwomenstalk.com/jars-of-love-above-and-beyond-the-wedding-industry/)
+- [7 Tips for Buying Wedding Gifts](https://wedding.allwomenstalk.com/7-tips-for-buying-wedding-gifts/)
+- [whimsical fall](https://wedding.allwomenstalk.com/great-ideas-for-a-whimsical-fall-wedding/)
+- [loreal paris color stylo silver](https://wedding.allwomenstalk.com/wedding-centerpiece-ideas-that-look-amazing/)
+- [Real Wedding: Tears Full of Happiness](https://wedding.allwomenstalk.com/real-wedding-tears-full-of-happiness/)
+- [Jars of Love: above and beyond the Wedding Industry](https://wedding.allwomenstalk.com/jars-of-love-above-and-beyond-the-wedding-industry/)
 
 ## Site Information
 

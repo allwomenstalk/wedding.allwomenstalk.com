@@ -1,12 +1,12 @@
 ---
-title: "7 Amazing DIY Wedding Invitations ..."
-description: "Fingerprint Hearts; Personalized Picture Envelope; Photo Booth Tag Invitations; Invitation Ornament; Bride and Groom Invitation"
+title: "7 Amazing DIY Wedding Invitations"
+description: "Weddings are expensive enough, so why not save a little extra cash with some DIY wedding invitations?"
 url: "https://wedding.allwomenstalk.com/amazing-diy-wedding-invitations/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Amazing DIY Wedding Invitations ...
+# 7 Amazing DIY Wedding Invitations
 
 Weddings are expensive enough, so why not save a little extra cash with some DIY wedding invitations? Sometimes the wedding invites can seem like a really taxing task, not just because of the plan for the layout of the invitation in general, but because you need to plan out just who exactly you want (or don't want) at your special event! It's also important to be cognizant of the theme and dress code of your wedding when planning your invitations; for example, if you're planning a black tie wedding, of course, a rustic-style invitation would be quite misleading to your guests. Just a little disclaimer: not all of these ideas are 100% DIY as you may need to go to a professional printer if you are not well-versed in printing from your own computer. In any event, check out these DIY wedding invitations and let your crafty side show!:
 
@@ -57,17 +57,17 @@ DIY wedding invites are the perfect way to make a custom and unique introduction
 ## Related Posts
 
 - [body jewelry holder](https://jewelry.allwomenstalk.com/diy-jewelry-organizers-to-get-busy-making/)
-- [uses for ice cube trays](https://food.allwomenstalk.com/brilliant-uses-for-an-ice-cube-tray/)
 - [home dcor](https://diy.allwomenstalk.com/diy-videos-about-home-decor-on-a-budget/)
 - [flamingo origami step by step](https://diy.allwomenstalk.com/origami-tutorials-to-pass-the-time-or-start-a-new-hobby/)
 - [journal structure ideas](https://diy.allwomenstalk.com/ideas-for-diy-journals-diaries-smash-books-and-all-the-extras/)
 - [photo backdrops diy](https://diy.allwomenstalk.com/dazzling-diy-photo-back-drops-for-your-next-party-or-photoshoot/)
-- [monkey crochet pattern](https://diy.allwomenstalk.com/sock-monkey-projects-to-raise-a-smile-or-two/)
 - [diy quilts](https://diy.allwomenstalk.com/awesome-quilts-to-get-you-inspired-to-do-some-sewing/)
-- [cloud backdrop diy](https://diy.allwomenstalk.com/diy-cloud-projects-for-rainy-days/)
+- [uses for ice cube trays](https://food.allwomenstalk.com/brilliant-uses-for-an-ice-cube-tray/)
 - [feather crafts ideas](https://diy.allwomenstalk.com/fantastic-feather-inspired-crafts-for-your-next-crafting-session/)
-- [5 Etsy Wedding Finds for the Non-DIY Bride ...](https://wedding.allwomenstalk.com/5-etsy-wedding-finds-for-the-non-diy-bride/)
-- [4 DIY Wedding Card Ideas ...](https://wedding.allwomenstalk.com/4-diy-wedding-card-ideas/)
+- [cloud backdrop diy](https://diy.allwomenstalk.com/diy-cloud-projects-for-rainy-days/)
+- [monkey crochet pattern](https://diy.allwomenstalk.com/sock-monkey-projects-to-raise-a-smile-or-two/)
+- [5 Etsy Wedding Finds for the Non-DIY Bride](https://wedding.allwomenstalk.com/5-etsy-wedding-finds-for-the-non-diy-bride/)
+- [4 DIY Wedding Card Ideas](https://wedding.allwomenstalk.com/4-diy-wedding-card-ideas/)
 
 ## Site Information
 

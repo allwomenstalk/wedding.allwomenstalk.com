@@ -1,12 +1,12 @@
 ---
-title: "Inspirational Bridal Shoot: City Chic ..."
-description: "From the country to the city and everywhere in between, you can find wedding inspiration right from your location, which is why every big day is unique and…"
+title: "Inspirational Bridal Shoot: City Chic"
+description: "From the country to the city and everywhere in between, you can find wedding inspiration right from your location, which is why every big day is unique…"
 url: "https://wedding.allwomenstalk.com/inspirational-bridal-shoot-city-chic/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2022-08-02"
 ---
 
-# Inspirational Bridal Shoot: City Chic ...
+# Inspirational Bridal Shoot: City Chic
 
 From the country to the **city** and everywhere in between, you can find wedding inspiration right from your location, which is why every big day is unique and beautiful in it's own way. I've always loved the idea of a **city wedding**; walking downtown through the crowds and busy streets in my dress and trying to catch a cab! If we were to plan it all over again this **City Chic Inspirational Bridal Shoot** from [Amy-Jo Tatum Bridal](http://www.wix.com?ref=allwomenstalk.com)and photographer [Dominic Colacchio](https://www.dominiccolacchio.com/)would help push all other ideas aside and win me over with planning a downtown, city wedding!
 Romance in San Francisco...
@@ -91,18 +91,18 @@ Models: Dave and Natalie
 
 ## Related Posts
 
-- [chandeliers wedding](https://wedding.allwomenstalk.com/4-ways-to-shine-with-wedding-chandeliers/)
-- [bridesmaid job](https://wedding.allwomenstalk.com/10-things-every-bridesmaid-should-do/)
 - [money saving tips for wedding](https://wedding.allwomenstalk.com/wedding-tips-that-could-save-you-tons-of-money/)
-- [royal wedding party ideas](https://wedding.allwomenstalk.com/5-royal-wedding-looks-for-your-bridesmaids/)
-- [summer beach wedding colors](https://wedding.allwomenstalk.com/5-beach-weddings-to-inspire-your-summer-wedding/)
-- [Inspirational Bridal Shoot: Love Stories ...](https://wedding.allwomenstalk.com/inspirational-bridal-shoot-love-stories/)
+- [Inspirational Bridal Shoot: Love Stories](https://wedding.allwomenstalk.com/inspirational-bridal-shoot-love-stories/)
 - [boudoir photos for groom](https://wedding.allwomenstalk.com/5-classy-boudoir-photos-to-surprise-your-groom-with/)
+- [summer beach wedding colors](https://wedding.allwomenstalk.com/5-beach-weddings-to-inspire-your-summer-wedding/)
+- [bridesmaid job](https://wedding.allwomenstalk.com/10-things-every-bridesmaid-should-do/)
 - [examples](https://wedding.allwomenstalk.com/8-advantages-of-a-guest-free-wedding/)
+- [chandeliers wedding](https://wedding.allwomenstalk.com/4-ways-to-shine-with-wedding-chandeliers/)
 - [how to make money for a wedding](https://wedding.allwomenstalk.com/7-ways-to-raise-money-for-a-fabulous-honeymoon/)
+- [royal wedding party ideas](https://wedding.allwomenstalk.com/5-royal-wedding-looks-for-your-bridesmaids/)
 - [geeky wedding](https://wedding.allwomenstalk.com/5-fun-ways-to-celebrate-your-nerdy-wedding/)
-- [Inspirational Bridal Shoot: City Chic ...](https://wedding.allwomenstalk.com/inspirational-bridal-shoot-city-chic/)
-- [5 Wedding Inspiration Ideas: Cities Full of Life ....](https://wedding.allwomenstalk.com/5-wedding-inspiration-ideas-cities-full-of-life/)
+- [Inspirational Bridal Shoot: City Chic](https://wedding.allwomenstalk.com/inspirational-bridal-shoot-city-chic/)
+- [5 Wedding Inspiration Ideas: Cities Full of Life](https://wedding.allwomenstalk.com/5-wedding-inspiration-ideas-cities-full-of-life/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "23 Rustic Wedding Cakes to Complement Your Theme ..."
-description: "Rustic Tree Wedding Cake; Birch Wood Rustic Wedding Cake; Succulent Rustic Wedding Cake; Up in the Trees Rustic Wedding Cake"
+title: "23 Rustic Wedding Cakes to Complement Your Theme"
+description: "Now that you have started planning your rustic wedding theme with details of mason jars, birch wood, and a barn reception, you'll want to think about the…"
 url: "https://wedding.allwomenstalk.com/rustic-wedding-cakes-to-complement-your-theme/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2024-08-02"
 ---
 
-# 23 Rustic Wedding Cakes to Complement Your Theme ...
+# 23 Rustic Wedding Cakes to Complement Your Theme
 
 Now that you have started planning your rustic wedding theme with details of mason jars, birch wood, and a barn reception, you'll want to think about the design of your rustic wedding cake and how it will complement your theme. If you are planning a fall wedding, pumpkins and leaves will look perfect or perhaps pine cones and greens for a winter wedding. No matter the season, choose one of these 23 Rustic Wedding Cakes to Complement Your Theme and impress your guests...
 
@@ -148,18 +148,18 @@ There are many different looks you can choose from for your rustic wedding cake,
 
 ## Related Posts
 
-- [wedding titles ideas](https://wedding.allwomenstalk.com/unconventional-wedding-ideas/)
-- [who do you invite to a bachelorette party](https://wedding.allwomenstalk.com/tips-for-planning-the-perfect-bachelorette-party/)
-- [glow in the dark wedding dresses](https://wedding.allwomenstalk.com/ways-to-plan-a-neon-wedding/)
 - [wedding things to remember](https://wedding.allwomenstalk.com/things-to-remember-when-choosing-your-wedding-dress/)
 - [extravagant wedding](https://wedding.allwomenstalk.com/totally-extravagant-weddings-of-the-past/)
-- [rustic invitations](https://wedding.allwomenstalk.com/unique-rustic-wedding-invitations/)
 - [pros and cons of a courthouse wedding](https://wedding.allwomenstalk.com/reasons-to-get-married-at-the-courthouse/)
 - [selling bridal gowns](https://wedding.allwomenstalk.com/best-sites-to-sell-your-used-wedding-dress/)
-- [unique wedding venue](https://wedding.allwomenstalk.com/unusual-locations-for-a-wedding/)
+- [who do you invite to a bachelorette party](https://wedding.allwomenstalk.com/tips-for-planning-the-perfect-bachelorette-party/)
+- [glow in the dark wedding dresses](https://wedding.allwomenstalk.com/ways-to-plan-a-neon-wedding/)
 - [how was your wedding](https://wedding.allwomenstalk.com/truths-to-know-about-your-wedding-day/)
-- [7 Amazing Wedding Cake Designs ...](https://baking.allwomenstalk.com/7-amazing-wedding-cake-designs/)
-- [5 Awesome Cakes Your Groom Will Love ...](https://wedding.allwomenstalk.com/5-awesome-cakes-your-groom-will-love/)
+- [rustic invitations](https://wedding.allwomenstalk.com/unique-rustic-wedding-invitations/)
+- [unique wedding venue](https://wedding.allwomenstalk.com/unusual-locations-for-a-wedding/)
+- [wedding titles ideas](https://wedding.allwomenstalk.com/unconventional-wedding-ideas/)
+- [7 Amazing Wedding Cake Designs](https://baking.allwomenstalk.com/7-amazing-wedding-cake-designs/)
+- [5 Awesome Cakes Your Groom Will Love](https://wedding.allwomenstalk.com/5-awesome-cakes-your-groom-will-love/)
 
 ## Site Information
 

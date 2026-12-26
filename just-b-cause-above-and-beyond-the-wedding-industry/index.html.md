@@ -1,12 +1,12 @@
 ---
-title: "Just B.Cause: above and beyond the Wedding Industry ..."
-description: "After getting a very warm response from the Jars of Love post (thank you Jacin ) I got the idea to start a series of posts about wonderful individuals and…"
+title: "Just B.Cause: above and beyond the Wedding Industry"
+description: "After getting a very warm response from the Jars of Love post (thank you Jacin ) I got the idea to start a series of posts about wonderful individuals…"
 url: "https://wedding.allwomenstalk.com/just-b-cause-above-and-beyond-the-wedding-industry/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2022-07-19"
 ---
 
-# Just B.Cause: above and beyond the Wedding Industry ...
+# Just B.Cause: above and beyond the Wedding Industry
 
 After getting a very warm response from the [Jars of Love](https://wedding.allwomenstalk.com/jars-of-love-above-and-beyond-the-wedding-industry/)post (thank you [Jacin](https://jarsoflove.wordpress.com/)) I got the idea to start a series of posts about wonderful individuals and groups in the **wedding industry**. I may not have the time or money to help or **volunteer** at the moment but I can spread the word to others about how we can all help in one way or another. [Rachel Smith](https://web.archive.org/web/https://goo.gl/fhTwHF) is another amazing woman (who is getting married this year!) who cares deep from within her heart and wants you to care too...
 Just b. Cause...
@@ -40,18 +40,18 @@ Remember, **everyone can be great because everyone can serve**. -MLK Jr.
 
 ## Related Posts
 
-- [elizabeth taylor on marriage](https://wedding.allwomenstalk.com/8-weddings-and-one-bride-a-tribute-to-elizabeth-taylor/)
-- [colonial baptist church wintersville ohio](https://wedding.allwomenstalk.com/real-wedding-military-love-in-pittsburgh/)
-- [october wedding flowers](https://wedding.allwomenstalk.com/beautiful-fall-wedding-flower-ideas/)
-- [candy bridal](https://wedding.allwomenstalk.com/sweet-ideas-for-a-candy-themed-bridal-shower/)
-- [etiquette wedding](https://wedding.allwomenstalk.com/wedding-etiquette-tips-you-might-not-be-aware-of/)
 - [easter themed wedding](https://wedding.allwomenstalk.com/5-creative-ideas-for-an-easter-holiday-wedding/)
 - [bubblerock](https://wedding.allwomenstalk.com/bubblerock-studios-above-and-beyond-the-wedding-industry/)
 - [wedding mailing stamps](https://wedding.allwomenstalk.com/vendor-spotlight-wedding-stamps/)
-- [wedding catastrophe](https://wedding.allwomenstalk.com/8-potential-wedding-disasters/)
+- [candy bridal](https://wedding.allwomenstalk.com/sweet-ideas-for-a-candy-themed-bridal-shower/)
+- [october wedding flowers](https://wedding.allwomenstalk.com/beautiful-fall-wedding-flower-ideas/)
+- [etiquette wedding](https://wedding.allwomenstalk.com/wedding-etiquette-tips-you-might-not-be-aware-of/)
 - [winter wedding invitations cheap](https://wedding.allwomenstalk.com/amazingly-unique-ideas-for-winter-wedding-invitations/)
-- [A Honeymoon Cruise to Hawaii: Guest Blogger Bicoas...](https://wedding.allwomenstalk.com/a-honeymoon-cruise-to-hawaii-guest-blogger-bicoastal-bride/)
-- [Jars of Love: above and beyond the Wedding Industr...](https://wedding.allwomenstalk.com/jars-of-love-above-and-beyond-the-wedding-industry/)
+- [elizabeth taylor on marriage](https://wedding.allwomenstalk.com/8-weddings-and-one-bride-a-tribute-to-elizabeth-taylor/)
+- [colonial baptist church wintersville ohio](https://wedding.allwomenstalk.com/real-wedding-military-love-in-pittsburgh/)
+- [wedding catastrophe](https://wedding.allwomenstalk.com/8-potential-wedding-disasters/)
+- [A Honeymoon Cruise to Hawaii: Guest Blogger Bicoastal Bride](https://wedding.allwomenstalk.com/a-honeymoon-cruise-to-hawaii-guest-blogger-bicoastal-bride/)
+- [Jars of Love: above and beyond the Wedding Industry](https://wedding.allwomenstalk.com/jars-of-love-above-and-beyond-the-wedding-industry/)
 
 ## Site Information
 

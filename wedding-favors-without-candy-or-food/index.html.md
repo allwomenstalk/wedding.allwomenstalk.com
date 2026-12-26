@@ -1,12 +1,12 @@
 ---
-title: "29 Wedding Favors without Candy or Food ..."
-description: "Personalized Shot Glasses; Flower Seeds; Hangover Kit; Succulent; Matches"
+title: "29 Wedding Favors without Candy or Food"
+description: "Non-edible wedding favors have come a long way. In fact, so have edible wedding favors."
 url: "https://wedding.allwomenstalk.com/wedding-favors-without-candy-or-food/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2024-04-10"
 ---
 
-# 29 Wedding Favors without Candy or Food ...
+# 29 Wedding Favors without Candy or Food
 
 Non-edible wedding favors have come a long way. In fact, so have edible wedding favors. It used to be that wedding favors were little piles of sugared almonds presented in a pretty fashion or maybe a matchbook printed with the couple's names and wedding date. These were normally part of the place setting for the formal meal. These days, however, wedding favors are inventive, creative and interesting, both in content and presentation. If you are looking for ideas for non-edible wedding favors, here you go:
 
@@ -244,18 +244,18 @@ Are you going to be having non-edible favors or will you be going the candy rout
 
 ## Related Posts
 
-- [paris color riche stylo eye violet amour](https://wedding.allwomenstalk.com/reasons-to-choose-black-and-white-wedding-photos/)
 - [cute ways to ask someone to be your maid of honor](https://wedding.allwomenstalk.com/fun-and-creative-ways-to-ask-a-friend-to-be-your-bridesmaid/)
-- [a wedding toast](https://wedding.allwomenstalk.com/short-and-sweet-quotes-to-use-for-a-wedding-toast/)
-- [that's what friends are for bridesmaids](https://wedding.allwomenstalk.com/ways-to-stay-friends-with-your-bridesmaids-after-the-wedding/)
-- [southern flair](https://wedding.allwomenstalk.com/ways-to-give-your-wedding-some-sassy-southern-flair/)
 - [wedding dress t](https://wedding.allwomenstalk.com/things-to-do-when-your-wedding-dress-doesnt-fit-suddenly/)
-- [best man gift to groom](https://wedding.allwomenstalk.com/gifts-your-groom-would-love-to-have/)
 - [song request on wedding rsvp](https://wedding.allwomenstalk.com/fun-ideas-for-your-wedding-your-guests-will-love/)
+- [southern flair](https://wedding.allwomenstalk.com/ways-to-give-your-wedding-some-sassy-southern-flair/)
+- [paris color riche stylo eye violet amour](https://wedding.allwomenstalk.com/reasons-to-choose-black-and-white-wedding-photos/)
+- [that's what friends are for bridesmaids](https://wedding.allwomenstalk.com/ways-to-stay-friends-with-your-bridesmaids-after-the-wedding/)
 - [advice to give to newlyweds](https://love.allwomenstalk.com/valuable-pieces-of-advice-for-newlyweds/)
+- [best man gift to groom](https://wedding.allwomenstalk.com/gifts-your-groom-would-love-to-have/)
 - [how to decline wedding invite](https://wedding.allwomenstalk.com/tips-on-how-to-say-no-to-unwanted-help-during-the-wedding-planning/)
-- [6 Sweet Ideas for a Candy Themed Bridal Shower ...](https://wedding.allwomenstalk.com/sweet-ideas-for-a-candy-themed-bridal-shower/)
-- [8 Elegant Winter Theme Wedding Favors ...](https://wedding.allwomenstalk.com/elegant-winter-theme-wedding-favors/)
+- [a wedding toast](https://wedding.allwomenstalk.com/short-and-sweet-quotes-to-use-for-a-wedding-toast/)
+- [6 Sweet Ideas for a Candy Themed Bridal Shower](https://wedding.allwomenstalk.com/sweet-ideas-for-a-candy-themed-bridal-shower/)
+- [8 Elegant Winter Theme Wedding Favors](https://wedding.allwomenstalk.com/elegant-winter-theme-wedding-favors/)
 
 ## Site Information
 

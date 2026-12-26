@@ -1,12 +1,12 @@
 ---
-title: "Thirst Relief Mentor Auction: above and beyond the Wedding Industry ..."
-description: "My wonderful friend and photographer Casie Shimansky is informing everyone about a very special project going on at ebay right now that is raising money for…"
+title: "Thirst Relief Mentor Auction: above and beyond the Wedding Industry"
+description: "My wonderful friend and photographer Casie Shimansky is informing everyone about a very special project going on at ebay right now that is raising money…"
 url: "https://wedding.allwomenstalk.com/thirst-relief-mentor-auction-above-and-beyond-the-wedding-industry/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2022-08-02"
 ---
 
-# Thirst Relief Mentor Auction: above and beyond the Wedding Industry ...
+# Thirst Relief Mentor Auction: above and beyond the Wedding Industry
 
 My wonderful friend and photographer [Casie Shimansky](https://www.thenameiscasie.com/) is informing everyone about a very special project going on at [ebay](https://goo.gl/AUp4Do)right now that is raising money for the [Thirst Relief International](https://thirstrelief.org/). When you bid on ebay 100% of the proceeds will go to the organization and you will have the chance to win a photo lession with Casie and many other photographers, continue reading to learn how you can help...
 Thirst Relief International...
@@ -21,17 +21,17 @@ Head on over to [ebay](https://web.archive.org/web/https://signin.ebay.com/ws/eB
 ## Related Posts
 
 - [country wedding pictures](https://wedding.allwomenstalk.com/country-rustic-wedding-theme-ideas/)
-- [3 Vintage Inspired Wedding Looks ...](https://wedding.allwomenstalk.com/3-vintage-inspired-wedding-looks/)
-- [5 Ways to Find Ideas outside the Wedding Box ...](https://wedding.allwomenstalk.com/5-ways-to-find-ideas-outside-the-wedding-box/)
-- [Real Wedding: Playful & Romantic in Sacramento ...](https://wedding.allwomenstalk.com/real-wedding-playful-romantic-in-sacramento/)
-- [A Quirky and Romantic Engagement Shoot: TinyWater ...](https://wedding.allwomenstalk.com/a-quirky-and-romantic-engagement-shoot-tinywater-photography/)
+- [5 Ways to Find Ideas outside the Wedding Box](https://wedding.allwomenstalk.com/5-ways-to-find-ideas-outside-the-wedding-box/)
 - [paper dressing themes](https://wedding.allwomenstalk.com/3-wedding-themes-inspired-by-paper-goods/)
+- [3 Vintage Inspired Wedding Looks](https://wedding.allwomenstalk.com/3-vintage-inspired-wedding-looks/)
+- [A Quirky and Romantic Engagement Shoot: TinyWater Photography](https://wedding.allwomenstalk.com/a-quirky-and-romantic-engagement-shoot-tinywater-photography/)
 - [Real Wedding: Get Your Party on in New Jersey!](https://wedding.allwomenstalk.com/real-wedding-get-your-party-on-in-new-jersey/)
-- [5 Wedding Inspiration Ideas: Cities Full of Life ....](https://wedding.allwomenstalk.com/5-wedding-inspiration-ideas-cities-full-of-life/)
+- [5 Wedding Inspiration Ideas: Cities Full of Life](https://wedding.allwomenstalk.com/5-wedding-inspiration-ideas-cities-full-of-life/)
+- [Real Wedding: Playful & Romantic in Sacramento](https://wedding.allwomenstalk.com/real-wedding-playful-romantic-in-sacramento/)
 - [how to pick a bridesmaid](https://wedding.allwomenstalk.com/5-ways-to-choose-your-bridesmaids/)
-- [5 Ways to Plan an Eco-Friendly Wedding ...](https://wedding.allwomenstalk.com/ways-to-plan-an-eco-friendly-wedding/)
-- [4 Delicious Cupcakes for Your Wedding ...](https://baking.allwomenstalk.com/4-delicious-cupcakes-for-your-wedding/)
-- [Jars of Love: above and beyond the Wedding Industr...](https://wedding.allwomenstalk.com/jars-of-love-above-and-beyond-the-wedding-industry/)
+- [5 Ways to Plan an Eco-Friendly Wedding](https://wedding.allwomenstalk.com/ways-to-plan-an-eco-friendly-wedding/)
+- [4 Delicious Cupcakes for Your Wedding](https://baking.allwomenstalk.com/4-delicious-cupcakes-for-your-wedding/)
+- [Jars of Love: above and beyond the Wedding Industry](https://wedding.allwomenstalk.com/jars-of-love-above-and-beyond-the-wedding-industry/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "10 Unconventional Wedding Ideas to Try if You like Thinking out of the Box ..."
-description: "Wedit; Insta-Wedding; Table Song Naming; Funny Wedding Pamphlet; Unique Boutonnieres for the Groom's Party"
+title: "10 Unconventional Wedding Ideas to Try if You like Thinking out of the Box"
+description: "I love being unconventional in life. What better feeling is there than doing something that surprises the people around you?"
 url: "https://wedding.allwomenstalk.com/unconventional-wedding-ideas/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 10 Unconventional Wedding Ideas to Try if You like Thinking out of the Box ...
+# 10 Unconventional Wedding Ideas to Try if You like Thinking out of the Box
 
 I love being unconventional in life. What better feeling is there than doing something that surprises the people around you? This got me thinking of my future wedding day and what I could plan to make it as fun and unconventional as possible. I want my guests to have a unique experience at my wedding because what's the fun in planning a wedding just like everyone else's? Here are 10 Unconventional Wedding Ideas that I've come across to spice up your big day!
 
@@ -52,22 +52,20 @@ Instead of having to sign you and your groom's name on all the save the dates, w
 
 So there you have it, 10 ways to make your wedding a unique and memorable one. I believe that I am a fun and unique girl and want my wedding to resonate those qualities. After all, your wedding is the first day to your new life with the person you love so why wouldn't you want to start it off with a fun bang! What have you done at your wedding or plan to do at your future wedding that you think some people may find to be unconventional?
 
-Top Image Source: [lphotographie.com](https://lphotographie.com/blog/?tag=st-louis-trash-the-dress)
-
 ## Related Posts
 
-- [tips on how to reduce wedding costs](https://wedding.allwomenstalk.com/smart-ways-to-cut-costs-for-your-wedding/)
-- [fall apple decorations](https://wedding.allwomenstalk.com/apple-decor-wedding-ideas-for-fall/)
-- [baseball themed wedding](https://wedding.allwomenstalk.com/ways-to-plan-a-baseball-theme-wedding/)
-- [wedding at dia](https://wedding.allwomenstalk.com/ways-to-plan-a-dia-de-los-muertos-wedding/)
-- [mr adorable](https://wedding.allwomenstalk.com/adorable-mr-mrs-wedding-items-to-buy/)
-- [deceased parent on wedding invitation](https://wedding.allwomenstalk.com/beautiful-ways-to-remember-a-deceased-parent-at-your-wedding/)
-- [crazy things to do before marriage](https://love.allwomenstalk.com/things-to-do-before-you-get-married/)
-- [weird wedding cakes](https://wedding.allwomenstalk.com/interesting-non-cake-wedding-cake-ideas/)
 - [diy wedding present](https://wedding.allwomenstalk.com/diy-gifts-for-a-bride-and-groom/)
+- [mr adorable](https://wedding.allwomenstalk.com/adorable-mr-mrs-wedding-items-to-buy/)
+- [wedding at dia](https://wedding.allwomenstalk.com/ways-to-plan-a-dia-de-los-muertos-wedding/)
+- [tips on how to reduce wedding costs](https://wedding.allwomenstalk.com/smart-ways-to-cut-costs-for-your-wedding/)
 - [transportation ideas for wedding](https://wedding.allwomenstalk.com/fun-wedding-transportation-ideas-2/)
-- [5 Ways to Find Ideas outside the Wedding Box ...](https://wedding.allwomenstalk.com/5-ways-to-find-ideas-outside-the-wedding-box/)
-- [5 Tips for the Not so Typical Bride ...](https://allwomenstalk.com/5-tips-for-the-not-so-typical-bride/)
+- [fall apple decorations](https://wedding.allwomenstalk.com/apple-decor-wedding-ideas-for-fall/)
+- [crazy things to do before marriage](https://love.allwomenstalk.com/things-to-do-before-you-get-married/)
+- [baseball themed wedding](https://wedding.allwomenstalk.com/ways-to-plan-a-baseball-theme-wedding/)
+- [deceased parent on wedding invitation](https://wedding.allwomenstalk.com/beautiful-ways-to-remember-a-deceased-parent-at-your-wedding/)
+- [weird wedding cakes](https://wedding.allwomenstalk.com/interesting-non-cake-wedding-cake-ideas/)
+- [5 Ways to Find Ideas outside the Wedding Box](https://wedding.allwomenstalk.com/5-ways-to-find-ideas-outside-the-wedding-box/)
+- [5 Tips for the Not so Typical Bride](https://allwomenstalk.com/5-tips-for-the-not-so-typical-bride/)
 
 ## Site Information
 

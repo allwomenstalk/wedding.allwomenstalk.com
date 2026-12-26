@@ -1,9 +1,9 @@
 ---
 title: "When Less is More in Wedding Dress Choices"
-description: "T133: A Tribute to Timeless Elegance; T125: Embrace the Drama; T124: A Symphony of Grace; The Alluring Appeal of Simplicity; Why Choose Simple Over Ornate?"
+description: "Have you ever found yourself daydreaming about your wedding day?"
 url: "https://wedding.allwomenstalk.com/moonlight-bridal-simple-wedding-dresses/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2025-03-30"
 ---
 
 # When Less is More in Wedding Dress Choices

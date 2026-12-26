@@ -1,12 +1,12 @@
 ---
-title: "7 Great Advantages of Planning a Quick Wedding ..."
-description: "Avoid Nerves; Simplicity; Budget; Small Scale; Limit Guest List"
+title: "7 Great Advantages of Planning a Quick Wedding"
+description: "Planning a quick wedding can be by far the best option."
 url: "https://wedding.allwomenstalk.com/great-advantages-of-planning-a-quick-wedding/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Great Advantages of Planning a Quick Wedding ...
+# 7 Great Advantages of Planning a Quick Wedding
 
 Planning a quick wedding can be by far the best option. Picking a date that is months or even years ahead may be sensible if you want a big wedding, as it gives you plenty of time to organise place settings, invitations, flower arrangements, bridesmaids' dresses … However, some couples find themselves with only a few months to plan their big day, and there's a lot to be said for that. Here are some advantages of planning a quick wedding …
 
@@ -42,18 +42,18 @@ Quickly organised weddings used to be called 'shotgun weddings', because it was 
 
 ## Related Posts
 
-- [potted orchid centerpieces for weddings](https://wedding.allwomenstalk.com/ways-to-incorporate-orchid-into-your-wedding/)
-- [gorgeous bouquets](https://wedding.allwomenstalk.com/gorgeous-bouquets-for-your-wedding-day/)
-- [cowboy wedding vows](https://wedding.allwomenstalk.com/tips-to-help-you-have-a-country-western-themed-wedding/)
-- [romantic proposal songs](https://music.allwomenstalk.com/songs-to-use-in-a-marriage-proposal/)
-- [naughty girl party ideas](https://wedding.allwomenstalk.com/bachelorette-party-ideas-that-dont-involve-strippers/)
-- [nautical wedding centerpieces in wedding centerpie...](https://wedding.allwomenstalk.com/wow-factor-centerpieces-for-your-reception-tables/)
-- [potpourri wedding favors](https://wedding.allwomenstalk.com/warm-wintry-favours-for-your-frosty-wedding/)
 - [alternative weddings](https://wedding.allwomenstalk.com/wedding-planning-tips-for-people-who-dont-like-weddings/)
-- [benefits of destination wedding](https://wedding.allwomenstalk.com/benefits-of-a-destination-wedding/)
+- [cowboy wedding vows](https://wedding.allwomenstalk.com/tips-to-help-you-have-a-country-western-themed-wedding/)
+- [potted orchid centerpieces for weddings](https://wedding.allwomenstalk.com/ways-to-incorporate-orchid-into-your-wedding/)
+- [potpourri wedding favors](https://wedding.allwomenstalk.com/warm-wintry-favours-for-your-frosty-wedding/)
 - [i said yes to the dress signs](https://wedding.allwomenstalk.com/signs-that-you-found-the-it-wedding-dress/)
-- [7 Reasons to Have a Destination Wedding ...](https://wedding.allwomenstalk.com/reasons-to-have-a-destination-wedding/)
-- [7 Wedding Planning Tips ...](https://love.allwomenstalk.com/wedding-planning-tips/)
+- [naughty girl party ideas](https://wedding.allwomenstalk.com/bachelorette-party-ideas-that-dont-involve-strippers/)
+- [benefits of destination wedding](https://wedding.allwomenstalk.com/benefits-of-a-destination-wedding/)
+- [romantic proposal songs](https://music.allwomenstalk.com/songs-to-use-in-a-marriage-proposal/)
+- [nautical wedding centerpieces in wedding centerpieces table decor](https://wedding.allwomenstalk.com/wow-factor-centerpieces-for-your-reception-tables/)
+- [gorgeous bouquets](https://wedding.allwomenstalk.com/gorgeous-bouquets-for-your-wedding-day/)
+- [7 Reasons to Have a Destination Wedding](https://wedding.allwomenstalk.com/reasons-to-have-a-destination-wedding/)
+- [7 Wedding Planning Tips](https://love.allwomenstalk.com/wedding-planning-tips/)
 
 ## Site Information
 

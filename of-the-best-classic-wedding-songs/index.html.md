@@ -1,12 +1,12 @@
 ---
-title: "10 of the Best Classic Wedding Songs..."
-description: "\"Unforgettable\": Nat King Cole...; \"at Last\": Etta James...; \"from This Moment\": Shania Twain...; \"the Way You Look Tonight\": Frank Sinatra..."
+title: "10 of the Best Classic Wedding Songs"
+description: "There are some wedding songs that make us say, \"What were they thinking?\" and others that just melt our hearts time and time again."
 url: "https://wedding.allwomenstalk.com/of-the-best-classic-wedding-songs/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2024-04-10"
 ---
 
-# 10 of the Best Classic Wedding Songs...
+# 10 of the Best Classic Wedding Songs
 
 There are some wedding songs that make us say, "What were they thinking?" and others that just melt our hearts time and time again. For me it's Etta James', "At Last", that makes my heart sing every time I hear it. Check out these 10 of the Best Classic Wedding Songs to see if your favorite made the list...
 
@@ -58,16 +58,16 @@ Are you using one of these classic wedding songs for your first dance? Sometimes
 
 - [wedding ideas christmas](https://wedding.allwomenstalk.com/charming-ideas-for-a-christmas-wedding/)
 - [writing your own wedding vows](https://wedding.allwomenstalk.com/tips-for-writing-your-own-wedding-vows/)
-- [engagement things to do](https://wedding.allwomenstalk.com/things-to-do-after-youre-engaged/)
 - [feather invitation](https://wedding.allwomenstalk.com/clever-ideas-for-your-feather-themed-wedding/)
 - [riche le stylo smoky shadow blue spark](https://wedding.allwomenstalk.com/fun-chalkboard-wedding-ideas/)
 - [tangled wedding ideas](https://wedding.allwomenstalk.com/great-movie-inspired-wedding-themes/)
+- [engagement things to do](https://wedding.allwomenstalk.com/things-to-do-after-youre-engaged/)
 - [themed weddings](https://wedding.allwomenstalk.com/tasty-ideas-for-a-foodie-themed-wedding/)
+- [wedding favors travel theme](https://wedding.allwomenstalk.com/ways-to-plan-a-travel-themed-wedding/)
 - [southern wedding favors](https://wedding.allwomenstalk.com/creative-hometown-wedding-favor-ideas/)
 - [wedding dress theme ideas](https://wedding.allwomenstalk.com/chic-houndstooth-wedding-theme-ideas/)
-- [wedding favors travel theme](https://wedding.allwomenstalk.com/ways-to-plan-a-travel-themed-wedding/)
-- [10 Fantastic Driving Songs ...](https://travel.allwomenstalk.com/10-fantastic-driving-songs/)
-- [8 Tear-Worthy Movie Weddings ...](https://movies.allwomenstalk.com/tear-worthy-movie-weddings/)
+- [10 Fantastic Driving Songs](https://travel.allwomenstalk.com/10-fantastic-driving-songs/)
+- [8 Tear-Worthy Movie Weddings](https://movies.allwomenstalk.com/tear-worthy-movie-weddings/)
 
 ## Site Information
 

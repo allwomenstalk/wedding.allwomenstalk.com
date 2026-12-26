@@ -1,12 +1,12 @@
 ---
-title: "For Japan with Love: above and beyond the Wedding Industry ..."
-description: "How Did the Three of You Come Together for This Cause?; Do You Have Family or Friends That Live in Japan?"
+title: "For Japan with Love: above and beyond the Wedding Industry"
+description: "There are still so many people I would like to get to know more about in the wedding industry, but when the ladies of Utterly Engaged and Ever Ours…"
 url: "https://wedding.allwomenstalk.com/for-japan-with-love-above-and-beyond-the-wedding-industry/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2022-07-19"
 ---
 
-# For Japan with Love: above and beyond the Wedding Industry ...
+# For Japan with Love: above and beyond the Wedding Industry
 
 There are still so many people I would like to get to know more about in the wedding industry, but when the ladies of[Utterly Engaged](https://www.utterlyengaged.com/)and [Ever Ours](https://www.ever-ours.com/)teamed together for a cause we all felt struck by, I knew I wanted to help spread the word no matter how well I knew them. [For Japan With Love](https://web.archive.org/web/http://www.forjapanwithlove.com/)was put together from the heart and keeps going strong. Bloggers across the world have united together to raise awareness of the help **Japan** needs and these three amazing women were the start of it all...
 
@@ -44,18 +44,18 @@ Jacin of [Lovely Little Details](https://www.hugedomains.com/domain_profile.cfm?
 
 ## Related Posts
 
-- [winter wedding favors](https://wedding.allwomenstalk.com/elegant-winter-theme-wedding-favors/)
-- [cinco de mayo wedding anniversary](https://wedding.allwomenstalk.com/reasons-to-celebrate-a-cinco-de-mayo-wedding/)
-- [5 Ways to Color Your Wedding Green with Envy ...](https://wedding.allwomenstalk.com/ways-to-color-your-wedding-green-with-envy/)
-- [black and white cookie wedding favors](https://wedding.allwomenstalk.com/chic-ways-to-plan-a-black-white-wedding/)
-- [unique wedding bouquets](https://wedding.allwomenstalk.com/6-unique-wedding-bouquets-that-will-last-forever/)
-- [benefits of destination wedding](https://wedding.allwomenstalk.com/reasons-to-have-a-destination-wedding/)
 - [bridal shower ideas themes](https://wedding.allwomenstalk.com/theme-ideas-for-a-bridal-shower/)
-- [7 Extremely Important Things to do 24 Hours before...](https://wedding.allwomenstalk.com/extremely-important-things-to-do-24-hours-before-your-highly-anticipated/)
+- [cinco de mayo wedding anniversary](https://wedding.allwomenstalk.com/reasons-to-celebrate-a-cinco-de-mayo-wedding/)
+- [7 Extremely Important Things to do 24 Hours before Your Big Day](https://wedding.allwomenstalk.com/extremely-important-things-to-do-24-hours-before-your-highly-anticipated/)
+- [benefits of destination wedding](https://wedding.allwomenstalk.com/reasons-to-have-a-destination-wedding/)
+- [winter wedding favors](https://wedding.allwomenstalk.com/elegant-winter-theme-wedding-favors/)
+- [unique wedding bouquets](https://wedding.allwomenstalk.com/6-unique-wedding-bouquets-that-will-last-forever/)
 - [unusual wedding band](https://wedding.allwomenstalk.com/5-unique-wedding-band-sets/)
+- [5 Ways to Color Your Wedding Green with Envy](https://wedding.allwomenstalk.com/ways-to-color-your-wedding-green-with-envy/)
+- [black and white cookie wedding favors](https://wedding.allwomenstalk.com/chic-ways-to-plan-a-black-white-wedding/)
 - [spotlight invitations](https://wedding.allwomenstalk.com/vendor-spotlight-invitations-by-dawn/)
-- [3 Amazing Offbeat Weddings ...](https://wedding.allwomenstalk.com/3-amazing-offbeat-weddings/)
-- [Real Wedding: Tears Full of Happiness ...](https://wedding.allwomenstalk.com/real-wedding-tears-full-of-happiness/)
+- [3 Amazing Offbeat Weddings](https://wedding.allwomenstalk.com/3-amazing-offbeat-weddings/)
+- [Real Wedding: Tears Full of Happiness](https://wedding.allwomenstalk.com/real-wedding-tears-full-of-happiness/)
 
 ## Site Information
 

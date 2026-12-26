@@ -1,12 +1,12 @@
 ---
-title: "7 Strong Reasons to Write Your Own Wedding Vows ..."
-description: "It Makes Them Personal; It Makes You Consider Your Relationship; It Reaffirms Your Love; It Will Give Guests a Peek into Your Relationship"
+title: "7 Strong Reasons to Write Your Own Wedding Vows"
+description: "There are some strong reasons to write your own wedding vows."
 url: "https://wedding.allwomenstalk.com/strong-reasons-to-write-your-own-wedding-vows/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Strong Reasons to Write Your Own Wedding Vows ...
+# 7 Strong Reasons to Write Your Own Wedding Vows
 
 There are some strong reasons to write your own wedding vows. If you have been swaying back and forth between using the traditional or writing your own, these are some points you may want to consider in favor of writing your own. It is a personal decision that only you can make. Think over these reasons to write your own wedding vows before you decide either way. You will then be able to make a more informed decision.
 
@@ -42,18 +42,18 @@ There is no right or wrong choice when it comes to wedding vows. But these are s
 
 ## Related Posts
 
-- [7 Wedding Decisions That He Should Be Making or Ha...](https://wedding.allwomenstalk.com/wedding-decisions-that-he-should-be-making-or-have-input-on/)
-- [wedding guest list test](https://wedding.allwomenstalk.com/questions-to-ask-yourself-when-creating-your-wedding-guest-list/)
-- [la maximalist eyeshadow primped](https://wedding.allwomenstalk.com/ways-to-add-fragrance-in-your-wedding/)
-- [7 Wedding Checklists You Need to Make ...](https://wedding.allwomenstalk.com/wedding-checklists-you-need-to-make/)
-- [7 Subtle Personalized Touches to Add to Your Weddi...](https://wedding.allwomenstalk.com/subtle-personalized-touches-to-add-to-your-wedding/)
-- [cut your wedding guest list](https://wedding.allwomenstalk.com/questions-to-ask-yourself-when-cutting-down-your-wedding-guest-list/)
-- [7 Ways to Be a Happier Bride ...](https://wedding.allwomenstalk.com/ways-to-be-a-happier-bride/)
+- [7 Wedding Decisions That He Should Be Making or Have Input on](https://wedding.allwomenstalk.com/wedding-decisions-that-he-should-be-making-or-have-input-on/)
+- [7 Wedding Checklists You Need to Make](https://wedding.allwomenstalk.com/wedding-checklists-you-need-to-make/)
+- [7 Reasons to Hire a Wedding Planner and Avoid Becoming a Bridezilla](https://wedding.allwomenstalk.com/reasons-to-hire-a-wedding-planner-and-avoid-becoming-a-bridezilla/)
 - [planning outdoor wedding](https://wedding.allwomenstalk.com/things-to-consider-when-youre-planning-an-outdoor-wedding/)
-- [7 Reasons to Hire a Wedding Planner and Avoid Beco...](https://wedding.allwomenstalk.com/reasons-to-hire-a-wedding-planner-and-avoid-becoming-a-bridezilla/)
+- [7 Ways to Be a Happier Bride](https://wedding.allwomenstalk.com/ways-to-be-a-happier-bride/)
+- [la maximalist eyeshadow primped](https://wedding.allwomenstalk.com/ways-to-add-fragrance-in-your-wedding/)
+- [7 Subtle Personalized Touches to Add to Your Wedding](https://wedding.allwomenstalk.com/subtle-personalized-touches-to-add-to-your-wedding/)
+- [wedding guest list test](https://wedding.allwomenstalk.com/questions-to-ask-yourself-when-creating-your-wedding-guest-list/)
+- [cut your wedding guest list](https://wedding.allwomenstalk.com/questions-to-ask-yourself-when-cutting-down-your-wedding-guest-list/)
 - [kitchen registry list](https://wedding.allwomenstalk.com/kitchen-essentials-to-include-in-your-wedding-registry/)
-- [7 Money Saving Tips for Your Wedding ...](https://allwomenstalk.com/7-money-saving-tips-for-your-wedding/)
-- [7 Creative Wedding Vows ...](https://allwomenstalk.com/7-creative-wedding-vows/)
+- [7 Money Saving Tips for Your Wedding](https://allwomenstalk.com/7-money-saving-tips-for-your-wedding/)
+- [7 Creative Wedding Vows](https://allwomenstalk.com/7-creative-wedding-vows/)
 
 ## Site Information
 

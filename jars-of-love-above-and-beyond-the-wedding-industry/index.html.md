@@ -1,12 +1,12 @@
 ---
-title: "Jars of Love: above and beyond the Wedding Industry ..."
-description: "She is a lovely woman, daughter, grand-daughter, wife, sister, niece, friend, smart business woman, and a true inspiration to everyone she meets. Her heart is…"
+title: "Jars of Love: above and beyond the Wedding Industry"
+description: "She is a lovely woman, daughter, grand-daughter, wife, sister, niece, friend, smart business woman, and a true inspiration to everyone she meets."
 url: "https://wedding.allwomenstalk.com/jars-of-love-above-and-beyond-the-wedding-industry/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2026-11-13"
 ---
 
-# Jars of Love: above and beyond the Wedding Industry ...
+# Jars of Love: above and beyond the Wedding Industry
 
 She is a lovely woman, daughter, grand-daughter, wife, sister, niece, friend, smart business woman, and a true inspiration to everyone she meets. Her heart is bigger than her beautiful smile, and as soon as you talk to her you feel like her best friend. **Jacin Fitzgerald** of [Lovely Little Details](https://www.hugedomains.com/domain_profile.cfm?d=lovelylittledetails.com)inspired me as soon as I saw the sparkly heels she was going to wear on her wedding day and has since inspired me from her blog, to her wedding business, and now her generous operation of[Jars of Love](https://jarsoflove.wordpress.com/)...continue reading to find out more about this amazing woman....
 Helping those in need...
@@ -32,18 +32,18 @@ She is a strong, inspiring woman and every day I blog knowing there are women ou
 
 ## Related Posts
 
-- [grey and purple wedding](https://wedding.allwomenstalk.com/4-inspiring-ways-to-plan-a-purple-wedding/)
 - [bridal jitters](https://wedding.allwomenstalk.com/8-ways-to-handle-pre-wedding-jitters/)
-- [4 Ways to Mix up the Colors for Your Wedding ...](https://wedding.allwomenstalk.com/4-ways-to-mix-up-the-colors-for-your-wedding/)
-- [8 Advice for Those Getting Married …](https://wedding.allwomenstalk.com/8-advice-for-those-getting-married/)
-- [bridesmaids with fans](https://wedding.allwomenstalk.com/5-unique-things-for-your-bridesmaids-to-carry/)
 - [bhldn table number holder](https://wedding.allwomenstalk.com/wedding-decorating-accessories-i-love-from-bhldn/)
-- [7 Tips on Planning a Great Bridal Shower ...](https://wedding.allwomenstalk.com/tips-on-planning-a-great-bridal-shower/)
-- [Real Wedding: Handmade with Love ...](https://wedding.allwomenstalk.com/real-wedding-handmade-with-love/)
+- [7 Tips on Planning a Great Bridal Shower](https://wedding.allwomenstalk.com/tips-on-planning-a-great-bridal-shower/)
+- [Real Wedding: Handmade with Love](https://wedding.allwomenstalk.com/real-wedding-handmade-with-love/)
 - [green themed wedding](https://wedding.allwomenstalk.com/7-ways-to-celebrate-an-irish-themed-wedding/)
 - [honeymoon in jamaica](https://wedding.allwomenstalk.com/a-tropical-paradise-honeymoon-in-jamaica-guest-blogger-alicia-the-charity-wedding/)
-- [5 Inspiring Ideas from Martha Stewart Weddings ...](https://wedding.allwomenstalk.com/5-inspiring-ideas-from-martha-stewart-weddings/)
-- [3 Amazing Offbeat Weddings ...](https://wedding.allwomenstalk.com/3-amazing-offbeat-weddings/)
+- [bridesmaids with fans](https://wedding.allwomenstalk.com/5-unique-things-for-your-bridesmaids-to-carry/)
+- [grey and purple wedding](https://wedding.allwomenstalk.com/4-inspiring-ways-to-plan-a-purple-wedding/)
+- [4 Ways to Mix up the Colors for Your Wedding](https://wedding.allwomenstalk.com/4-ways-to-mix-up-the-colors-for-your-wedding/)
+- [8 Advice for Those Getting Married](https://wedding.allwomenstalk.com/8-advice-for-those-getting-married/)
+- [5 Inspiring Ideas from Martha Stewart Weddings](https://wedding.allwomenstalk.com/5-inspiring-ideas-from-martha-stewart-weddings/)
+- [3 Amazing Offbeat Weddings](https://wedding.allwomenstalk.com/3-amazing-offbeat-weddings/)
 
 ## Site Information
 

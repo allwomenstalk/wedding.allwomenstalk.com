@@ -1,12 +1,12 @@
 ---
-title: "Vendor Spotlight: Frog Prince ..."
-description: "Whether you're planning a bridal shower, baby shower, graduation party, or wedding,** edible favors are always a hit with guests. But you don't just want any…"
+title: "Vendor Spotlight: Frog Prince"
+description: "Whether you're planning a bridal shower, baby shower, graduation party, or wedding,** edible favors are always a hit with guests."
 url: "https://wedding.allwomenstalk.com/vendor-spotlight-frg-prince-creative-cakes-cookies/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2022-07-18"
 ---
 
-# Vendor Spotlight: Frog Prince ...
+# Vendor Spotlight: Frog Prince
 
 Whether you're planning a bridal shower, baby shower, graduation party, or wedding,** edible favors **are always a hit with guests. But you don't just want any edible favor to celebrate this special occasion. Perhaps the mom-to-be is having a girl and you want little **cookies **to surprise everyone with what the new baby will be. Edible favors are also a great way to show your **wedding theme **at your bridal shower and help pull together the look and feel everyone will enjoy on your big day.** Linda Schwartz **of [Frog Prince](https://www.facebook.com/unsupportedbrowser)makes sure her edible favors are personal, detailed, and [bring joy](https://inspiration.allwomenstalk.com/simple-ways-to-bring-joy-to-others/) to you and your guests.
 Meet the Cake & Cookie Lady...
@@ -27,16 +27,16 @@ This beautiful **cake **Linda designed for a birthday party inspired her design 
 
 - [jolie girl boutique photos](https://wedding.allwomenstalk.com/vendor-spotlight-jolie-papeterie-boutique/)
 - [butterflies release for weddings](https://wedding.allwomenstalk.com/vendor-spotlight-rice-butterflies/)
-- [Shopping Tips: 8 Lovely and Indispensable Things Y...](https://money.allwomenstalk.com/shopping-tips-lovely-and-indispensable-things-you-should-always-buy-new/)
-- [babies r us costumes](https://parenting.allwomenstalk.com/great-items-from-babiesrus/)
-- [wedding yard sale](https://money.allwomenstalk.com/things-you-should-buy-at-garage-yard-sales/)
-- [5 Dragon Video Games to Buy ...](https://twilight.allwomenstalk.com/5-dragon-video-games-to-buy/)
-- [timati new girlfriend](https://twilight.allwomenstalk.com/5-best-video-games-with-cool-guns/)
-- [8 Childhood Products We Love ...](https://parenting.allwomenstalk.com/8-childhood-products-we-love/)
 - [spotlight wedding garter](https://wedding.allwomenstalk.com/vendor-spotlight-vow-muse/)
-- [Shopping Tips: 8 Adorably Charming Things You Can ...](https://money.allwomenstalk.com/shopping-tips-adorably-charming-things-you-can-buy-used/)
-- [Vendor Spotlight: Wedding Stamps ...](https://wedding.allwomenstalk.com/vendor-spotlight-wedding-stamps/)
-- [Vendor Spotlight: the Favour Shoppe ...](https://wedding.allwomenstalk.com/vendor-spotlight-the-favour-shoppe/)
+- [5 Dragon Video Games to Buy](https://twilight.allwomenstalk.com/5-dragon-video-games-to-buy/)
+- [timati new girlfriend](https://twilight.allwomenstalk.com/5-best-video-games-with-cool-guns/)
+- [wedding yard sale](https://money.allwomenstalk.com/things-you-should-buy-at-garage-yard-sales/)
+- [8 Childhood Products We Love](https://parenting.allwomenstalk.com/8-childhood-products-we-love/)
+- [Shopping Tips: 8 Adorably Charming Things You Can Buy Pre-Loved](https://money.allwomenstalk.com/shopping-tips-adorably-charming-things-you-can-buy-used/)
+- [babies r us costumes](https://parenting.allwomenstalk.com/great-items-from-babiesrus/)
+- [Shopping Tips: 8 Lovely and Indispensable Things You Should Always Buy New](https://money.allwomenstalk.com/shopping-tips-lovely-and-indispensable-things-you-should-always-buy-new/)
+- [Vendor Spotlight: Wedding Stamps](https://wedding.allwomenstalk.com/vendor-spotlight-wedding-stamps/)
+- [Vendor Spotlight: the Favour Shoppe](https://wedding.allwomenstalk.com/vendor-spotlight-the-favour-shoppe/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Real Wedding: Tears Full of Happiness ..."
-description: "Getting Ready...; Beautiful Photography...; Details; Here Come the Tears...; Here Comes the Bride..."
+title: "Real Wedding: Tears Full of Happiness"
+description: "As soon as I saw this emotional wedding on Scobey Photography I knew I wanted to be a part of it and share it with my readers."
 url: "https://wedding.allwomenstalk.com/real-wedding-tears-full-of-happiness/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2026-11-13"
 ---
 
-# Real Wedding: Tears Full of Happiness ...
+# Real Wedding: Tears Full of Happiness
 
 As soon as I saw this **emotional** wedding on [Scobey Photography](https://web.archive.org/web/http://www.scobeyphotography.com/blog/2011/01/married-keith-and-hattie/comment-page-1/)I knew I wanted to be a part of it and share it with my readers. You can feel the love **Keith** and **Hattie** share; it grabs you and pulls you in. Enjoy their amazing journey down the aisle and get your tissues ready for **tears full of happiness**...
 
@@ -100,16 +100,16 @@ Bride's Gown: [Maggie Sottero](https://www.maggiesottero.com/)/ Flowers: [Countr
 
 - [found lining a wedding aisle](https://wedding.allwomenstalk.com/6-creative-styles-for-your-wedding-aisle/)
 - [pittsburgh steelers cake](https://wedding.allwomenstalk.com/5-awesome-cakes-your-groom-will-love/)
-- [diy wedding scrapbook ideas](https://wedding.allwomenstalk.com/4-diy-wedding-card-ideas/)
-- [5 Peony Bouquets to Brighten up Your Wedding Day ....](https://wedding.allwomenstalk.com/peony-bouquets-to-brighten-up-your-wedding-day/)
 - [unique centerpieces](https://wedding.allwomenstalk.com/5-unique-vases-for-your-wedding-centerpieces/)
-- [wedding blog guest post](https://wedding.allwomenstalk.com/favourite-weddings-guest-blogger-diana-from-express-o/)
-- [7 Tips I Would Give to Someone Just Getting Marrie...](https://wedding.allwomenstalk.com/7-tips-i-would-give-to-someone-just-getting-married/)
-- [4 Etsy Totes for Your Wedding That Give Back ...](https://wedding.allwomenstalk.com/4-etsy-totes-for-your-wedding-that-give-back/)
-- [rain on wedding day quotes](https://wedding.allwomenstalk.com/wedding-superstitions-from-around-the-world/)
+- [7 Tips I Would Give to Someone Just Getting Married](https://wedding.allwomenstalk.com/7-tips-i-would-give-to-someone-just-getting-married/)
+- [4 Etsy Totes for Your Wedding That Give Back](https://wedding.allwomenstalk.com/4-etsy-totes-for-your-wedding-that-give-back/)
 - [wedding day banners](https://wedding.allwomenstalk.com/3-ways-to-bunt-or-banner-your-wedding-day/)
-- [Real Wedding: Playful & Romantic in Sacramento ...](https://wedding.allwomenstalk.com/real-wedding-playful-romantic-in-sacramento/)
-- [Jars of Love: above and beyond the Wedding Industr...](https://wedding.allwomenstalk.com/jars-of-love-above-and-beyond-the-wedding-industry/)
+- [diy wedding scrapbook ideas](https://wedding.allwomenstalk.com/4-diy-wedding-card-ideas/)
+- [wedding blog guest post](https://wedding.allwomenstalk.com/favourite-weddings-guest-blogger-diana-from-express-o/)
+- [rain on wedding day quotes](https://wedding.allwomenstalk.com/wedding-superstitions-from-around-the-world/)
+- [5 Peony Bouquets to Brighten up Your Wedding Day](https://wedding.allwomenstalk.com/peony-bouquets-to-brighten-up-your-wedding-day/)
+- [Real Wedding: Playful & Romantic in Sacramento](https://wedding.allwomenstalk.com/real-wedding-playful-romantic-in-sacramento/)
+- [Jars of Love: above and beyond the Wedding Industry](https://wedding.allwomenstalk.com/jars-of-love-above-and-beyond-the-wedding-industry/)
 
 ## Site Information
 

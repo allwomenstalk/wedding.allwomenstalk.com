@@ -1,12 +1,12 @@
 ---
-title: "Don't Forget to Take These Photos when You Are about to Get Married ..."
-description: "The Shoes; Getting Ready in the Hotel Room; Lacing up; Sweetheart Chairs; The Crowning"
+title: "Don't Forget to Take These Photos when You Are about to Get Married"
+description: "I know that when I got married, I completely and utterly forgot about all of the photos that I wanted to take on my wedding day."
 url: "https://wedding.allwomenstalk.com/dont-forget-to-take-these-photos-when-you-are-about-to-get-married/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2015-10-23"
 ---
 
-# Don't Forget to Take These Photos when You Are about to Get Married ...
+# Don't Forget to Take These Photos when You Are about to Get Married
 
 I know that when I got married, I completely and utterly forgot about all of the photos that I wanted to take on my wedding day. I vowed, then and there that I'd pass along all of the photos that you should pass along to your photographer to make sure that they take. Take a look! My fave is #5!
 
@@ -132,18 +132,18 @@ I know that when I got married, I completely and utterly forgot about all of the
 
 ## Related Posts
 
-- [8 Ideas for Fun Wedding Photography ...](https://wedding.allwomenstalk.com/8-ideas-for-fun-wedding-photography/)
-- [7 Things to Think about when Choosing Your Wedding...](https://wedding.allwomenstalk.com/7-things-to-think-about-when-choosing-your-wedding-photographer/)
-- [5 Tips for Great Wedding Photography ...](https://allwomenstalk.com/5-tips-for-great-wedding-photography/)
-- [10 Things to do before You Get Married ...](https://allwomenstalk.com/10-things-to-do-before-you-get-married/)
-- [20 Things to do before You Get Married ...](https://love.allwomenstalk.com/things-to-do-before-you-get-married/)
-- [8 Creative Ways to Remember Your Wedding ...](https://wedding.allwomenstalk.com/creative-ways-to-remember-your-wedding/)
-- [9 Must Have Wedding Photos for the Best Photo Albu...](https://wedding.allwomenstalk.com/must-have-wedding-photos/)
-- [7 Things to Think about before Planning a Wedding ...](https://wedding.allwomenstalk.com/things-to-think-about-before-planning-a-wedding/)
-- [9 Types of Photos to Take with Your Loved Ones ...](https://lifestyle.allwomenstalk.com/types-of-photos-to-take-with-your-loved-ones/)
-- [7 Things to Remember when Planning Your Wedding .....](https://wedding.allwomenstalk.com/things-to-remember-when-planning-your-wedding/)
-- [7 Questions to Ask Your Wedding Photographer befor...](https://wedding.allwomenstalk.com/questions-to-ask-your-wedding-photographer-before-the-big-day/)
-- [7 Unique Ways to Capture Memories at Your Wedding ...](https://wedding.allwomenstalk.com/unique-ways-to-capture-memories-at-your-wedding/)
+- [8 Ideas for Fun Wedding Photography](https://wedding.allwomenstalk.com/8-ideas-for-fun-wedding-photography/)
+- [7 Things to Think about when Choosing Your Wedding Photographer](https://wedding.allwomenstalk.com/7-things-to-think-about-when-choosing-your-wedding-photographer/)
+- [5 Tips for Great Wedding Photography](https://allwomenstalk.com/5-tips-for-great-wedding-photography/)
+- [10 Things to do before You Get Married](https://allwomenstalk.com/10-things-to-do-before-you-get-married/)
+- [20 Things to do before You Get Married](https://love.allwomenstalk.com/things-to-do-before-you-get-married/)
+- [8 Creative Ways to Remember Your Wedding](https://wedding.allwomenstalk.com/creative-ways-to-remember-your-wedding/)
+- [9 Must Have Wedding Photos for the Best Photo Album Ever](https://wedding.allwomenstalk.com/must-have-wedding-photos/)
+- [7 Things to Think about before Planning a Wedding](https://wedding.allwomenstalk.com/things-to-think-about-before-planning-a-wedding/)
+- [9 Types of Photos to Take with Your Loved Ones](https://lifestyle.allwomenstalk.com/types-of-photos-to-take-with-your-loved-ones/)
+- [7 Things to Remember when Planning Your Wedding](https://wedding.allwomenstalk.com/things-to-remember-when-planning-your-wedding/)
+- [7 Questions to Ask Your Wedding Photographer before the Big Day](https://wedding.allwomenstalk.com/questions-to-ask-your-wedding-photographer-before-the-big-day/)
+- [7 Unique Ways to Capture Memories at Your Wedding](https://wedding.allwomenstalk.com/unique-ways-to-capture-memories-at-your-wedding/)
 
 ## Site Information
 

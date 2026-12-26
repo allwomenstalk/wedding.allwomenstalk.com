@@ -1,12 +1,12 @@
 ---
-title: "7 Funny Proposals-Went-Wrong Videos ..."
-description: "Christmas Marriage Proposal Denied; Musical Proposal Denied; Balloon Proposal Goes Terribly Wrong; On-Stage Proposal Denied"
+title: "7 Funny Proposals-Went-Wrong Videos"
+description: "Marriage proposals should be interesting, creative and romantic – right?"
 url: "https://wedding.allwomenstalk.com/funny-proposals-went-wrong-videos/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2022-08-28"
 ---
 
-# 7 Funny Proposals\-Went\-Wrong Videos ...
+# 7 Funny Proposals\-Went\-Wrong Videos
 
 Marriage proposals should be interesting, creative and romantic – right? They should also be well thought through because even a simple marriage proposal can backfire; there are plenty of funny proposals-went-wrong videos proving that. In some cases, she simply doesn’t want to marry you, but don’t think it’s going to be smooth sailing even if she says yes. Yup, you should be creative, romantic, learn how to read the mixed signals we send and make sure your proposal is not only unique but delivered in front of a large auditorium too. Well, it’s no wonder these 7 guys failed. Check out these funny proposals-went-wrong videos to see how badly!
 
@@ -45,17 +45,17 @@ Top Photo Credit: [Potterazzi](https://www.flickr.com/photos/lisa-marieuk2az/575
 ## Related Posts
 
 - [seth clearwater age](https://twilight.allwomenstalk.com/top-5-werewolves-in-twilight/)
-- [vampires sexy](https://twilight.allwomenstalk.com/5-sexy-vampires/)
-- [5 Signs We Are Living in a Twilight World ...](https://twilight.allwomenstalk.com/5-signs-we-are-living-in-a-twilight-world/)
-- [celebrity vampires](https://twilight.allwomenstalk.com/5-popular-vampires-from-the-real-world/)
-- [5 Moves to Make when Being Attacked by a Vampire ....](https://twilight.allwomenstalk.com/5-moves-to-make-when-being-attacked-by-a-vampire/)
-- [5 Things Twilight Ruined ...](https://twilight.allwomenstalk.com/5-things-twilight-ruined/)
-- [5 Scary Video Games ...](https://twilight.allwomenstalk.com/5-scary-video-games/)
 - [strange confessions](https://twilight.allwomenstalk.com/5-funny-confessions-of-a-werewolf/)
 - [scenes from twilight](https://twilight.allwomenstalk.com/5-mind-grabbing-scenes-from-the-twilight-series/)
+- [vampires sexy](https://twilight.allwomenstalk.com/5-sexy-vampires/)
+- [5 Scary Video Games](https://twilight.allwomenstalk.com/5-scary-video-games/)
 - [cool mythical creatures](https://twilight.allwomenstalk.com/5-cool-mythical-creatures/)
-- [7 Funny Jokes ...](https://allwomenstalk.com/7-funny-jokes/)
-- [7 Seriously Funny Bloopers ...](https://7fun.net/7-seriously-funny-bloopers/)
+- [5 Signs We Are Living in a Twilight World](https://twilight.allwomenstalk.com/5-signs-we-are-living-in-a-twilight-world/)
+- [celebrity vampires](https://twilight.allwomenstalk.com/5-popular-vampires-from-the-real-world/)
+- [5 Things Twilight Ruined](https://twilight.allwomenstalk.com/5-things-twilight-ruined/)
+- [5 Moves to Make when Being Attacked by a Vampire](https://twilight.allwomenstalk.com/5-moves-to-make-when-being-attacked-by-a-vampire/)
+- [7 Funny Jokes](https://allwomenstalk.com/7-funny-jokes/)
+- [7 Seriously Funny Bloopers](https://7fun.net/7-seriously-funny-bloopers/)
 
 ## Site Information
 

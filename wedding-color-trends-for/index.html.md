@@ -1,12 +1,12 @@
 ---
-title: "8 Wedding Color Trends for 2012 ..."
-description: "Tangerine Tango Wedding Color Trend...; Margarita Green Wedding Color Trend...; Sodalite Blue Wedding Color Trends...; Sweet Lilac Wedding Color Trend..."
+title: "8 Wedding Color Trends for 2012"
+description: "When Pantone announced the 2012 color of the year would be Tangerine Tango; wedding planners, florist, designers, and wedding bloggers went crazy over…"
 url: "https://wedding.allwomenstalk.com/wedding-color-trends-for/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2022-08-02"
 ---
 
-# 8 Wedding Color Trends for 2012 ...
+# 8 Wedding Color Trends for 2012
 
 When Pantone announced the 2012 color of the year would be Tangerine Tango; wedding planners, florist, designers, and wedding bloggers went crazy over trying to put together inspiration for brides who wanted to be a part of this **wedding color trend**. Your **wedding color** sets the tone for your big day and perhaps one of these **8 Wedding Color Trends for 2012, including the color of the year**, will be the one that inspires you...
 
@@ -83,15 +83,15 @@ Although you may be looking to see which **wedding color trends** fit each seaso
 - [maroon orange combination](https://fashion.allwomenstalk.com/most-fashionable-color-combinations-for-fall/)
 - [old trends that should come back](https://fashion.allwomenstalk.com/good-old-trends-that-have-made-their-comeback/)
 - [site:fashion.allwomenstalk.com](https://fashion.allwomenstalk.com/wardrobe-must-haves/)
-- [trending fashion for teenagers](https://fashion.allwomenstalk.com/fall-fashion-trends-for-teenagers/)
 - [celebrity hair colors](https://celebs.allwomenstalk.com/most-popular-celebrity-hair-colors-of/)
+- [mainstream fashions](https://fashion.allwomenstalk.com/alternative-fashions-that-are-now-mainstream/)
+- [2012 hair trends](https://hair.allwomenstalk.com/radical-trendy-hair-style-changes-to-consider-in/)
+- [trending fashion for teenagers](https://fashion.allwomenstalk.com/fall-fashion-trends-for-teenagers/)
 - [fashion trends of 2013](https://fashion.allwomenstalk.com/top-fashion-trends-for-spring/)
 - [fall clothing trends women](https://fashion.allwomenstalk.com/fall-fashion-trends-for-short-women/)
 - [fall floral prints](https://fashion.allwomenstalk.com/trendy-floral-print-pieces-for-fall/)
-- [mainstream fashions](https://fashion.allwomenstalk.com/alternative-fashions-that-are-now-mainstream/)
-- [2012 hair trends](https://hair.allwomenstalk.com/radical-trendy-hair-style-changes-to-consider-in/)
-- [3 Hot Color Palette Trends for Your 2011 Wedding ....](https://wedding.allwomenstalk.com/hot-color-palette-trends-for-your-wedding/)
-- [3 Wedding Inspiration Boards to Celebrate the Colo...](https://wedding.allwomenstalk.com/wedding-inspiration-boards-to-celebrate-the-color-of/)
+- [3 Hot Color Palette Trends for Your 2011 Wedding](https://wedding.allwomenstalk.com/hot-color-palette-trends-for-your-wedding/)
+- [3 Wedding Inspiration Boards to Celebrate the Color of 2011](https://wedding.allwomenstalk.com/wedding-inspiration-boards-to-celebrate-the-color-of/)
 
 ## Site Information
 

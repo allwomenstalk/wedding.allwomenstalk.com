@@ -1,12 +1,12 @@
 ---
-title: "Skip the Cake and Go for These Cute Wedding Desserts ..."
-description: "Fruit Salad; Tux Oreos; Cake Pops; Oreo Cake; Personal Strawberry Shortcake"
+title: "Skip the Cake and Go for These Cute Wedding Desserts"
+description: "These days are all about nontraditional weddings, and a lot of the time, that starts with the cake!"
 url: "https://wedding.allwomenstalk.com/skip-the-cake-and-go-for-these-cute-wedding-desserts/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2024-04-10"
 ---
 
-# Skip the Cake and Go for These Cute Wedding Desserts ...
+# Skip the Cake and Go for These Cute Wedding Desserts
 
 These days are all about nontraditional weddings, and a lot of the time, that starts with the cake! If you're not obsessed with the idea of having a cake, go for one of these unique options instead. No matter what you choose, it's sure to be the talk of the wedding!
 
@@ -184,18 +184,18 @@ What's your favorite wedding cake alternative? Let me know in the comments!
 
 ## Related Posts
 
+- [what to make with jello](https://food.allwomenstalk.com/jello-recipes-to-serve-at-your-new-years-party/)
 - [christmas party appetizers](https://food.allwomenstalk.com/tiny-toothpick-appetizers-thatll-fit-any-occasion/)
+- [chocolate recipes christmas](https://food.allwomenstalk.com/festive-desserts-for-chocoholics/)
+- [easy dessert recipes from around the world](https://food.allwomenstalk.com/you-need-to-try-these-delicious-desserts-from-around-the-world/)
+- [box jellyfish facts](https://food.allwomenstalk.com/chocoholics-will-devour-these-interesting-infographics/)
+- [does milk affect your voice](https://food.allwomenstalk.com/the-secret-to-making-the-perfect-chocolate-and-peanut-butter-no-bake-cookies/)
+- [easy valentines dessert](https://food.allwomenstalk.com/delicious-valentines-day-desserts-to-share-with-your-man/)
+- [nutella slices](https://food.allwomenstalk.com/move-over-nutella-chocolate-slices-are-now-a-thing/)
 - [rainbow bagels brooklyn](https://food.allwomenstalk.com/how-to-make-the-rainbow-bagels-youve-seen-on-instagram/)
 - [treat yourself ice cream](https://food.allwomenstalk.com/ridiculously-indulgent-desserts-to-treat-yourself-with/)
-- [what to make with jello](https://food.allwomenstalk.com/jello-recipes-to-serve-at-your-new-years-party/)
-- [does milk affect your voice](https://food.allwomenstalk.com/the-secret-to-making-the-perfect-chocolate-and-peanut-butter-no-bake-cookies/)
-- [nutella slices](https://food.allwomenstalk.com/move-over-nutella-chocolate-slices-are-now-a-thing/)
-- [easy dessert recipes from around the world](https://food.allwomenstalk.com/you-need-to-try-these-delicious-desserts-from-around-the-world/)
-- [chocolate recipes christmas](https://food.allwomenstalk.com/festive-desserts-for-chocoholics/)
-- [box jellyfish facts](https://food.allwomenstalk.com/chocoholics-will-devour-these-interesting-infographics/)
-- [easy valentines dessert](https://food.allwomenstalk.com/delicious-valentines-day-desserts-to-share-with-your-man/)
-- [4 Delicious Cupcakes for Your Wedding ...](https://baking.allwomenstalk.com/4-delicious-cupcakes-for-your-wedding/)
-- [7 Amazing Birthday Cakes You'll Want to Try ...](https://food.allwomenstalk.com/amazing-birthday-cakes-youll-want-to-try/)
+- [4 Delicious Cupcakes for Your Wedding](https://baking.allwomenstalk.com/4-delicious-cupcakes-for-your-wedding/)
+- [7 Amazing Birthday Cakes You'll Want to Try](https://food.allwomenstalk.com/amazing-birthday-cakes-youll-want-to-try/)
 
 ## Site Information
 

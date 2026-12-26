@@ -1,12 +1,12 @@
 ---
-title: "8 Truths to Know about Your Wedding Day ..."
-description: "Some People Will Surprise You for the Worse; Most People Will Surprise You for the Better; Assume the Rule of One; Bask in Your Own Beauty!"
+title: "8 Truths to Know about Your Wedding Day"
+description: "The truths about your wedding day... It will be perfect, right?"
 url: "https://wedding.allwomenstalk.com/truths-to-know-about-your-wedding-day/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 8 Truths to Know about Your Wedding Day ...
+# 8 Truths to Know about Your Wedding Day
 
 The truths about your wedding day... It will be perfect, right? Well, yes, in many ways it will be. Having married the love of my life in May, I can happily speak to this fact. And yet, there is also some information about that special moment, the preparation leading up to it, and the time afterwards, that even the most well-planned bride should know. Much like love, when it comes to the reality of getting married, some of it is wonderful, some of it is shocking, some of it is just downright hilarious, and inevitably, some of it is “get-me-a-cosmopolitan” inducing. Whether you are newly engaged, soon-to-be married or still looking for the right one, here are 8 truths about your wedding day to take to heart, and hopefully better prepare you for a few of the “really?!” moments surely ahead...
 
@@ -44,22 +44,20 @@ A wedding is such a big event in a person’s life, that it can be natural to te
 
 The reality of getting married, the truth about being a bride - there is so much to consider, but the most important thing is that you are marrying your love, and starting a life together! With these truths about your wedding day, a little guidance from your own friends and family, and of course, your wonderful groom by your side, you will be dancing your way in to the married life in no time! Speaking of which, are you engaged and planning your wedding? What have been your experiences? Or are you already married, with stories from your own big day? We would love to hear from you all!
 
-Top Image Source: _dpshots.com_
-
 ## Related Posts
 
-- [mr adorable](https://wedding.allwomenstalk.com/adorable-mr-mrs-wedding-items-to-buy/)
-- [diy wedding present](https://wedding.allwomenstalk.com/diy-gifts-for-a-bride-and-groom/)
-- [wedding titles ideas](https://wedding.allwomenstalk.com/unconventional-wedding-ideas/)
-- [unique wedding venue](https://wedding.allwomenstalk.com/unusual-locations-for-a-wedding/)
-- [wedding at dia](https://wedding.allwomenstalk.com/ways-to-plan-a-dia-de-los-muertos-wedding/)
 - [rustic invitations](https://wedding.allwomenstalk.com/unique-rustic-wedding-invitations/)
+- [unique wedding venue](https://wedding.allwomenstalk.com/unusual-locations-for-a-wedding/)
+- [wedding titles ideas](https://wedding.allwomenstalk.com/unconventional-wedding-ideas/)
+- [diy wedding present](https://wedding.allwomenstalk.com/diy-gifts-for-a-bride-and-groom/)
+- [mr adorable](https://wedding.allwomenstalk.com/adorable-mr-mrs-wedding-items-to-buy/)
+- [wedding at dia](https://wedding.allwomenstalk.com/ways-to-plan-a-dia-de-los-muertos-wedding/)
 - [tips on how to reduce wedding costs](https://wedding.allwomenstalk.com/smart-ways-to-cut-costs-for-your-wedding/)
 - [transportation ideas for wedding](https://wedding.allwomenstalk.com/fun-wedding-transportation-ideas-2/)
-- [crazy things to do before marriage](https://love.allwomenstalk.com/things-to-do-before-you-get-married/)
 - [fall apple decorations](https://wedding.allwomenstalk.com/apple-decor-wedding-ideas-for-fall/)
-- [8 Advice for Those Getting Married …](https://wedding.allwomenstalk.com/8-advice-for-those-getting-married/)
-- [8 Things People Hate about Weddings ...](https://wedding.allwomenstalk.com/8-things-people-hate-about-weddings/)
+- [crazy things to do before marriage](https://love.allwomenstalk.com/things-to-do-before-you-get-married/)
+- [8 Advice for Those Getting Married](https://wedding.allwomenstalk.com/8-advice-for-those-getting-married/)
+- [8 Things People Hate about Weddings](https://wedding.allwomenstalk.com/8-things-people-hate-about-weddings/)
 
 ## Site Information
 

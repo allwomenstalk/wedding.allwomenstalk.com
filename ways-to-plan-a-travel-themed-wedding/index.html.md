@@ -1,12 +1,12 @@
 ---
-title: "8 Ways to Plan a Travel Themed Wedding ..."
-description: "Travel Theme Wedding Bouquet...; Travel Theme save the Date...; Travel Theme Wedding Centerpiece...; Travel Theme Wedding Table Names..."
+title: "8 Ways to Plan a Travel Themed Wedding"
+description: "Whether you have traveled throughout your relationship or you have future plans to see the world, a travel themed wedding is a cute and quirky way to…"
 url: "https://wedding.allwomenstalk.com/ways-to-plan-a-travel-themed-wedding/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2022-08-02"
 ---
 
-# 8 Ways to Plan a Travel Themed Wedding ...
+# 8 Ways to Plan a Travel Themed Wedding
 
 Whether you have traveled throughout your relationship or you have future plans to see the world, a travel themed wedding is a cute and quirky way to show your love for being a globetrotter. From favors to table names, here are 7 Ways to Plan a Travel Themed Wedding...
 
@@ -80,18 +80,18 @@ You don't have to use all of these ideas for your travel themed wedding, but rat
 
 ## Related Posts
 
-- [themes for holidays](https://wedding.allwomenstalk.com/festive-holiday-themes-for-your-wedding/)
 - [southern wedding favors](https://wedding.allwomenstalk.com/creative-hometown-wedding-favor-ideas/)
 - [wedding dress theme ideas](https://wedding.allwomenstalk.com/chic-houndstooth-wedding-theme-ideas/)
+- [best movie weddings](https://movies.allwomenstalk.com/incredible-movie-weddings-to-watch/)
+- [vegas wedding inspo](https://wedding.allwomenstalk.com/fun-ideas-for-a-sparkly-wedding-theme/)
 - [wedding songs 2014](https://wedding.allwomenstalk.com/of-the-most-annoying-wedding-songs-ever/)
+- [themes for holidays](https://wedding.allwomenstalk.com/festive-holiday-themes-for-your-wedding/)
+- [things worth splurging on](https://wedding.allwomenstalk.com/wedding-items-worth-splurging-on/)
 - [beach wedding guest book ideas](https://wedding.allwomenstalk.com/creative-wedding-guestbook-ideas/)
 - [how to add personal touches to your wedding](https://wedding.allwomenstalk.com/ways-to-add-personal-touches-to-your-wedding/)
-- [best movie weddings](https://movies.allwomenstalk.com/incredible-movie-weddings-to-watch/)
-- [things worth splurging on](https://wedding.allwomenstalk.com/wedding-items-worth-splurging-on/)
-- [vegas wedding inspo](https://wedding.allwomenstalk.com/fun-ideas-for-a-sparkly-wedding-theme/)
 - [renew of vows](https://wedding.allwomenstalk.com/fun-ideas-for-renewing-your-vows/)
-- [8 Ideas for Fun Wedding Photography ...](https://wedding.allwomenstalk.com/8-ideas-for-fun-wedding-photography/)
-- [8 Amazing Ideas for Wedding Invitations ...](https://wedding.allwomenstalk.com/8-amazing-ideas-for-wedding-invitations/)
+- [8 Ideas for Fun Wedding Photography](https://wedding.allwomenstalk.com/8-ideas-for-fun-wedding-photography/)
+- [8 Amazing Ideas for Wedding Invitations](https://wedding.allwomenstalk.com/8-amazing-ideas-for-wedding-invitations/)
 
 ## Site Information
 

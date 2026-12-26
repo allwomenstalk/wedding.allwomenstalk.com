@@ -1,12 +1,12 @@
 ---
-title: "7 Things to Consider when You Only Want a Small Wedding ..."
-description: "Be Selective with Your Guest List; Ignore Pressure from Family Members; Consider a Separate Guest List for Your Reception; Choose Your Venue Carefully"
+title: "7 Things to Consider when You Only Want a Small Wedding"
+description: "There are many things to consider when you want a small wedding."
 url: "https://wedding.allwomenstalk.com/things-to-consider-when-you-only-want-a-small-wedding/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Things to Consider when You Only Want a Small Wedding ...
+# 7 Things to Consider when You Only Want a Small Wedding
 
 There are many things to consider when you want a small wedding. Planning any wedding is difficult and stressful, but small weddings can be trickier because you don’t want it to get too big and fancy, while still being special. So here are 7 things to consider when you want a small wedding that will hopefully help you out.
 
@@ -42,18 +42,18 @@ If you’re getting married soon, then all the best of luck and hopefully you’
 
 ## Related Posts
 
-- [unique elopement ideas](https://wedding.allwomenstalk.com/unusual-places-to-elope-when-you-cant-stand-planning-a-wedding/)
-- [wedding ben rector](https://music.allwomenstalk.com/unique-songs-to-play-on-your-wedding-day/)
-- [wedding cliche sayings](https://wedding.allwomenstalk.com/wedding-cliches-to-consider-forgoing/)
-- [creative social media creative engagement announce...](https://wedding.allwomenstalk.com/unique-ways-to-announce-your-engagement/)
-- [what is 40 year anniversary](https://wedding.allwomenstalk.com/special-wedding-anniversaries-and-what-to-buy/)
-- [choosing bridesmaids](https://wedding.allwomenstalk.com/things-to-consider-when-you-are-choosing-your-bridesmaids/)
-- [how to pose in wedding photos](https://wedding.allwomenstalk.com/touching-poses-for-mother-daughter-wedding-photos/)
+- [creative social media creative engagement announcement](https://wedding.allwomenstalk.com/unique-ways-to-announce-your-engagement/)
 - [mountain casual attire](https://wedding.allwomenstalk.com/common-reasons-for-unhappy-wedding-guests/)
 - [engagement ring photoshoot ideas](https://wedding.allwomenstalk.com/unique-engagement-photo-shoot-ideas/)
 - [wedding reception music](https://wedding.allwomenstalk.com/tips-for-putting-together-your-wedding-reception-playlist/)
-- [8 Advice for Those Getting Married …](https://wedding.allwomenstalk.com/8-advice-for-those-getting-married/)
-- [7 Tips I Would Give to Someone Just Getting Marrie...](https://wedding.allwomenstalk.com/7-tips-i-would-give-to-someone-just-getting-married/)
+- [unique elopement ideas](https://wedding.allwomenstalk.com/unusual-places-to-elope-when-you-cant-stand-planning-a-wedding/)
+- [how to pose in wedding photos](https://wedding.allwomenstalk.com/touching-poses-for-mother-daughter-wedding-photos/)
+- [wedding cliche sayings](https://wedding.allwomenstalk.com/wedding-cliches-to-consider-forgoing/)
+- [what is 40 year anniversary](https://wedding.allwomenstalk.com/special-wedding-anniversaries-and-what-to-buy/)
+- [wedding ben rector](https://music.allwomenstalk.com/unique-songs-to-play-on-your-wedding-day/)
+- [choosing bridesmaids](https://wedding.allwomenstalk.com/things-to-consider-when-you-are-choosing-your-bridesmaids/)
+- [8 Advice for Those Getting Married](https://wedding.allwomenstalk.com/8-advice-for-those-getting-married/)
+- [7 Tips I Would Give to Someone Just Getting Married](https://wedding.allwomenstalk.com/7-tips-i-would-give-to-someone-just-getting-married/)
 
 ## Site Information
 

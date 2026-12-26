@@ -1,12 +1,12 @@
 ---
-title: "What You Should Know about save the Dates ..."
-description: "Is It Necessary to Send save the Dates?; What Information Should You Include?; How do You Send out save the Dates?"
+title: "What You Should Know about save the Dates"
+description: "After you’ve gotten engaged, then comes the fun part: planning the wedding."
 url: "https://wedding.allwomenstalk.com/what-you-should-know-about-save-the-dates/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2022-12-13"
 ---
 
-# What You Should Know about save the Dates ...
+# What You Should Know about save the Dates
 
 After you’ve gotten engaged, then comes the fun part: planning the wedding. When it comes to creating the event of your dreams, you need to make sure you are inviting the people you want to share the day with. As part of this process, you need to consider sending save the dates.
 
@@ -40,18 +40,18 @@ It takes a lot to plan a wedding, and it can be an incredibly exciting time. Mak
 
 ## Related Posts
 
-- [COVID-19 and Wedding Planning: What's a Girl to do...](https://love.allwomenstalk.com/covid-19-and-wedding-planning-whats-a-girl-to-do/)
-- [Steps You Should Consider for Protecting Your Enga...](https://allwomenstalk.com/steps-to-consider-for-protecting-your-engagement-ring/)
-- [14 of Today's Most Amazing Wedding Inspo for Ladie...](https://wedding.allwomenstalk.com/of-todays-most-amazing-wedding-inspo-for-ladies-who-dont-want-a-fussy-wedding/)
-- [The Ultimate Guide to Throwing a Successful Virtua...](https://allwomenstalk.com/ultimate-guide-to-throwing-a-successful-virtual-wedding/)
-- [Everything about Prenuptial and Postnuptial Agreem...](https://allwomenstalk.com/everything-about-prenuptial-and-postnuptial-agreements/)
-- [wedding inspo](https://wedding.allwomenstalk.com/of-todays-dreamy-wedding-inspo-for-brides-who-cant-wait-to-tie-the-knot/)
+- [COVID-19 and Wedding Planning: What's a Girl to do?](https://love.allwomenstalk.com/covid-19-and-wedding-planning-whats-a-girl-to-do/)
+- [Steps You Should Consider for Protecting Your Engagement Ring](https://allwomenstalk.com/steps-to-consider-for-protecting-your-engagement-ring/)
+- [The Ultimate Guide to Throwing a Successful Virtual Wedding](https://allwomenstalk.com/ultimate-guide-to-throwing-a-successful-virtual-wedding/)
+- [Everything about Prenuptial and Postnuptial Agreements Every Bride-to-Be Must Know](https://allwomenstalk.com/everything-about-prenuptial-and-postnuptial-agreements/)
+- [Which Bouquet Arrangement is Ideal for the Important Events in Your Life?](https://allwomenstalk.com/bouquet-arrangements/)
+- [Wedding Planning during Uncertain Times](https://allwomenstalk.com/wedding-planning-during-uncertain-times/)
 - [Must-Have Checklist for Your Dream Sydney Wedding](https://wedding.allwomenstalk.com/checklist-for-your-dream-sydney-wedding/)
-- [22 of Today's Brilliant Wedding Inspo for Brides W...](https://wedding.allwomenstalk.com/of-todays-brilliant-wedding-inspo-for-brides-who-want-to-keep-things-gorgeous-but-simple/)
-- [Which Bouquet Arrangement is Ideal for the Importa...](https://allwomenstalk.com/bouquet-arrangements/)
-- [Wedding Planning during Uncertain Times ...](https://allwomenstalk.com/wedding-planning-during-uncertain-times/)
-- [7 Reasons to Have a Destination Wedding ...](https://wedding.allwomenstalk.com/reasons-to-have-a-destination-wedding/)
-- [7 Things to Remember when Choosing Your Wedding Dr...](https://wedding.allwomenstalk.com/things-to-remember-when-choosing-your-wedding-dress/)
+- [22 of Today's Brilliant Wedding Inspo for Brides Who Want to Keep Things Gorgeous, but Simple](https://wedding.allwomenstalk.com/of-todays-brilliant-wedding-inspo-for-brides-who-want-to-keep-things-gorgeous-but-simple/)
+- [wedding inspo](https://wedding.allwomenstalk.com/of-todays-dreamy-wedding-inspo-for-brides-who-cant-wait-to-tie-the-knot/)
+- [14 of Today's Most Amazing Wedding Inspo for Ladies Who Don't Want a Fussy Wedding](https://wedding.allwomenstalk.com/of-todays-most-amazing-wedding-inspo-for-ladies-who-dont-want-a-fussy-wedding/)
+- [7 Reasons to Have a Destination Wedding](https://wedding.allwomenstalk.com/reasons-to-have-a-destination-wedding/)
+- [7 Things to Remember when Choosing Your Wedding Dress](https://wedding.allwomenstalk.com/things-to-remember-when-choosing-your-wedding-dress/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Questions to Ask Your Wedding Photographer before the Big Day ..."
-description: "How Long Have You Been a Photographer?; How Many Weddings Have You Photographed?; What is Your Favorite Pose for a Wedding Portrait?"
+title: "7 Questions to Ask Your Wedding Photographer before the Big Day"
+description: "There are certain questions to ask your wedding photographer before the big day if you want to be sure to have gorgeous wedding pictures."
 url: "https://wedding.allwomenstalk.com/questions-to-ask-your-wedding-photographer-before-the-big-day/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Questions to Ask Your Wedding Photographer before the Big Day ...
+# 7 Questions to Ask Your Wedding Photographer before the Big Day
 
 There are certain questions to ask your wedding photographer before the big day if you want to be sure to have gorgeous wedding pictures. It is much better to take the time to sit down with your photographer and ask these questions beforehand than to regret that you didn’t later. Schedule a time to talk to your photographer. These questions to ask your wedding photographer are important.
 
@@ -42,18 +42,18 @@ These questions can help you to feel much more confident about your wedding phot
 
 ## Related Posts
 
-- [9 Clever Wedding Tips That You Need to Know ...](https://wedding.allwomenstalk.com/clever-wedding-tips-that-you-need-to-know/)
 - [eco friendly wedding planning](https://wedding.allwomenstalk.com/ways-to-plan-an-eco-friendly-wedding-2/)
-- [7 First Things to do after Getting Engaged ...](https://wedding.allwomenstalk.com/first-things-to-do-after-getting-engaged/)
-- [7 Tips on Planning a Superfast Wedding ...](https://wedding.allwomenstalk.com/tips-on-planning-a-superfast-wedding/)
-- [7 Honeymoon Planning Mistakes You May Be Making .....](https://wedding.allwomenstalk.com/honeymoon-planning-mistakes-you-may-be-making/)
+- [7 Tips on Planning a Superfast Wedding](https://wedding.allwomenstalk.com/tips-on-planning-a-superfast-wedding/)
+- [9 Gorgeous Ideas for Your Wedding Reception Location](https://wedding.allwomenstalk.com/gorgeous-ideas-for-your-wedding-reception-location/)
+- [9 Clever Wedding Tips That You Need to Know](https://wedding.allwomenstalk.com/clever-wedding-tips-that-you-need-to-know/)
+- [7 First Things to do after Getting Engaged](https://wedding.allwomenstalk.com/first-things-to-do-after-getting-engaged/)
 - [loreal paris petite palette neon skirt](https://wedding.allwomenstalk.com/important-questions-to-ask-yourself-before-planning-a-wedding/)
-- [7 Trending Wedding Reception Ideas ...](https://wedding.allwomenstalk.com/trending-wedding-reception-ideas/)
-- [9 Gorgeous Ideas for Your Wedding Reception Locati...](https://wedding.allwomenstalk.com/gorgeous-ideas-for-your-wedding-reception-location/)
-- [7 Telling Signs That a Small Wedding May Be Right ...](https://wedding.allwomenstalk.com/telling-signs-that-a-small-wedding-may-be-right-for-you/)
-- [7 Trendy Wedding Themes to Consider ...](https://wedding.allwomenstalk.com/trendy-wedding-themes-to-consider/)
-- [7 Things to Think about when Choosing Your Wedding...](https://wedding.allwomenstalk.com/7-things-to-think-about-when-choosing-your-wedding-photographer/)
-- [7 Extremely Important Things to do 24 Hours before...](https://wedding.allwomenstalk.com/extremely-important-things-to-do-24-hours-before-your-highly-anticipated/)
+- [7 Telling Signs That a Small Wedding May Be Right for You](https://wedding.allwomenstalk.com/telling-signs-that-a-small-wedding-may-be-right-for-you/)
+- [7 Trendy Wedding Themes to Consider](https://wedding.allwomenstalk.com/trendy-wedding-themes-to-consider/)
+- [7 Honeymoon Planning Mistakes You May Be Making](https://wedding.allwomenstalk.com/honeymoon-planning-mistakes-you-may-be-making/)
+- [7 Trending Wedding Reception Ideas](https://wedding.allwomenstalk.com/trending-wedding-reception-ideas/)
+- [7 Things to Think about when Choosing Your Wedding Photographer](https://wedding.allwomenstalk.com/7-things-to-think-about-when-choosing-your-wedding-photographer/)
+- [7 Extremely Important Things to do 24 Hours before Your Big Day](https://wedding.allwomenstalk.com/extremely-important-things-to-do-24-hours-before-your-highly-anticipated/)
 
 ## Site Information
 

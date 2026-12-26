@@ -1,12 +1,12 @@
 ---
-title: "7 Beautiful Ways to Remember a Deceased Parent at Your Wedding ..."
-description: "Parents' Wedding Photos; Favorite Flowers; Embroidered Heart; Bouquet Memory Locket; Reuse Mom's Wedding Dress"
+title: "7 Beautiful Ways to Remember a Deceased Parent at Your Wedding"
+description: "When I was 15, I lost my father to cancer. For others who have lost a parent, you know that time doesn't makes it easier."
 url: "https://wedding.allwomenstalk.com/beautiful-ways-to-remember-a-deceased-parent-at-your-wedding/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2024-03-28"
 ---
 
-# 7 Beautiful Ways to Remember a Deceased Parent at Your Wedding ...
+# 7 Beautiful Ways to Remember a Deceased Parent at Your Wedding
 
 When I was 15, I lost my father to cancer. For others who have lost a parent, you know that time doesn't makes it easier. Often, it even makes it harder when you go through big life events and realize that they won't be there to share in that moment with you. For those of you who are thinking of ways to celebrate your parents on your big day even though they can't be there, here are 7 beautiful ways to remember a deceased parent at your wedding.
 
@@ -43,17 +43,17 @@ The main thing to remember is that even though your parent or parents can't be t
 ## Related Posts
 
 - [weird wedding cakes](https://wedding.allwomenstalk.com/interesting-non-cake-wedding-cake-ideas/)
-- [2010 wedding songs](https://wedding.allwomenstalk.com/of-the-best-classic-wedding-songs/)
-- [big marriage](https://wedding.allwomenstalk.com/reasons-to-have-a-big-wedding/)
 - [black and green wedding cake](https://wedding.allwomenstalk.com/ways-to-plan-a-mint-green-wedding/)
 - [chevron maxi dress](https://wedding.allwomenstalk.com/chic-ideas-for-a-chevron-themed-wedding/)
-- [how to deny a wedding invitation](https://wedding.allwomenstalk.com/ways-to-decline-a-wedding-invitation/)
 - [parties after weddings](https://wedding.allwomenstalk.com/fun-wedding-after-party-ideas/)
-- [writing your own wedding vows](https://wedding.allwomenstalk.com/tips-for-writing-your-own-wedding-vows/)
+- [big marriage](https://wedding.allwomenstalk.com/reasons-to-have-a-big-wedding/)
 - [bohemian theme wedding](https://wedding.allwomenstalk.com/bohemian-chic-wedding-ideas/)
+- [how to deny a wedding invitation](https://wedding.allwomenstalk.com/ways-to-decline-a-wedding-invitation/)
+- [2010 wedding songs](https://wedding.allwomenstalk.com/of-the-best-classic-wedding-songs/)
 - [wedding ideas christmas](https://wedding.allwomenstalk.com/charming-ideas-for-a-christmas-wedding/)
-- [8 Ideas on How to Make Your Wedding a Memorable Ev...](https://wedding.allwomenstalk.com/8-ideas-on-how-to-make-your-wedding-a-memorable-event/)
-- [5 Ways to Celebrate Mom on Your Wedding Day ...](https://wedding.allwomenstalk.com/ways-to-celebrate-mom-on-your-wedding-day/)
+- [writing your own wedding vows](https://wedding.allwomenstalk.com/tips-for-writing-your-own-wedding-vows/)
+- [8 Ideas on How to Make Your Wedding a Memorable Event](https://wedding.allwomenstalk.com/8-ideas-on-how-to-make-your-wedding-a-memorable-event/)
+- [5 Ways to Celebrate Mom on Your Wedding Day](https://wedding.allwomenstalk.com/ways-to-celebrate-mom-on-your-wedding-day/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Pros and Cons of Having an Open Bar at Your Reception ..."
-description: "Pro: You're a Better Host; Con: Your Guests Can Take Advantage; Pro: the Liquor Flows Freely; Con: the Liquor Flows Freely; Pro: Most Venues Allow Open Bars"
+title: "7 Pros and Cons of Having an Open Bar at Your Reception"
+description: "Heather and I are finally planning our wedding (thank you, thank you), but we're stuck on the point of having an open bar. Should we or shouldn't we?"
 url: "https://wedding.allwomenstalk.com/pros-and-cons-of-having-an-open-bar-at-your-reception/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2013-07-07"
 ---
 
-# 7 Pros and Cons of Having an Open Bar at Your Reception ...
+# 7 Pros and Cons of Having an Open Bar at Your Reception
 
 Heather and I are finally planning our wedding (thank you, thank you), but we're stuck on the point of having an open bar. Should we or shouldn't we? She says yes, I say “ehhh...” I'm not trying to be a stodgy host, but there are definitely some pros and cons to consider. If you're planning your wedding or just want some advice for when the day comes, you'll have to think about having an open bar too – and hopefully these tips will help you!
 
@@ -42,18 +42,18 @@ Ultimately, having an open bar is up to you. However, you should always think ab
 
 ## Related Posts
 
-- [ring inspo](https://wedding.allwomenstalk.com/creative-wedding-ring-designs-that-will-make-you-gasp/)
-- [photos of wedding ring](https://wedding.allwomenstalk.com/creative-wedding-ring-photo-ideas/)
-- [paris themed wedding](https://wedding.allwomenstalk.com/fabulous-ways-to-plan-a-french-themed-wedding-that-will-wow-your-guests/)
-- [literary themed wedding](https://wedding.allwomenstalk.com/absolutely-splendid-ideas-for-a-literary-themed-wedding/)
-- [bridezilla meaning](https://wedding.allwomenstalk.com/tips-on-how-to-avoid-becoming-a-bridezilla/)
 - [rustic wedding ideas bridesmaids](https://wedding.allwomenstalk.com/unique-ways-to-rock-the-rustic-wedding-theme/)
+- [literary themed wedding](https://wedding.allwomenstalk.com/absolutely-splendid-ideas-for-a-literary-themed-wedding/)
+- [pingg invitations](https://lifestyle.allwomenstalk.com/perks-of-using-digital-invitations-for-your-party/)
+- [bridezilla meaning](https://wedding.allwomenstalk.com/tips-on-how-to-avoid-becoming-a-bridezilla/)
+- [paris themed wedding](https://wedding.allwomenstalk.com/fabulous-ways-to-plan-a-french-themed-wedding-that-will-wow-your-guests/)
+- [ring inspo](https://wedding.allwomenstalk.com/creative-wedding-ring-designs-that-will-make-you-gasp/)
+- [must have wedding](https://wedding.allwomenstalk.com/must-have-wedding-photos/)
+- [photos of wedding ring](https://wedding.allwomenstalk.com/creative-wedding-ring-photo-ideas/)
 - [french party theme](https://wedding.allwomenstalk.com/creative-ways-to-plan-a-french-themed-engagement-party/)
 - [his unforgettable fiancee](https://wedding.allwomenstalk.com/unforgettable-wedding-gifts-your-fiance-will-love/)
-- [pingg invitations](https://lifestyle.allwomenstalk.com/perks-of-using-digital-invitations-for-your-party/)
-- [must have wedding](https://wedding.allwomenstalk.com/must-have-wedding-photos/)
-- [8 Advantages of a Guest-Free Wedding ...](https://wedding.allwomenstalk.com/8-advantages-of-a-guest-free-wedding/)
-- [7 Wedding Planning Tips ...](https://love.allwomenstalk.com/wedding-planning-tips/)
+- [8 Advantages of a Guest-Free Wedding](https://wedding.allwomenstalk.com/8-advantages-of-a-guest-free-wedding/)
+- [7 Wedding Planning Tips](https://love.allwomenstalk.com/wedding-planning-tips/)
 
 ## Site Information
 

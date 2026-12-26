@@ -1,12 +1,12 @@
 ---
-title: "6 Sweet Ideas for a Candy Themed Bridal Shower ..."
-description: "Candy Ring Pop...; Candy Guestbook...; Bride & Shower Host...; Candy Bar Invitation...; Bubble Gum Cocktail..."
+title: "6 Sweet Ideas for a Candy Themed Bridal Shower"
+description: "There are so many themes **you can choose from to shower your bride with, but knowing more about her will always help you decide which theme you should…"
 url: "https://wedding.allwomenstalk.com/sweet-ideas-for-a-candy-themed-bridal-shower/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2022-07-19"
 ---
 
-# 6 Sweet Ideas for a Candy Themed Bridal Shower ...
+# 6 Sweet Ideas for a Candy Themed Bridal Shower
 
 There are so many **themes **you can choose from to shower your bride with, but knowing more about her will always help you decide which theme you should go with. The** bridal shower **doesn't have to be the same theme of the wedding, but it should have a few things that tie them both together. Always remember to start with what the bride and groom might like and what fits their personalities, like a **candy theme **for the[candy shop owner](https://goo.gl/BUqqQ2)...
 
@@ -52,18 +52,18 @@ Photos: [MarthaStewartWeddings](https://www.marthastewart.com/7952336/dylan-laur
 
 ## Related Posts
 
-- [colonial baptist church wintersville ohio](https://wedding.allwomenstalk.com/real-wedding-military-love-in-pittsburgh/)
-- [elizabeth taylor on marriage](https://wedding.allwomenstalk.com/8-weddings-and-one-bride-a-tribute-to-elizabeth-taylor/)
-- [winter wedding invitations cheap](https://wedding.allwomenstalk.com/amazingly-unique-ideas-for-winter-wedding-invitations/)
-- [4 Amazing Wedding Shots You Need to See!](https://wedding.allwomenstalk.com/4-amazing-wedding-shots-you-need-to-see/)
-- [found lining a wedding aisle](https://wedding.allwomenstalk.com/6-creative-styles-for-your-wedding-aisle/)
-- [etiquette wedding](https://wedding.allwomenstalk.com/wedding-etiquette-tips-you-might-not-be-aware-of/)
 - [october wedding flowers](https://wedding.allwomenstalk.com/beautiful-fall-wedding-flower-ideas/)
-- [Real Wedding: Tears Full of Happiness ...](https://wedding.allwomenstalk.com/real-wedding-tears-full-of-happiness/)
-- [do grooms have to wear a boutonniere](https://wedding.allwomenstalk.com/5-boutonnieres-for-your-groom-to-proudly-wear/)
+- [etiquette wedding](https://wedding.allwomenstalk.com/wedding-etiquette-tips-you-might-not-be-aware-of/)
+- [winter wedding invitations cheap](https://wedding.allwomenstalk.com/amazingly-unique-ideas-for-winter-wedding-invitations/)
+- [elizabeth taylor on marriage](https://wedding.allwomenstalk.com/8-weddings-and-one-bride-a-tribute-to-elizabeth-taylor/)
+- [colonial baptist church wintersville ohio](https://wedding.allwomenstalk.com/real-wedding-military-love-in-pittsburgh/)
 - [wedding catastrophe](https://wedding.allwomenstalk.com/8-potential-wedding-disasters/)
-- [8 Interesting Bridal Shower Gifts for a Bride ...](https://wedding.allwomenstalk.com/8-interesting-bridal-shower-gifts-for-a-bride/)
-- [5 Awesome Cakes Your Groom Will Love ...](https://wedding.allwomenstalk.com/5-awesome-cakes-your-groom-will-love/)
+- [do grooms have to wear a boutonniere](https://wedding.allwomenstalk.com/5-boutonnieres-for-your-groom-to-proudly-wear/)
+- [4 Amazing Wedding Shots You Need to See!](https://wedding.allwomenstalk.com/4-amazing-wedding-shots-you-need-to-see/)
+- [Real Wedding: Tears Full of Happiness](https://wedding.allwomenstalk.com/real-wedding-tears-full-of-happiness/)
+- [found lining a wedding aisle](https://wedding.allwomenstalk.com/6-creative-styles-for-your-wedding-aisle/)
+- [8 Interesting Bridal Shower Gifts for a Bride](https://wedding.allwomenstalk.com/8-interesting-bridal-shower-gifts-for-a-bride/)
+- [5 Awesome Cakes Your Groom Will Love](https://wedding.allwomenstalk.com/5-awesome-cakes-your-groom-will-love/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Hot Wedding Photography Trends for 2013 ..."
-description: "Boudoir Shoots; Same-Day-Edit Slideshows; Photo Booths; First Looks; Online Viewing Galleries"
+title: "7 Hot Wedding Photography Trends for 2013"
+description: "From boudoir shoots to photo booths, there are plenty of hot wedding photography trends for 2013 that couples everywhere have fallen in love with."
 url: "https://wedding.allwomenstalk.com/hot-wedding-photography-trends-for/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Hot Wedding Photography Trends for 2013 ...
+# 7 Hot Wedding Photography Trends for 2013
 
 From boudoir shoots to photo booths, there are plenty of hot wedding photography trends for 2013 that couples everywhere have fallen in love with. Wondering what they are and how to make them a part of your own celebration? Here, Damien Smith of Los Angeles’ Damien Smith Photography shares a few top wedding photography trends for 2013 that are especially noteworthy. Take a look, and start gathering some fun ideas to add a trendy twist to your special day.
 
@@ -44,18 +44,18 @@ Thanks, Damien, for sharing your helpful tips and advice! Which of these wedding
 
 ## Related Posts
 
-- [wedding planning platform](https://wedding.allwomenstalk.com/wedding-planning-apps-youve-got-to-have/)
-- [ways to display photos at wedding](https://wedding.allwomenstalk.com/fun-ways-to-display-photos-at-your-wedding/)
-- [what is bride garter](https://wedding.allwomenstalk.com/creative-wedding-garter-ideas/)
-- [unique save the date ideas](https://wedding.allwomenstalk.com/creative-save-the-date-ideas/)
 - [7 ways to honor your mother](https://wedding.allwomenstalk.com/special-ways-to-honor-mom-at-your-wedding/)
+- [what is bride garter](https://wedding.allwomenstalk.com/creative-wedding-garter-ideas/)
+- [ways to display photos at wedding](https://wedding.allwomenstalk.com/fun-ways-to-display-photos-at-your-wedding/)
+- [unique save the date ideas](https://wedding.allwomenstalk.com/creative-save-the-date-ideas/)
+- [wedding planning platform](https://wedding.allwomenstalk.com/wedding-planning-apps-youve-got-to-have/)
 - [deco table gatsby](https://wedding.allwomenstalk.com/fun-ideas-for-a-great-gatsby-themed-wedding/)
-- [throwing a bachelorette party](https://wedding.allwomenstalk.com/tips-on-throwing-a-bachelorette-party/)
-- [tropical ombre cake](https://wedding.allwomenstalk.com/amazing-ombre-wedding-cakes/)
-- [wedding must haves](https://wedding.allwomenstalk.com/must-haves-to-help-plan-your-hunger-games-wedding/)
 - [headdress idea](https://wedding.allwomenstalk.com/lovely-wedding-headpiece-ideas/)
-- [8 Ideas for Fun Wedding Photography ...](https://wedding.allwomenstalk.com/8-ideas-for-fun-wedding-photography/)
-- [7 Theme Wedding Ideas That Rock ...](https://wedding.allwomenstalk.com/7-theme-wedding-ideas-that-rock/)
+- [throwing a bachelorette party](https://wedding.allwomenstalk.com/tips-on-throwing-a-bachelorette-party/)
+- [wedding must haves](https://wedding.allwomenstalk.com/must-haves-to-help-plan-your-hunger-games-wedding/)
+- [tropical ombre cake](https://wedding.allwomenstalk.com/amazing-ombre-wedding-cakes/)
+- [8 Ideas for Fun Wedding Photography](https://wedding.allwomenstalk.com/8-ideas-for-fun-wedding-photography/)
+- [7 Theme Wedding Ideas That Rock](https://wedding.allwomenstalk.com/7-theme-wedding-ideas-that-rock/)
 
 ## Site Information
 

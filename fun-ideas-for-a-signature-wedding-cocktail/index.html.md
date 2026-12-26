@@ -1,12 +1,12 @@
 ---
-title: "8 Fun Ideas for a Signature Wedding Cocktail ..."
-description: "Spicy Tequila Sunrise; Something Blue Cocktail; Apple Cider Sangria; Berry Bellini Float; Blueberry Lavender Mojito"
+title: "8 Fun Ideas for a Signature Wedding Cocktail"
+description: "A signature wedding cocktail is a fun way to pull your overall theme together from start to finish."
 url: "https://wedding.allwomenstalk.com/fun-ideas-for-a-signature-wedding-cocktail/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 8 Fun Ideas for a Signature Wedding Cocktail ...
+# 8 Fun Ideas for a Signature Wedding Cocktail
 
 A signature wedding cocktail is a fun way to pull your overall theme together from start to finish. Play with your wedding colors, the season, and wedding traditions when you are trying to create a memorable signature wedding cocktail...
 
@@ -62,18 +62,18 @@ You don't have to feature a signature wedding cocktail during your big day to ma
 
 ## Related Posts
 
-- [fun wedding photo ideas](https://wedding.allwomenstalk.com/top-most-romantic-wedding-photo-ideas/)
-- [bridal bouquet alternatives](https://wedding.allwomenstalk.com/alternatives-to-a-floral-wedding-bouquet/)
-- [work wedding shower games](https://wedding.allwomenstalk.com/fun-bridal-shower-games/)
-- [where to buy wedding decorations](https://wedding.allwomenstalk.com/places-to-shop-for-wedding-decor/)
-- [bridal shower toilet paper game](https://wedding.allwomenstalk.com/bridal-shower-games-your-guests-will-love/)
-- [weird wedding ideas](https://wedding.allwomenstalk.com/crazy-wedding-ideas-youll-never-forget/)
-- [beach theme wedding invitations](https://wedding.allwomenstalk.com/lovely-lesbian-wedding-invitations/)
-- [cat wedding cake toppers](https://wedding.allwomenstalk.com/same-sex-wedding-cake-toppers/)
-- [biggest money wasters](https://wedding.allwomenstalk.com/biggest-wedding-money-wasters/)
 - [2013 wedding trends](https://wedding.allwomenstalk.com/wedding-themes-for/)
-- [8 Amazing Ideas for Wedding Invitations ...](https://wedding.allwomenstalk.com/8-amazing-ideas-for-wedding-invitations/)
-- [8 Crazy Ideas for a Wedding Venue ...](https://wedding.allwomenstalk.com/8-crazy-ideas-for-a-wedding-venue/)
+- [bridal bouquet alternatives](https://wedding.allwomenstalk.com/alternatives-to-a-floral-wedding-bouquet/)
+- [beach theme wedding invitations](https://wedding.allwomenstalk.com/lovely-lesbian-wedding-invitations/)
+- [where to buy wedding decorations](https://wedding.allwomenstalk.com/places-to-shop-for-wedding-decor/)
+- [cat wedding cake toppers](https://wedding.allwomenstalk.com/same-sex-wedding-cake-toppers/)
+- [bridal shower toilet paper game](https://wedding.allwomenstalk.com/bridal-shower-games-your-guests-will-love/)
+- [fun wedding photo ideas](https://wedding.allwomenstalk.com/top-most-romantic-wedding-photo-ideas/)
+- [weird wedding ideas](https://wedding.allwomenstalk.com/crazy-wedding-ideas-youll-never-forget/)
+- [work wedding shower games](https://wedding.allwomenstalk.com/fun-bridal-shower-games/)
+- [biggest money wasters](https://wedding.allwomenstalk.com/biggest-wedding-money-wasters/)
+- [8 Amazing Ideas for Wedding Invitations](https://wedding.allwomenstalk.com/8-amazing-ideas-for-wedding-invitations/)
+- [8 Crazy Ideas for a Wedding Venue](https://wedding.allwomenstalk.com/8-crazy-ideas-for-a-wedding-venue/)
 
 ## Site Information
 

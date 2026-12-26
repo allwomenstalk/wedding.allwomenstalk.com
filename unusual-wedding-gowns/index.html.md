@@ -1,12 +1,12 @@
 ---
-title: "7 Unusual Wedding Gowns ..."
-description: "Mrs. Claus; Halloween Chic; Pretty in Pink; Black Beauty; Victorian Frills"
+title: "7 Unusual Wedding Gowns"
+description: "Having recently experienced the joy (and stress!)"
 url: "https://wedding.allwomenstalk.com/unusual-wedding-gowns/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2024-04-10"
 ---
 
-# 7 Unusual Wedding Gowns ...
+# 7 Unusual Wedding Gowns
 
 Having recently experienced the joy (and stress!) of finding the perfect wedding dress, I’ve become fascinated with some of the more unusual wedding gowns out there. From themed weddings to holiday ceremonies, dresses have become extravagant and strange. These aren’t your classic white A-Lines or Empire Waists, these are very unusual wedding gowns.
 
@@ -58,16 +58,16 @@ Many new brides are opting to forgo the traditional wedding, from dress to locat
 
 - [strapless ruffle wedding dress](https://wedding.allwomenstalk.com/playful-ruffle-wedding-dresses/)
 - [bridesmaid dresses winter wedding](https://wedding.allwomenstalk.com/lovely-winter-bridesmaids-dresses/)
-- [unique spring dresses](https://fashion.allwomenstalk.com/spring-dresses-we-love/)
-- [whats a halter dress](https://fashion.allwomenstalk.com/fashionable-halter-dresses/)
-- [cute spring midi dresses](https://fashion.allwomenstalk.com/stylish-midi-dresses-for-spring/)
-- [jennifers body prom dress](https://fashion.allwomenstalk.com/gorgeous-prom-dresses-for-any-body-shape/)
-- [wedding gowns with red](https://wedding.allwomenstalk.com/show-stopping-red-wedding-gowns/)
-- [vintage bride dresses](https://wedding.allwomenstalk.com/beautiful-vintage-wedding-dresses/)
 - [modern vintage bridesmaid dresses](https://wedding.allwomenstalk.com/beautiful-alfred-angelo-bridesmaid-dresses/)
 - [alfred angelo flower girl dress](https://wedding.allwomenstalk.com/gorgeous-alfred-angelo-wedding-dresses/)
-- [7 Wedding Dress Alternatives ...](https://wedding.allwomenstalk.com/7-wedding-dress-alternatives/)
-- [7 Wonderful Wedding Dresses from Etsy ...](https://wedding.allwomenstalk.com/7-wonderful-wedding-dresses-from-etsy/)
+- [whats a halter dress](https://fashion.allwomenstalk.com/fashionable-halter-dresses/)
+- [unique spring dresses](https://fashion.allwomenstalk.com/spring-dresses-we-love/)
+- [wedding gowns with red](https://wedding.allwomenstalk.com/show-stopping-red-wedding-gowns/)
+- [jennifers body prom dress](https://fashion.allwomenstalk.com/gorgeous-prom-dresses-for-any-body-shape/)
+- [cute spring midi dresses](https://fashion.allwomenstalk.com/stylish-midi-dresses-for-spring/)
+- [vintage bride dresses](https://wedding.allwomenstalk.com/beautiful-vintage-wedding-dresses/)
+- [7 Wedding Dress Alternatives](https://wedding.allwomenstalk.com/7-wedding-dress-alternatives/)
+- [7 Wonderful Wedding Dresses from Etsy](https://wedding.allwomenstalk.com/7-wonderful-wedding-dresses-from-etsy/)
 
 ## Site Information
 

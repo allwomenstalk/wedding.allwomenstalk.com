@@ -1,12 +1,12 @@
 ---
-title: "9 Magical Ways to Have a Harry Potter Wedding ..."
-description: "Choose Your House Colors; Decorate with Magical Symbols; Incorporate Quotes into Your Vows; Have a Candy Table; Look for Lookalikes"
+title: "9 Magical Ways to Have a Harry Potter Wedding"
+description: "It's a little too late for Heather and I to plan a Harry Potter wedding, but I'd be lying if I didn't express a teensy bit of regret."
 url: "https://wedding.allwomenstalk.com/magical-ways-to-have-a-harry-potter-wedding/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2024-01-30"
 ---
 
-# 9 Magical Ways to Have a Harry Potter Wedding ...
+# 9 Magical Ways to Have a Harry Potter Wedding
 
 It's a little too late for Heather and I to plan a Harry Potter wedding, but I'd be lying if I didn't express a teensy bit of regret. I saw a recent feature on Buzzfeed that detailed one couple's magical adventure and nearly died. Granted, this is only an option for extreme Potterheads and true lovers of magic, but if Hogwarts will always be your home then you may want to think about going this whimsical route when you're planning your own nuptials. You can either go all out or just incorporate a few touches of everyone's favorite wizarding world. Either way, it's incredibly easy to plan a Harry Potter wedding. Accio “I do”! (Let's just pretend that made sense, y'all, I was trying to be clever.)
 
@@ -71,17 +71,17 @@ Sources: [buzzfeed.com](https://www.buzzfeed.com/krystieyandoli/i-mark-the-hours
 ## Related Posts
 
 - [i have cold feet about getting married](https://wedding.allwomenstalk.com/things-to-do-if-you-get-cold-feet-before-your-wedding/)
-- [barn wedding decorations ideas](https://wedding.allwomenstalk.com/gorgeous-decorating-ideas-for-a-barn-wedding/)
-- [thank you practical favors](https://wedding.allwomenstalk.com/practical-wedding-favors-your-guests-will-truly-use/)
 - [how much did kim kardashian's wedding cost](https://celebs.allwomenstalk.com/ridiculous-things-about-kim-kardashians-wedding/)
-- [elegant blue cake](https://wedding.allwomenstalk.com/wedding-cakes-to-make-your-day-special/)
 - [outdoor wedding flower decorations](https://wedding.allwomenstalk.com/stunning-wedding-flower-arrangements-to-inspire-you/)
+- [elegant blue cake](https://wedding.allwomenstalk.com/wedding-cakes-to-make-your-day-special/)
 - [creative bridal shower ideas](https://wedding.allwomenstalk.com/non-traditional-bridal-shower-ideas/)
 - [wedding touch](https://wedding.allwomenstalk.com/ways-to-add-a-meaningful-touch-to-your-wedding/)
-- [couple poses for same height](https://wedding.allwomenstalk.com/easy-ways-to-look-good-in-your-engagement-photos/)
+- [barn wedding decorations ideas](https://wedding.allwomenstalk.com/gorgeous-decorating-ideas-for-a-barn-wedding/)
 - [sabotage wedding](https://wedding.allwomenstalk.com/ways-you-may-sabotage-your-wedding/)
-- [8 Ideas on How to Make Your Wedding a Memorable Ev...](https://wedding.allwomenstalk.com/8-ideas-on-how-to-make-your-wedding-a-memorable-event/)
-- [8 Tips on Having the Perfect Wedding ...](https://wedding.allwomenstalk.com/8-tips-on-having-the-perfect-wedding/)
+- [thank you practical favors](https://wedding.allwomenstalk.com/practical-wedding-favors-your-guests-will-truly-use/)
+- [couple poses for same height](https://wedding.allwomenstalk.com/easy-ways-to-look-good-in-your-engagement-photos/)
+- [8 Ideas on How to Make Your Wedding a Memorable Event](https://wedding.allwomenstalk.com/8-ideas-on-how-to-make-your-wedding-a-memorable-event/)
+- [8 Tips on Having the Perfect Wedding](https://wedding.allwomenstalk.com/8-tips-on-having-the-perfect-wedding/)
 
 ## Site Information
 

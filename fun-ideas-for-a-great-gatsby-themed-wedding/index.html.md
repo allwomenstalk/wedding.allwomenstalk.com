@@ -1,12 +1,12 @@
 ---
-title: "8 Fun Ideas for a Great Gatsby Themed Wedding ..."
-description: "Great Gatsby save the Date...; Great Gatsby Decor...; Great Gatsby Bridal Style...; Great Gatsby Bridesmaids...; Great Gatsby Wedding Cake..."
+title: "8 Fun Ideas for a Great Gatsby Themed Wedding"
+description: "It’s more than just a movie starring Leonardo DiCaprio, it was a way of living; so why not take inspiration from the book, the movie, and the era to plan…"
 url: "https://wedding.allwomenstalk.com/fun-ideas-for-a-great-gatsby-themed-wedding/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2024-03-28"
 ---
 
-# 8 Fun Ideas for a Great Gatsby Themed Wedding ...
+# 8 Fun Ideas for a Great Gatsby Themed Wedding
 
 It’s more than just a movie starring Leonardo DiCaprio, it was a way of living; so why not take inspiration from the book, the movie, and the era to plan a Great Gatsby wedding day that will bring the roaring '20s back to life. From art deco invitations and table numbers to flapper inspired bridesmaid dresses, a Great Gatsby [wedding theme](https://wedding.allwomenstalk.com/country-rustic-wedding-theme-ideas/) is a theme that will never go out of style.
 
@@ -58,18 +58,18 @@ Are you planning a Great Gatsby wedding or do you know someone who is? What do y
 
 ## Related Posts
 
-- [bridal shower color scheme](https://lifestyle.allwomenstalk.com/fantastic-bridal-shower-themes-that-no-one-will-forget/)
 - [headdress idea](https://wedding.allwomenstalk.com/lovely-wedding-headpiece-ideas/)
-- [rustic wedding ideas bridesmaids](https://wedding.allwomenstalk.com/unique-ways-to-rock-the-rustic-wedding-theme/)
-- [bar pros](https://wedding.allwomenstalk.com/pros-and-cons-of-having-an-open-bar-at-your-reception/)
 - [throwing a bachelorette party](https://wedding.allwomenstalk.com/tips-on-throwing-a-bachelorette-party/)
-- [how to deal with bridezilla](https://wedding.allwomenstalk.com/ways-to-avoid-being-a-bridezilla/)
-- [tropical ombre cake](https://wedding.allwomenstalk.com/amazing-ombre-wedding-cakes/)
-- [literary themed wedding](https://wedding.allwomenstalk.com/absolutely-splendid-ideas-for-a-literary-themed-wedding/)
 - [wedding must haves](https://wedding.allwomenstalk.com/must-haves-to-help-plan-your-hunger-games-wedding/)
+- [tropical ombre cake](https://wedding.allwomenstalk.com/amazing-ombre-wedding-cakes/)
 - [summer wedding theme ideas](https://wedding.allwomenstalk.com/summer-wedding-themes/)
-- [8 Ideas for Fun Wedding Photography ...](https://wedding.allwomenstalk.com/8-ideas-for-fun-wedding-photography/)
-- [8 Amazing Ideas for Wedding Invitations ...](https://wedding.allwomenstalk.com/8-amazing-ideas-for-wedding-invitations/)
+- [bridal shower color scheme](https://lifestyle.allwomenstalk.com/fantastic-bridal-shower-themes-that-no-one-will-forget/)
+- [how to deal with bridezilla](https://wedding.allwomenstalk.com/ways-to-avoid-being-a-bridezilla/)
+- [bar pros](https://wedding.allwomenstalk.com/pros-and-cons-of-having-an-open-bar-at-your-reception/)
+- [rustic wedding ideas bridesmaids](https://wedding.allwomenstalk.com/unique-ways-to-rock-the-rustic-wedding-theme/)
+- [literary themed wedding](https://wedding.allwomenstalk.com/absolutely-splendid-ideas-for-a-literary-themed-wedding/)
+- [8 Ideas for Fun Wedding Photography](https://wedding.allwomenstalk.com/8-ideas-for-fun-wedding-photography/)
+- [8 Amazing Ideas for Wedding Invitations](https://wedding.allwomenstalk.com/8-amazing-ideas-for-wedding-invitations/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "4 DIY Wedding Card Ideas ..."
-description: "We're Getting Married...; Join Us in Celebrating...; Throw a Shower...; Congrats to the Newlyweds..."
+title: "4 DIY Wedding Card Ideas"
+description: "). I will post the cards I made on my other blog, and post here about the creative idea I have for weddings."
 url: "https://wedding.allwomenstalk.com/4-diy-wedding-card-ideas/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2022-07-19"
 ---
 
-# 4 DIY Wedding Card Ideas ...
+# 4 DIY Wedding Card Ideas
 
 This weekend I went to a scrapbooking fair filled with stamps, **card making ideas**, scrapbook paper, and fun make and takes (which is making your own card and taking it with you!). I will post the cards I made on my other blog, and post here about the creative idea I have for **weddings.** If you have been searching for DIY cards, creative ways to tell friends and family about your engagement, or even a lovely DIY bridal shower card look no further...
 
@@ -46,18 +46,18 @@ After all the planning, the big day has finally come and you need a card for the
 
 ## Related Posts
 
-- [marthastewart weddings](https://wedding.allwomenstalk.com/5-inspiring-ideas-from-martha-stewart-weddings/)
-- [emmy's bridal](https://wedding.allwomenstalk.com/real-wedding-fireworks-in-ohio/)
-- [how to plan a wedding in 3 months with a small bud...](https://wedding.allwomenstalk.com/steps-to-plan-a-wedding-in-30-days/)
-- [simple tropical wedding bouquet](https://wedding.allwomenstalk.com/4-sweet-simple-wedding-bouquets/)
-- [loreal paris color le stylo eye shadow spark](https://wedding.allwomenstalk.com/ways-to-color-your-beach-wedding/)
-- [pretty wedding cakes](https://wedding.allwomenstalk.com/6-amazing-wedding-cakes-too-pretty-to-eat/)
-- [5 Peony Bouquets to Brighten up Your Wedding Day ....](https://wedding.allwomenstalk.com/peony-bouquets-to-brighten-up-your-wedding-day/)
-- [rain on wedding day quotes](https://wedding.allwomenstalk.com/wedding-superstitions-from-around-the-world/)
 - [wedding blog guest post](https://wedding.allwomenstalk.com/favourite-weddings-guest-blogger-diana-from-express-o/)
+- [rain on wedding day quotes](https://wedding.allwomenstalk.com/wedding-superstitions-from-around-the-world/)
+- [5 Peony Bouquets to Brighten up Your Wedding Day](https://wedding.allwomenstalk.com/peony-bouquets-to-brighten-up-your-wedding-day/)
+- [loreal paris color le stylo eye shadow spark](https://wedding.allwomenstalk.com/ways-to-color-your-beach-wedding/)
+- [how to plan a wedding in 3 months with a small budget](https://wedding.allwomenstalk.com/steps-to-plan-a-wedding-in-30-days/)
+- [emmy's bridal](https://wedding.allwomenstalk.com/real-wedding-fireworks-in-ohio/)
+- [pretty wedding cakes](https://wedding.allwomenstalk.com/6-amazing-wedding-cakes-too-pretty-to-eat/)
+- [marthastewart weddings](https://wedding.allwomenstalk.com/5-inspiring-ideas-from-martha-stewart-weddings/)
 - [weird weddings](https://wedding.allwomenstalk.com/7-weird-wedding-laws/)
-- [5 Unique Place Card Ideas for Your Wedding ...](https://wedding.allwomenstalk.com/5-unique-place-card-ideas-for-your-wedding/)
-- [3 Wedding Themes Inspired by Paper Goods ...](https://wedding.allwomenstalk.com/3-wedding-themes-inspired-by-paper-goods/)
+- [simple tropical wedding bouquet](https://wedding.allwomenstalk.com/4-sweet-simple-wedding-bouquets/)
+- [5 Unique Place Card Ideas for Your Wedding](https://wedding.allwomenstalk.com/5-unique-place-card-ideas-for-your-wedding/)
+- [3 Wedding Themes Inspired by Paper Goods](https://wedding.allwomenstalk.com/3-wedding-themes-inspired-by-paper-goods/)
 
 ## Site Information
 

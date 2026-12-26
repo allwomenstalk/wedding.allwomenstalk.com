@@ -1,12 +1,12 @@
 ---
-title: "7 Things Your Wedding Florist Secretly Wants You to Know ..."
-description: "Be Specific; Know Your Color Scheme before You Meet Us; Be Realistic about Your Budget; Beware Open-stemmed Flowers; Beware Hay Fever"
+title: "7 Things Your Wedding Florist Secretly Wants You to Know"
+description: "I have a friend, Deborah Miller, who is a florist, and while talking to her recently, I discovered that there are many things that your wedding florist…"
 url: "https://wedding.allwomenstalk.com/things-your-wedding-florist-secretly-wants-you-to-know/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2023-09-19"
 ---
 
-# 7 Things Your Wedding Florist Secretly Wants You to Know ...
+# 7 Things Your Wedding Florist Secretly Wants You to Know
 
 I have a friend, Deborah Miller, who is a florist, and while talking to her recently, I discovered that there are many things that your wedding florist secretly wants you to know. Amidst all the drama of dress fittings, crazy relatives who won’t come/you hope won’t come, it can be easy to let your wedding florist slip through the cracks. But one thing I can tell you is that your flowers will be as close to PERFECT as they can possibly get if you follow these delicate little suggestions, gathered together like wildflowers from some far flung distant meadow (probably by a long-suffering florist who got up at the crack of dawn to get them...).
 
@@ -42,18 +42,18 @@ And that’s the long stemmed rose and short of it. Know that florists absolutel
 
 ## Related Posts
 
-- [7 Tips for Finding the Best Wedding Rings for Your...](https://wedding.allwomenstalk.com/tips-in-finding-the-best-wedding-rings-for-your-budget/)
-- [7 of the Most Memorable TV Weddings ...](https://movies.allwomenstalk.com/of-the-most-memorable-tv-weddings/)
-- [7 Splendid Tips for Choosing Your Wedding DJ ...](https://wedding.allwomenstalk.com/splendid-tips-for-choosing-your-wedding-dj/)
-- [7 Ways to Prevent Your Family from Taking over You...](https://wedding.allwomenstalk.com/ways-to-prevent-your-family-from-taking-over-your-wedding/)
-- [7 Ways to Make Your Wedding More Affordable for Gu...](https://wedding.allwomenstalk.com/ways-to-make-your-wedding-more-affordable-for-guests/)
 - [things to include on wedding website](https://wedding.allwomenstalk.com/things-you-should-have-on-your-wedding-website/)
-- [favors for wedding reception](https://wedding.allwomenstalk.com/super-cool-wedding-reception-favors/)
+- [7 Ways to Make Your Wedding More Affordable for Guests](https://wedding.allwomenstalk.com/ways-to-make-your-wedding-more-affordable-for-guests/)
+- [7 of the Most Memorable TV Weddings](https://movies.allwomenstalk.com/of-the-most-memorable-tv-weddings/)
+- [7 Tips for Finding the Best Wedding Rings for Your Budget](https://wedding.allwomenstalk.com/tips-in-finding-the-best-wedding-rings-for-your-budget/)
 - [how to hint at marriage](https://love.allwomenstalk.com/creative-tips-for-hinting-at-marriage/)
-- [7 Tips to Help You Decide Who to Take Wedding Dres...](https://wedding.allwomenstalk.com/tips-to-help-you-decide-who-to-take-wedding-dress-shopping-with-you/)
-- [7 Ways to Include Animals in Your Wedding ...](https://wedding.allwomenstalk.com/ways-to-include-animals-in-your-wedding/)
-- [8 Tips on Having the Perfect Wedding ...](https://wedding.allwomenstalk.com/8-tips-on-having-the-perfect-wedding/)
-- [7 Things to Think about when Choosing Your Wedding...](https://wedding.allwomenstalk.com/7-things-to-think-about-when-choosing-your-wedding-photographer/)
+- [7 Splendid Tips for Choosing Your Wedding DJ](https://wedding.allwomenstalk.com/splendid-tips-for-choosing-your-wedding-dj/)
+- [7 Ways to Include Animals in Your Wedding](https://wedding.allwomenstalk.com/ways-to-include-animals-in-your-wedding/)
+- [favors for wedding reception](https://wedding.allwomenstalk.com/super-cool-wedding-reception-favors/)
+- [7 Ways to Prevent Your Family from Taking over Your Wedding](https://wedding.allwomenstalk.com/ways-to-prevent-your-family-from-taking-over-your-wedding/)
+- [7 Tips to Help You Decide Who to Take Wedding Dress Shopping with You](https://wedding.allwomenstalk.com/tips-to-help-you-decide-who-to-take-wedding-dress-shopping-with-you/)
+- [8 Tips on Having the Perfect Wedding](https://wedding.allwomenstalk.com/8-tips-on-having-the-perfect-wedding/)
+- [7 Things to Think about when Choosing Your Wedding Photographer](https://wedding.allwomenstalk.com/7-things-to-think-about-when-choosing-your-wedding-photographer/)
 
 ## Site Information
 

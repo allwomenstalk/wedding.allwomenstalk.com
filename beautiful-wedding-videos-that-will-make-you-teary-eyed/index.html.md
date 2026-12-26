@@ -1,12 +1,12 @@
 ---
-title: "7 Beautiful Wedding Videos That Will Make You Teary Eyed ..."
-description: "Victoria & Jason by Lightfield Lewis; Travis & Briana Broome's Wedding by Sweet Tea Videography; Clinton & Callum; Benji & Zoe by Untitled Film Works"
+title: "7 Beautiful Wedding Videos That Will Make You Teary Eyed"
+description: "I love watching beautiful wedding videos; I mean really, who doesn’t?"
 url: "https://wedding.allwomenstalk.com/beautiful-wedding-videos-that-will-make-you-teary-eyed/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Beautiful Wedding Videos That Will Make You Teary Eyed ...
+# 7 Beautiful Wedding Videos That Will Make You Teary Eyed
 
 I love watching beautiful wedding videos; I mean really, who doesn’t? You get to see two people come together and give perfect toasts and see beautiful dresses and tons of tears and smiles. I love it - it’s such a warm and happy moment! It’s incredible to catch it all on video. Here are 7 beautiful wedding videos that will make you teary eyed (or just really, really smiley)!
 
@@ -42,18 +42,18 @@ Wedding videos are now almost as popular as wedding photos, and after watching t
 
 ## Related Posts
 
-- [creative bridal shower ideas](https://wedding.allwomenstalk.com/non-traditional-bridal-shower-ideas/)
 - [alternative marriage arrangements](https://love.allwomenstalk.com/alternatives-to-traditional-marriage-many-women-are-embracing/)
 - [lisa robertson marriage](https://wedding.allwomenstalk.com/ways-to-handle-pressure-to-get-married/)
-- [how much did kim kardashian's wedding cost](https://celebs.allwomenstalk.com/ridiculous-things-about-kim-kardashians-wedding/)
-- [outdoor wedding flower decorations](https://wedding.allwomenstalk.com/stunning-wedding-flower-arrangements-to-inspire-you/)
 - [harry potter wedding centerpieces](https://wedding.allwomenstalk.com/magical-ways-to-have-a-harry-potter-wedding/)
 - [i have cold feet about getting married](https://wedding.allwomenstalk.com/things-to-do-if-you-get-cold-feet-before-your-wedding/)
-- [wedding touch](https://wedding.allwomenstalk.com/ways-to-add-a-meaningful-touch-to-your-wedding/)
+- [how much did kim kardashian's wedding cost](https://celebs.allwomenstalk.com/ridiculous-things-about-kim-kardashians-wedding/)
+- [outdoor wedding flower decorations](https://wedding.allwomenstalk.com/stunning-wedding-flower-arrangements-to-inspire-you/)
 - [elegant blue cake](https://wedding.allwomenstalk.com/wedding-cakes-to-make-your-day-special/)
+- [creative bridal shower ideas](https://wedding.allwomenstalk.com/non-traditional-bridal-shower-ideas/)
+- [wedding touch](https://wedding.allwomenstalk.com/ways-to-add-a-meaningful-touch-to-your-wedding/)
 - [barn wedding decorations ideas](https://wedding.allwomenstalk.com/gorgeous-decorating-ideas-for-a-barn-wedding/)
-- [30 Best and Surprisingly Awesome Wedding Movies .....](https://wedding.allwomenstalk.com/best-and-surprisingly-awesome-wedding-movies/)
-- [8 Tear-Worthy Movie Weddings ...](https://movies.allwomenstalk.com/tear-worthy-movie-weddings/)
+- [30 Best and Surprisingly Awesome Wedding Movies](https://wedding.allwomenstalk.com/best-and-surprisingly-awesome-wedding-movies/)
+- [8 Tear-Worthy Movie Weddings](https://movies.allwomenstalk.com/tear-worthy-movie-weddings/)
 
 ## Site Information
 

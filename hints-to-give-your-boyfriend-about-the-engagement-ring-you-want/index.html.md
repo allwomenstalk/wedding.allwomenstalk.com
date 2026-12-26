@@ -1,12 +1,12 @@
 ---
-title: "7 Hints to Give Your Boyfriend about the Engagement Ring You Want ..."
-description: "The Type of Metal You Want; The Cut of Stone You Want; The Size of the Diamond; Show Him Pictures of Rings You like; The Type of Stone You like"
+title: "7 Hints to Give Your Boyfriend about the Engagement Ring You Want"
+description: "Have you wondered what're the best hints to give your boyfriend about the engagement ring you want? This article can give you some help with that."
 url: "https://wedding.allwomenstalk.com/hints-to-give-your-boyfriend-about-the-engagement-ring-you-want/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2024-08-01"
 ---
 
-# 7 Hints to Give Your Boyfriend about the Engagement Ring You Want ...
+# 7 Hints to Give Your Boyfriend about the Engagement Ring You Want
 
 Have you wondered what're the best hints to give your boyfriend about the engagement ring you want? This article can give you some help with that. Some women prefer to be surprised with what sort of engagement ring they receive and that's totally okay. It's all about what feels right for you. But if you want to be involved in the choosing process then these are some hints to give your boyfriend about the engagement ring you want.
 
@@ -42,18 +42,18 @@ These are 7 hints you may want to give your boyfriend. What type of engagement r
 
 ## Related Posts
 
-- [how to flirt properly](https://love.allwomenstalk.com/ways-to-be-a-great-flirt/)
 - [caring gestures](https://love.allwomenstalk.com/sweet-gestures-to-make-that-show-him-you-care/)
 - [how to turn on a boyfriend](https://love.allwomenstalk.com/ways-to-turn-your-boyfriend-into-a-fiance/)
-- [he didn't touch me on first date](https://love.allwomenstalk.com/important-things-you-can-tell-about-a-man-on-the-first-date/)
-- [dating different cultures](https://love.allwomenstalk.com/tips-for-dating-someone-from-another-culture/)
-- [look for a boyfriend](https://teen.allwomenstalk.com/places-teens-can-look-for-boyfriends/)
 - [when a guy wants to show you off](https://love.allwomenstalk.com/ways-a-proud-boyfriend-will-show-you-off/)
 - [how to get your boyfriend in the mood](https://love.allwomenstalk.com/ways-to-tell-him-youre-in-the-mood-without-saying-a-word/)
-- [flaws in a guy](https://love.allwomenstalk.com/tips-to-help-you-overlook-your-guys-flaws/)
+- [how to flirt properly](https://love.allwomenstalk.com/ways-to-be-a-great-flirt/)
+- [look for a boyfriend](https://teen.allwomenstalk.com/places-teens-can-look-for-boyfriends/)
+- [he didn't touch me on first date](https://love.allwomenstalk.com/important-things-you-can-tell-about-a-man-on-the-first-date/)
 - [i will tell him how i feel](https://love.allwomenstalk.com/reasons-to-just-tell-him-how-you-feel/)
-- [7 Tips I Would Give to Someone Just Getting Marrie...](https://wedding.allwomenstalk.com/7-tips-i-would-give-to-someone-just-getting-married/)
-- [7 Tips for Buying Wedding Gifts ...](https://wedding.allwomenstalk.com/7-tips-for-buying-wedding-gifts/)
+- [flaws in a guy](https://love.allwomenstalk.com/tips-to-help-you-overlook-your-guys-flaws/)
+- [dating different cultures](https://love.allwomenstalk.com/tips-for-dating-someone-from-another-culture/)
+- [7 Tips I Would Give to Someone Just Getting Married](https://wedding.allwomenstalk.com/7-tips-i-would-give-to-someone-just-getting-married/)
+- [7 Tips for Buying Wedding Gifts](https://wedding.allwomenstalk.com/7-tips-for-buying-wedding-gifts/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "5 Celebrity Weddings of Spring 2011 ..."
-description: "A Country Celebration....; Aqua & Yellow...; Sister, Sister...; Kings of Leon...; Third Times the Charm..."
+title: "5 Celebrity Weddings of Spring 2011"
+description: "Who doesn't love a beautiful celebrity wedding ?"
 url: "https://wedding.allwomenstalk.com/celebrity-weddings-of-spring/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2022-07-19"
 ---
 
-# 5 Celebrity Weddings of Spring 2011 ...
+# 5 Celebrity Weddings of Spring 2011
 
 Who doesn't love a beautiful **celebrity wedding**? I know I'm a sucker for finding out about the gown the bride wore, who was in their bridal party, and all the gorgeous details from their big day. Some celebs get married and you're not surprised at how fast they end up [spliting](https://allwomenstalk.com/10-celebrity-couples-who-raced-up-the-aisle/). But just for one moment, one special day, you would like to think they can have it all...and live happily ever after...
 
@@ -57,17 +57,17 @@ Top Photo: [People](https://people.com/)
 ## Related Posts
 
 - [paris riche le stylo eye paradise enchanted](https://twilight.allwomenstalk.com/if-i-could-pick-the-cast-for-the-twilight-movie-this-is-who-i-would-pick/)
-- [you are mine actors](https://movies.allwomenstalk.com/7-iconic-movies-roles-that-were-almost-played-by-other-actors/)
-- [shaya charvet football](https://parenting.allwomenstalk.com/things-celebrity-parents-tweet-about/)
-- [list of actors playing james bond](https://movies.allwomenstalk.com/7-best-james-bond-actors/)
-- [5 Things to Remember when You See Robert in Hollyw...](https://twilight.allwomenstalk.com/5-things-to-remember-when-you-see-robert-in-hollywood/)
-- [Top 7 Actors That Should Get More Work ...](https://movies.allwomenstalk.com/top-7-actors-that-should-get-more-work/)
-- [overated actors](https://movies.allwomenstalk.com/7-actors-who-are-overrated/)
-- [hottest heroes](https://movies.allwomenstalk.com/7-hottest-on-screen-heroes-of-all-times/)
-- [celebrity marriage proposals](https://wedding.allwomenstalk.com/8-most-adorable-celebrity-proposal-stories/)
+- [5 Things to Remember when You See Robert in Hollywood](https://twilight.allwomenstalk.com/5-things-to-remember-when-you-see-robert-in-hollywood/)
 - [tony romo](https://wedding.allwomenstalk.com/5-celebrity-couples-who-recently-said-yes/)
-- [3 Wedding Inspiration Boards to Celebrate the Colo...](https://wedding.allwomenstalk.com/wedding-inspiration-boards-to-celebrate-the-color-of/)
-- [5 Real Brides That Will Catch Your Eye ...](https://wedding.allwomenstalk.com/5-real-brides-that-will-catch-your-eye/)
+- [celebrity marriage proposals](https://wedding.allwomenstalk.com/8-most-adorable-celebrity-proposal-stories/)
+- [Top 7 Actors That Should Get More Work](https://movies.allwomenstalk.com/top-7-actors-that-should-get-more-work/)
+- [shaya charvet football](https://parenting.allwomenstalk.com/things-celebrity-parents-tweet-about/)
+- [hottest heroes](https://movies.allwomenstalk.com/7-hottest-on-screen-heroes-of-all-times/)
+- [you are mine actors](https://movies.allwomenstalk.com/7-iconic-movies-roles-that-were-almost-played-by-other-actors/)
+- [overated actors](https://movies.allwomenstalk.com/7-actors-who-are-overrated/)
+- [list of actors playing james bond](https://movies.allwomenstalk.com/7-best-james-bond-actors/)
+- [3 Wedding Inspiration Boards to Celebrate the Color of 2011](https://wedding.allwomenstalk.com/wedding-inspiration-boards-to-celebrate-the-color-of/)
+- [5 Real Brides That Will Catch Your Eye](https://wedding.allwomenstalk.com/5-real-brides-that-will-catch-your-eye/)
 
 ## Site Information
 

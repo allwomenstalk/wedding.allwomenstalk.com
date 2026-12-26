@@ -1,12 +1,12 @@
 ---
-title: "7 Fabulous Ways to Plan a French-Themed Wedding That Will Wow Your Guests ..."
-description: "Tablescapes; Wedding Favors; Invites; The Cake; Gift Bags"
+title: "7 Fabulous Ways to Plan a French-Themed Wedding That Will Wow Your Guests"
+description: "Lyndsie and I are deep planning our wedding and guess what theme we picked – a French themed wedding with 1920s twists!"
 url: "https://wedding.allwomenstalk.com/fabulous-ways-to-plan-a-french-themed-wedding-that-will-wow-your-guests/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Fabulous Ways to Plan a French\-Themed Wedding That Will Wow Your Guests ...
+# 7 Fabulous Ways to Plan a French\-Themed Wedding That Will Wow Your Guests
 
 Lyndsie and I are deep planning our wedding and guess what theme we picked – a French themed wedding with 1920s twists! Paris is where we are going to head for our honeymoon, so it made sense for us to go with a French themed wedding. However, how do you plan for a wedding that is French themed? Take a peek below, because I've got all of the top things that we're gonna use for our wedding or that we are at least thinking about using!
 
@@ -56,18 +56,18 @@ So, these are just a few things that you'll have to look into whenever you are p
 
 ## Related Posts
 
-- [vow writing tips](https://wedding.allwomenstalk.com/invaluable-wedding-vow-tips-that-will-help-you-write-your-own/)
-- [photos of wedding ring](https://wedding.allwomenstalk.com/creative-wedding-ring-photo-ideas/)
-- [his unforgettable fiancee](https://wedding.allwomenstalk.com/unforgettable-wedding-gifts-your-fiance-will-love/)
-- [must have wedding](https://wedding.allwomenstalk.com/must-have-wedding-photos/)
-- [wedding registry essentials](https://wedding.allwomenstalk.com/classic-home-essentials-to-include-in-your-wedding-registry/)
 - [ring inspo](https://wedding.allwomenstalk.com/creative-wedding-ring-designs-that-will-make-you-gasp/)
+- [must have wedding](https://wedding.allwomenstalk.com/must-have-wedding-photos/)
+- [photos of wedding ring](https://wedding.allwomenstalk.com/creative-wedding-ring-photo-ideas/)
 - [french party theme](https://wedding.allwomenstalk.com/creative-ways-to-plan-a-french-themed-engagement-party/)
-- [unique centerpieces wedding](https://wedding.allwomenstalk.com/creative-and-unusual-wedding-centerpiece-ideas-to-try/)
-- [carnival wedding theme](https://wedding.allwomenstalk.com/awesome-carnival-wedding-ideas-for-the-best-day-ever/)
+- [his unforgettable fiancee](https://wedding.allwomenstalk.com/unforgettable-wedding-gifts-your-fiance-will-love/)
 - [edgy updos](https://hair.allwomenstalk.com/wedding-updos-you-dont-want-to-miss/)
-- [7 Theme Wedding Ideas That Rock ...](https://wedding.allwomenstalk.com/7-theme-wedding-ideas-that-rock/)
-- [7 Tips for Planning a Garden Wedding ...](https://wedding.allwomenstalk.com/tips-for-planning-a-garden-wedding/)
+- [vow writing tips](https://wedding.allwomenstalk.com/invaluable-wedding-vow-tips-that-will-help-you-write-your-own/)
+- [unique centerpieces wedding](https://wedding.allwomenstalk.com/creative-and-unusual-wedding-centerpiece-ideas-to-try/)
+- [wedding registry essentials](https://wedding.allwomenstalk.com/classic-home-essentials-to-include-in-your-wedding-registry/)
+- [carnival wedding theme](https://wedding.allwomenstalk.com/awesome-carnival-wedding-ideas-for-the-best-day-ever/)
+- [7 Theme Wedding Ideas That Rock](https://wedding.allwomenstalk.com/7-theme-wedding-ideas-that-rock/)
+- [7 Tips for Planning a Garden Wedding](https://wedding.allwomenstalk.com/tips-for-planning-a-garden-wedding/)
 
 ## Site Information
 

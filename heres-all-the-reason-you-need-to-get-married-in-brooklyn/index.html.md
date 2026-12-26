@@ -1,12 +1,12 @@
 ---
-title: "Here's All the Reason You Need to Get Married in Brooklyn ..."
-description: "Oh Stella Studios' Bauer Wedding, One; Oh Stella Studios' Bauer Wedding, Two; Martina Micko's Graffiti Couple, One; Martina Micko's Graffiti Couple, Two"
+title: "Here's All the Reason You Need to Get Married in Brooklyn"
+description: "If the first words to pop into your head when I say \"Brooklyn\" aren't \"romance\" or \"wedding,\" it's time to have a peek at some wedding photos shot right…"
 url: "https://wedding.allwomenstalk.com/heres-all-the-reason-you-need-to-get-married-in-brooklyn/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2015-07-17"
 ---
 
-# Here's All the Reason You Need to Get Married in Brooklyn ...
+# Here's All the Reason You Need to Get Married in Brooklyn
 
 If the first words to pop into your head when I say "Brooklyn" aren't "romance" or "wedding," it's time to have a peek at some wedding photos shot right here in New York's hippest borough. It's edgy, cool, and apparently, it's a gorg backdrop for your most romantic day ever. Here are a few photos Down Under the Brooklyn Bridge (DUMBO) to show you what I mean.
 
@@ -96,18 +96,18 @@ If the first words to pop into your head when I say "Brooklyn" aren't "romance" 
 
 ## Related Posts
 
-- [7 Reasons to Have a Destination Wedding ...](https://wedding.allwomenstalk.com/reasons-to-have-a-destination-wedding/)
-- [7 Reasons to Not Get Married ...](https://love.allwomenstalk.com/reasons-to-not-get-married/)
-- [5 Reasons to Have Kids in Your Wedding ...](https://allwomenstalk.com/5-reasons-to-have-kids-in-your-wedding/)
-- [7 Reasons to Elope ...](https://allwomenstalk.com/7-reasons-to-elope/)
-- [7 Reasons Why I Love Being Married ...](https://allwomenstalk.com/7-reasons-why-i-love-being-married/)
-- [8 Reasons to Say Yes to That Marriage Proposal ...](https://allwomenstalk.com/8-reasons-to-say-yes-to-that-marriage-proposal/)
-- [7 Reasons to Have a Beach Wedding ...](https://allwomenstalk.com/7-reasons-to-have-a-beach-wedding/)
-- [7 Reasons Why You Should Marry Only for Love ...](https://allwomenstalk.com/7-reasons-why-you-should-marry-only-for-love/)
-- [7 Reasons to Get Married at the Courthouse ...](https://wedding.allwomenstalk.com/reasons-to-get-married-at-the-courthouse/)
-- [7 Worst Reasons to Get Married ...](https://wedding.allwomenstalk.com/worst-reasons-to-get-married/)
-- [9 Best Reasons to Elope with the Love of Your Life...](https://wedding.allwomenstalk.com/best-reasons-to-elope/)
-- [7 Reasons Why It's Okay to Not Get Married ...](https://love.allwomenstalk.com/reasons-why-its-okay-to-not-get-married/)
+- [7 Reasons to Have a Destination Wedding](https://wedding.allwomenstalk.com/reasons-to-have-a-destination-wedding/)
+- [7 Reasons to Not Get Married](https://love.allwomenstalk.com/reasons-to-not-get-married/)
+- [5 Reasons to Have Kids in Your Wedding](https://allwomenstalk.com/5-reasons-to-have-kids-in-your-wedding/)
+- [7 Reasons to Elope](https://allwomenstalk.com/7-reasons-to-elope/)
+- [7 Reasons Why I Love Being Married](https://allwomenstalk.com/7-reasons-why-i-love-being-married/)
+- [8 Reasons to Say Yes to That Marriage Proposal](https://allwomenstalk.com/8-reasons-to-say-yes-to-that-marriage-proposal/)
+- [7 Reasons to Have a Beach Wedding](https://allwomenstalk.com/7-reasons-to-have-a-beach-wedding/)
+- [7 Reasons Why You Should Marry Only for Love](https://allwomenstalk.com/7-reasons-why-you-should-marry-only-for-love/)
+- [7 Reasons to Get Married at the Courthouse](https://wedding.allwomenstalk.com/reasons-to-get-married-at-the-courthouse/)
+- [7 Worst Reasons to Get Married](https://wedding.allwomenstalk.com/worst-reasons-to-get-married/)
+- [9 Best Reasons to Elope with the Love of Your Life](https://wedding.allwomenstalk.com/best-reasons-to-elope/)
+- [7 Reasons Why It's Okay to Not Get Married](https://love.allwomenstalk.com/reasons-why-its-okay-to-not-get-married/)
 
 ## Site Information
 

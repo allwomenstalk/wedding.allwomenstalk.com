@@ -1,12 +1,12 @@
 ---
-title: "Harry Potter Themed Wedding Cakes for the Nerd in You ..."
-description: "Tier by Tier; Alexa & Kris; Doe & Stag; That Topper; The Houses"
+title: "Harry Potter Themed Wedding Cakes for the Nerd in You"
+description: "We all love The Boy Who Lived..."
 url: "https://wedding.allwomenstalk.com/harry-potter-themed-wedding-cakes-for-the-nerd-in-you/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2024-04-10"
 ---
 
-# Harry Potter Themed Wedding Cakes for the Nerd in You ...
+# Harry Potter Themed Wedding Cakes for the Nerd in You
 
 We all love The Boy Who Lived... and you've fallen in love with The One, so why not celebrate your marriage with a wedding cake that's more magical than anything even Dumbledore could have whipped up? Here are a few spectacular Harry Potter-themed wedding cakes you'll adore... accio cake knife!
 
@@ -116,18 +116,18 @@ Which of these wedding cakes will get you down the aisle with your fellow Potter
 
 ## Related Posts
 
+- [wedding train movie](https://wedding.allwomenstalk.com/romantic-girls-will-swoon-with-envy-over-the-most-expensive-movie-weddings/)
+- [soft glam wedding guest makeup](https://wedding.allwomenstalk.com/wedding-makeup-inspos-to-be-the-prettiest-bride-on-your-big-day/)
+- [celebrating engagement](https://wedding.allwomenstalk.com/inspiring-ways-to-celebrate-getting-engaged-to-your-sweetheart/)
+- [wedding card concept](https://wedding.allwomenstalk.com/trendiest-wedding-card-ideas-for-girls-ready-to-tie-the-knot/)
+- [what not to wear to a wedding as a guest](https://wedding.allwomenstalk.com/etiquette-what-not-to-wear-to-a-wedding/)
+- [quotes for invitation for farewell party](https://wedding.allwomenstalk.com/quotes-for-wedding-invitations/)
 - [what do couples want in a wedding venue](https://wedding.allwomenstalk.com/how-to-choose-the-perfect-wedding-venue/)
 - [how to pick a wedding photographer](https://wedding.allwomenstalk.com/how-to-choose-a-wedding-photographer/)
 - [wedding arrangements meaning](https://wedding.allwomenstalk.com/how-to-choose-wedding-flowers-based-on-their-meaning/)
 - [origami wedding gift](https://wedding.allwomenstalk.com/creative-ways-to-make-your-wedding-memorable/)
-- [wedding train movie](https://wedding.allwomenstalk.com/romantic-girls-will-swoon-with-envy-over-the-most-expensive-movie-weddings/)
-- [soft glam wedding guest makeup](https://wedding.allwomenstalk.com/wedding-makeup-inspos-to-be-the-prettiest-bride-on-your-big-day/)
-- [quotes for invitation for farewell party](https://wedding.allwomenstalk.com/quotes-for-wedding-invitations/)
-- [celebrating engagement](https://wedding.allwomenstalk.com/inspiring-ways-to-celebrate-getting-engaged-to-your-sweetheart/)
-- [what not to wear to a wedding as a guest](https://wedding.allwomenstalk.com/etiquette-what-not-to-wear-to-a-wedding/)
-- [wedding card concept](https://wedding.allwomenstalk.com/trendiest-wedding-card-ideas-for-girls-ready-to-tie-the-knot/)
-- [4 Delicious Cupcakes for Your Wedding ...](https://baking.allwomenstalk.com/4-delicious-cupcakes-for-your-wedding/)
-- [5 Awesome Cakes Your Groom Will Love ...](https://wedding.allwomenstalk.com/5-awesome-cakes-your-groom-will-love/)
+- [4 Delicious Cupcakes for Your Wedding](https://baking.allwomenstalk.com/4-delicious-cupcakes-for-your-wedding/)
+- [5 Awesome Cakes Your Groom Will Love](https://wedding.allwomenstalk.com/5-awesome-cakes-your-groom-will-love/)
 
 ## Site Information
 

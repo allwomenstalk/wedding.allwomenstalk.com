@@ -1,12 +1,12 @@
 ---
-title: "7 Worst Reasons to Get Married ..."
-description: "For the Kids; To Please Your Family; Tick Tock!; For Money; You’re Lonely"
+title: "7 Worst Reasons to Get Married"
+description: "There are so many wonderful, romantic reasons to get married… but on the flip side, there are also the worst reasons to get married."
 url: "https://wedding.allwomenstalk.com/worst-reasons-to-get-married/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2013-01-28"
 ---
 
-# 7 Worst Reasons to Get Married ...
+# 7 Worst Reasons to Get Married
 
 There are so many wonderful, romantic reasons to get married… but on the flip side, there are also the worst reasons to get married. I’m not judging; I just want your marriage to be as happy and successful as possible! To that end, I’ve put together a list of what I think are the worst reasons to get married. Take a close look at your situation and feelings, then compare them carefully against my list. Take a deep breath, and let’s get started.
 
@@ -42,18 +42,18 @@ While these are, in my view, the reasons to get married that will make your marr
 
 ## Related Posts
 
-- [7 Reasons Why Your Mortgage Application Was Denied...](https://money.allwomenstalk.com/reasons-why-your-mortgage-application-was-denied/)
-- [7 Reasons Why You Are Attracting Mr. Wrong ...](https://love.allwomenstalk.com/reasons-why-you-are-attracting-mr-wrong/)
-- [7 Reasons to Wait to Say I Love You ...](https://love.allwomenstalk.com/reasons-to-wait-to-say-i-love-you/)
-- [8 Reasons Not to Stay Friends with an Ex ...](https://love.allwomenstalk.com/reasons-not-to-stay-friends-with-an-ex/)
+- [7 Reasons Why Your Mortgage Application Was Denied](https://money.allwomenstalk.com/reasons-why-your-mortgage-application-was-denied/)
+- [7 Reasons to Wait to Say I Love You](https://love.allwomenstalk.com/reasons-to-wait-to-say-i-love-you/)
+- [7 Top Causes of Road Rage](https://travel.allwomenstalk.com/top-causes-of-road-rage/)
 - [single and awesome](https://love.allwomenstalk.com/reasons-why-being-single-is-awesome/)
-- [7 Reasons Not to Drink as a Teen ...](https://health.allwomenstalk.com/reasons-not-to-drink-as-a-teen/)
-- [7 Top Causes of Road Rage ...](https://travel.allwomenstalk.com/top-causes-of-road-rage/)
+- [8 Reasons to Avoid Drinking Too Much Coffee](https://health.allwomenstalk.com/reasons-to-avoid-drinking-too-much-coffee/)
+- [7 Reasons Not to Drink as a Teen](https://health.allwomenstalk.com/reasons-not-to-drink-as-a-teen/)
+- [7 Reasons Why You Are Attracting Mr. Wrong](https://love.allwomenstalk.com/reasons-why-you-are-attracting-mr-wrong/)
+- [7 Reasons Why Settling down Can Wait](https://love.allwomenstalk.com/reasons-why-settling-down-can-wait/)
+- [8 Reasons Not to Stay Friends with an Ex](https://love.allwomenstalk.com/reasons-not-to-stay-friends-with-an-ex/)
 - [reasons why couples stay together](https://love.allwomenstalk.com/unhealthy-reasons-why-couples-stay-together/)
-- [7 Reasons Why Settling down Can Wait ...](https://love.allwomenstalk.com/reasons-why-settling-down-can-wait/)
-- [8 Reasons to Avoid Drinking Too Much Coffee ...](https://health.allwomenstalk.com/reasons-to-avoid-drinking-too-much-coffee/)
-- [7 Reasons Some People Hate Being Married ...](https://wedding.allwomenstalk.com/7-reasons-some-people-hate-being-married/)
-- [7 Reasons to Not Get Married ...](https://love.allwomenstalk.com/reasons-to-not-get-married/)
+- [7 Reasons Some People Hate Being Married](https://wedding.allwomenstalk.com/7-reasons-some-people-hate-being-married/)
+- [7 Reasons to Not Get Married](https://love.allwomenstalk.com/reasons-to-not-get-married/)
 
 ## Site Information
 

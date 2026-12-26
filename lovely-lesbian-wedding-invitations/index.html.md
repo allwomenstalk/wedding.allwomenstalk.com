@@ -1,12 +1,12 @@
 ---
-title: "9 Lovely Lesbian Wedding Invitations ..."
-description: "Antique Lace with Teal Ribbon; Bride and Bride Elegant Wedding Invitation; Damask Wedding Invitation; Lovebirds Wedding Invitation"
+title: "9 Lovely Lesbian Wedding Invitations"
+description: "Chic and classy lesbian wedding invitations can be hard to come by in brick and mortar stores, but you're sure to find at least one design that strikes…"
 url: "https://wedding.allwomenstalk.com/lovely-lesbian-wedding-invitations/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 9 Lovely Lesbian Wedding Invitations ...
+# 9 Lovely Lesbian Wedding Invitations
 
 Chic and classy lesbian wedding invitations can be hard to come by in brick and mortar stores, but you're sure to find at least one design that strikes your fancy on the Internet. From vintage-looking lace to elegant black and white, options abound. You and your bride-to-be will swoon over these nine romantic lesbian wedding invitations!
 
@@ -68,18 +68,18 @@ These are 8 of the sweetest lesbian invitations on the 'Net. Did you fall in lov
 
 ## Related Posts
 
-- [bridal shower toilet paper game](https://wedding.allwomenstalk.com/bridal-shower-games-your-guests-will-love/)
-- [cat wedding cake toppers](https://wedding.allwomenstalk.com/same-sex-wedding-cake-toppers/)
-- [work wedding shower games](https://wedding.allwomenstalk.com/fun-bridal-shower-games/)
-- [good ideas for wedding registry](https://wedding.allwomenstalk.com/unique-wedding-registry-ideas/)
-- [biggest money wasters](https://wedding.allwomenstalk.com/biggest-wedding-money-wasters/)
-- [weird wedding ideas](https://wedding.allwomenstalk.com/crazy-wedding-ideas-youll-never-forget/)
 - [where to buy wedding decorations](https://wedding.allwomenstalk.com/places-to-shop-for-wedding-decor/)
+- [cat wedding cake toppers](https://wedding.allwomenstalk.com/same-sex-wedding-cake-toppers/)
+- [bridal shower toilet paper game](https://wedding.allwomenstalk.com/bridal-shower-games-your-guests-will-love/)
 - [fun wedding photo ideas](https://wedding.allwomenstalk.com/top-most-romantic-wedding-photo-ideas/)
-- [what is cold feet before marriage](https://wedding.allwomenstalk.com/reasons-youve-got-cold-feet-before-your-wedding/)
+- [weird wedding ideas](https://wedding.allwomenstalk.com/crazy-wedding-ideas-youll-never-forget/)
+- [work wedding shower games](https://wedding.allwomenstalk.com/fun-bridal-shower-games/)
+- [biggest money wasters](https://wedding.allwomenstalk.com/biggest-wedding-money-wasters/)
 - [8 year anniversary gift traditional](https://wedding.allwomenstalk.com/first-wedding-anniversary-gift-ideas/)
-- [8 Amazing Ideas for Wedding Invitations ...](https://wedding.allwomenstalk.com/8-amazing-ideas-for-wedding-invitations/)
-- [4 Lovely Weddings to Inspire Your Garden Theme ...](https://wedding.allwomenstalk.com/4-lovely-weddings-to-inspire-your-garden-theme/)
+- [what is cold feet before marriage](https://wedding.allwomenstalk.com/reasons-youve-got-cold-feet-before-your-wedding/)
+- [good ideas for wedding registry](https://wedding.allwomenstalk.com/unique-wedding-registry-ideas/)
+- [8 Amazing Ideas for Wedding Invitations](https://wedding.allwomenstalk.com/8-amazing-ideas-for-wedding-invitations/)
+- [4 Lovely Weddings to Inspire Your Garden Theme](https://wedding.allwomenstalk.com/4-lovely-weddings-to-inspire-your-garden-theme/)
 
 ## Site Information
 

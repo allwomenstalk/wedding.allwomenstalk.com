@@ -1,12 +1,12 @@
 ---
-title: "7 Points of Wedding Etiquette to Remember ..."
-description: "Don't Just Eat, then Leave; Bring Some Sort of Gift; Do Not Overdress; Smile; Greet the Couple"
+title: "7 Points of Wedding Etiquette to Remember"
+description: "I'm writing this post about wedding etiquette because my sister recently got married and I am happy to know that a lot of the people who attended the…"
 url: "https://wedding.allwomenstalk.com/points-of-wedding-etiquette-to-remember/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Points of Wedding Etiquette to Remember ...
+# 7 Points of Wedding Etiquette to Remember
 
 I'm writing this post about wedding etiquette because my sister recently got married and I am happy to know that a lot of the people who attended the celebration we're very considerate. I say this with gratitude because in most of the weddings I attend, I see a lot of people who fail to realize that the event is really about the couple and not them. Here are seven points of wedding etiquette which I think every wedding guest should seriously take note of:
 
@@ -42,18 +42,18 @@ I'm sure I missed more points so feel free to share your own experiences and sug
 
 ## Related Posts
 
-- [7 Ways to Incorporate Flowers into Your Wedding .....](https://wedding.allwomenstalk.com/ways-to-incorporate-flowers-into-your-wedding/)
-- [7 Ways to Prepare for the Wedding Season ...](https://wedding.allwomenstalk.com/ways-to-prepare-for-the-wedding-season/)
-- [7 Ways to Deal with All Your Friends Getting Marri...](https://love.allwomenstalk.com/ways-to-deal-with-all-your-friends-getting-married/)
+- [Best Wedding Gift: 7 Brothers Perform Epic Dance for Their Sister](https://wedding.allwomenstalk.com/best-wedding-gift-brothers-perform-epic-dance-for-their-sister/)
+- [7 Ways to Prepare for the Wedding Season](https://wedding.allwomenstalk.com/ways-to-prepare-for-the-wedding-season/)
+- [7 Ways to Incorporate Flowers into Your Wedding](https://wedding.allwomenstalk.com/ways-to-incorporate-flowers-into-your-wedding/)
+- [7 Ways to Deal with All Your Friends Getting Married](https://love.allwomenstalk.com/ways-to-deal-with-all-your-friends-getting-married/)
 - [9 bridesmaids](https://wedding.allwomenstalk.com/planning-your-wedding-you-need-to-know-these-ways-to-make-your-bridesmaids-feel-special/)
-- [The Day of Your Dreams with a Backyard Wedding ...](https://wedding.allwomenstalk.com/the-day-of-your-dreams-with-a-backyard-wedding/)
-- [Best Wedding Gift: 7 Brothers Perform Epic Dance f...](https://wedding.allwomenstalk.com/best-wedding-gift-brothers-perform-epic-dance-for-their-sister/)
 - [bad weather wedding planning](https://wedding.allwomenstalk.com/ways-to-cope-with-rain-on-your-wedding-day-that-will-make-the-weather-no-issue/)
-- [7 Critical Wedding Expenses You Can't Forget to Bu...](https://wedding.allwomenstalk.com/critical-wedding-expenses-you-cant-forget-to-budget-for/)
-- [7 Wedding Expenses People Are Avoiding These Days ...](https://wedding.allwomenstalk.com/wedding-expenses-people-are-avoiding-these-days-and-you-should-too/)
-- [7 Stunningly Sweet Wedding Trends for Spring ...](https://wedding.allwomenstalk.com/stunningly-sweet-wedding-trends-for-spring/)
-- [7 Tips I Would Give to Someone Just Getting Marrie...](https://wedding.allwomenstalk.com/7-tips-i-would-give-to-someone-just-getting-married/)
-- [7 Wedding Planning Tips ...](https://love.allwomenstalk.com/wedding-planning-tips/)
+- [7 Wedding Expenses People Are Avoiding These Days and You Should Too!](https://wedding.allwomenstalk.com/wedding-expenses-people-are-avoiding-these-days-and-you-should-too/)
+- [7 Stunningly Sweet Wedding Trends for Spring](https://wedding.allwomenstalk.com/stunningly-sweet-wedding-trends-for-spring/)
+- [The Day of Your Dreams with a Backyard Wedding](https://wedding.allwomenstalk.com/the-day-of-your-dreams-with-a-backyard-wedding/)
+- [7 Critical Wedding Expenses You Can't Forget to Budget for](https://wedding.allwomenstalk.com/critical-wedding-expenses-you-cant-forget-to-budget-for/)
+- [7 Tips I Would Give to Someone Just Getting Married](https://wedding.allwomenstalk.com/7-tips-i-would-give-to-someone-just-getting-married/)
+- [7 Wedding Planning Tips](https://love.allwomenstalk.com/wedding-planning-tips/)
 
 ## Site Information
 

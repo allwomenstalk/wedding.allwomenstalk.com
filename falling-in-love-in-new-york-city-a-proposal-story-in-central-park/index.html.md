@@ -1,12 +1,12 @@
 ---
-title: "Falling in Love in New York City...a Proposal Story in Central Park ..."
-description: "Rainy Day Picnic...; I Have Something to Ask You...; Will You Marry Me...; She Said Yes...; What Rain?"
+title: "Falling in Love in New York City...a Proposal Story in Central Park"
+description: "Not every couple gets the chance to capture their marriage proposal on camera."
 url: "https://wedding.allwomenstalk.com/falling-in-love-in-new-york-city-a-proposal-story-in-central-park/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2022-07-19"
 ---
 
-# Falling in Love in New York City...a Proposal Story in Central Park ...
+# Falling in Love in New York City...a Proposal Story in Central Park
 
 Not every couple gets the chance to capture their **marriage proposal** on camera. Sometimes it's an after thought and you really wish you would have caught the** magical moment** on film. Well Elissa's fiance Jeff knew better than to miss the opportunity and the little hints from his soon-to-be-bride to contact Kristin, Elissa's friend, from [Photomuse](http://photomuse.com/blog/a-proposal/)to take surprise photos of his big moment...maybe after seeing this romantic story unfold your sweetheart will get the hint too!
 
@@ -92,17 +92,17 @@ Check out her stunning engagement ring! This is such a warm photo. I love the wa
 ## Related Posts
 
 - [romantic scenes movies](https://movies.allwomenstalk.com/most-romantic-love-scenes/)
-- [flowers for may](https://gardening.allwomenstalk.com/may-flowers-to-celebrate/)
-- [valentine day celebration ideas](https://love.allwomenstalk.com/creative-ways-to-celebrate-valentines-day/)
 - [date dinners](https://cooking.allwomenstalk.com/8-great-date-dinners/)
 - [cameron diaz alex rodriguez](https://celebs.allwomenstalk.com/a-rod-camerons-romantic-weekend/)
+- [flowers for may](https://gardening.allwomenstalk.com/may-flowers-to-celebrate/)
 - [love is like riding a bicycle](https://lifestyle.allwomenstalk.com/ways-to-show-off-your-love-for-bicycles/)
-- [summer night date ideas](https://love.allwomenstalk.com/romantic-ideas-for-summer-dates/)
-- [10 Things to Help You Prepare for Valentine's Day:...](https://love.allwomenstalk.com/things-to-help-you-prepare-for-valentines-day-gifts-dinner-menu-and-more/)
+- [valentine day celebration ideas](https://love.allwomenstalk.com/creative-ways-to-celebrate-valentines-day/)
 - [unusual dinners](https://love.allwomenstalk.com/7-unusual-dinners-for-date-night/)
+- [summer night date ideas](https://love.allwomenstalk.com/romantic-ideas-for-summer-dates/)
 - [quotes to make her heart melt](https://love.allwomenstalk.com/kinds-of-enchantingly-beautiful-flowers-to-make-her-heart-melt/)
-- [Real Wedding: Playful & Romantic in Sacramento ...](https://wedding.allwomenstalk.com/real-wedding-playful-romantic-in-sacramento/)
-- [Real Wedding: Sweethearts in San Francisco ...](https://wedding.allwomenstalk.com/real-wedding-sweethearts-in-san-francisco/)
+- [10 Things to Help You Prepare for Valentine's Day: Gifts, Dinner Menu, and More](https://love.allwomenstalk.com/things-to-help-you-prepare-for-valentines-day-gifts-dinner-menu-and-more/)
+- [Real Wedding: Playful & Romantic in Sacramento](https://wedding.allwomenstalk.com/real-wedding-playful-romantic-in-sacramento/)
+- [Real Wedding: Sweethearts in San Francisco](https://wedding.allwomenstalk.com/real-wedding-sweethearts-in-san-francisco/)
 
 ## Site Information
 

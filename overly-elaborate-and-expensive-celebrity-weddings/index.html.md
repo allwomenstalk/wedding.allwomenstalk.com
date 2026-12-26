@@ -1,12 +1,12 @@
 ---
-title: "7 Overly Elaborate and Expensive Celebrity Weddings ..."
-description: "“Kimye”; Chelsea Clinton & Marc Mezvinsky; Justin Timberlake and Jessica Biel; Kim Kardashian/Kris Humphries; Tom Cruise and Katie Holmes"
+title: "7 Overly Elaborate and Expensive Celebrity Weddings"
+description: "). I don't know about you, but I had absolutely no clue what I wanted my wedding to be like."
 url: "https://wedding.allwomenstalk.com/overly-elaborate-and-expensive-celebrity-weddings/"
 category: "wedding"
-last_updated: "2026-12-21"
+last_updated: "2022-07-30"
 ---
 
-# 7 Overly Elaborate and Expensive Celebrity Weddings ...
+# 7 Overly Elaborate and Expensive Celebrity Weddings
 
 At this writing, I've been happily married for ten years (yay me!). I don't know about you, but I had absolutely no clue what I wanted my wedding to be like. I knew how I wanted my marriage to be, but not my wedding. When we started making our plans, I found out that things can get really expensive really quickly; I was flabbergasted when I saw how expensive some weddings were, especially celebrity weddings. Now, I know what you're going to say: “Why are you hating on rich people? It's their money, they can do what they want!” I won't disagree with you. Heck, if I had a million-plus dollars in the bank, I'd probably do some weird stuff too. I just think it's fun to read about. Moving right along:
 
@@ -52,18 +52,18 @@ We've all heard the phrase “Go big or go home.” As we can see here, many cel
 
 ## Related Posts
 
-- [7 Things to Ask Your Fiancé before Setting a Weddi...](https://wedding.allwomenstalk.com/ask-your-fiance-these-things-before-you-set-the-date/)
-- [watch muriel's wedding online free](https://movies.allwomenstalk.com/wedding-movies-thatll-make-you-yearn-for-the-big-day/)
-- [wedding cakes without icing](https://wedding.allwomenstalk.com/naked-cakes-to-inspire-your-future-wedding-cake/)
-- [angled cut](https://hair.allwomenstalk.com/married-to-the-bob-variations-on-the-classic-cut/)
-- [nontraditional wedding ideas](https://wedding.allwomenstalk.com/nontraditional-wedding-ideas-to-make-your-big-day-a-hit/)
+- [7 Things to Ask Your Fiancé before Setting a Wedding Date](https://wedding.allwomenstalk.com/ask-your-fiance-these-things-before-you-set-the-date/)
 - [aita for "outshining" the bride?](https://wedding.allwomenstalk.com/how-to-look-your-best-at-a-wedding-without-overshadowing-the-bride/)
-- [creative ways to ask your best friend to prom](https://wedding.allwomenstalk.com/fun-ways-to-ask-your-besties-to-be-your-bridesmaids/)
-- [wedding shower at work](https://wedding.allwomenstalk.com/how-to-make-your-bridal-shower-special/)
+- [watch muriel's wedding online free](https://movies.allwomenstalk.com/wedding-movies-thatll-make-you-yearn-for-the-big-day/)
+- [angled cut](https://hair.allwomenstalk.com/married-to-the-bob-variations-on-the-classic-cut/)
 - [site:allwomenstalk.com](https://wedding.allwomenstalk.com/dream-weddings-every-little-girl-wants/)
 - [wedding pictures gone wrong](https://wedding.allwomenstalk.com/wedding-mishaps-you-dont-want-to-happen/)
-- [7 Biggest Celebrity Weddings ...](https://wedding.allwomenstalk.com/biggest-celebrity-weddings/)
-- [8 Inspiring and Sweet Celebrity Marriage Proposals...](https://celebs.allwomenstalk.com/inspiring-and-sweet-celebrity-marriage-proposals/)
+- [wedding shower at work](https://wedding.allwomenstalk.com/how-to-make-your-bridal-shower-special/)
+- [creative ways to ask your best friend to prom](https://wedding.allwomenstalk.com/fun-ways-to-ask-your-besties-to-be-your-bridesmaids/)
+- [nontraditional wedding ideas](https://wedding.allwomenstalk.com/nontraditional-wedding-ideas-to-make-your-big-day-a-hit/)
+- [wedding cakes without icing](https://wedding.allwomenstalk.com/naked-cakes-to-inspire-your-future-wedding-cake/)
+- [7 Biggest Celebrity Weddings](https://wedding.allwomenstalk.com/biggest-celebrity-weddings/)
+- [8 Inspiring and Sweet Celebrity Marriage Proposals](https://celebs.allwomenstalk.com/inspiring-and-sweet-celebrity-marriage-proposals/)
 
 ## Site Information
 
