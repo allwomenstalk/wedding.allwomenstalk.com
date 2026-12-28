@@ -3,7 +3,7 @@ title: "17 Cute Phrases You Should Add to Your Wedding Vows"
 description: "It doesn't matter if you're already engaged or if you haven't even had your first kiss yet. Either way, you can still daydream about your big day."
 url: "https://wedding.allwomenstalk.com/cute-phrases-to-include-in-your-wedding-vows/"
 category: "wedding"
-last_updated: "2024-03-28"
+last_updated: "2026-12-28"
 ---
 
 # 17 Cute Phrases You Should Add to Your Wedding Vows
@@ -108,7 +108,8 @@ That's all you need in life.
 
 ## 17. I Love You...not Only for What You Are, but for What I Am when I Am with You
 
-[https://media.giphy.com/media/Icm9PoepywRDW/giphy.gif](https://media.giphy.com/media/Icm9PoepywRDW/giphy.gif)
+![I Love You...not Only for What You Are, but for What I Am when I Am with You](https://media.giphy.com/media/Icm9PoepywRDW/giphy.gif)
+
 The right man for you should make you the best woman that you can possibly be.
 
 Your wedding will be perfect if you use phrases like these! What other cute things have you heard a couple include in their wedding vows?
