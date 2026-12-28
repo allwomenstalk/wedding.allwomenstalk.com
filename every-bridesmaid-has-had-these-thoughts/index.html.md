@@ -3,7 +3,7 @@ title: "Every Bridesmaid Has Had These Thoughts"
 description: "Being a bridesmaid is an honor, truly … but it can also be frustrating. Financially draining."
 url: "https://wedding.allwomenstalk.com/every-bridesmaid-has-had-these-thoughts/"
 category: "wedding"
-last_updated: "2022-07-31"
+last_updated: "2026-12-28"
 ---
 
 # Every Bridesmaid Has Had These Thoughts
@@ -34,12 +34,13 @@ This is kind of exciting, though – you kind of hope to end up with a group of 
 
 ## 5. “Seriously, the Dress Better Be Cute.”
 
-[https://media.giphy.com/media/SLWReWDVOT67K/giphy.gif](https://media.giphy.com/media/SLWReWDVOT67K/giphy.gif)
+![“Seriously, the Dress Better Be Cute.”](https://media.giphy.com/media/SLWReWDVOT67K/giphy.gif)
+
 No, seriously. It better be.
 
 ## 6. “I Should Start Pinning Ideas!”
 
-![“I Should Start Pinning Ideas!”](https://img.allw.mn/content/zj/hq/r31ro1pk571d7532dcc64958657268_500x308.gif)
+![��I Should Start Pinning Ideas!”](https://img.allw.mn/content/zj/hq/r31ro1pk571d7532dcc64958657268_500x308.gif)
 
 This is so fun because it requires such little effort, yet it's the perfect procrastination tool. Have a deadline? Too bad, you're pinning – there's a wedding at stake here!
 
@@ -81,7 +82,8 @@ Do what now? Says who, Emily Post?
 
 ## 13. “I Have a Buy a Gift for the Wedding Too?”
 
-[https://media.giphy.com/media/xTiTnqV6jpCppYT3QQ/giphy.gif](https://media.giphy.com/media/xTiTnqV6jpCppYT3QQ/giphy.gif)
+![“I Have a Buy a Gift for the Wedding Too?”](https://media.giphy.com/media/xTiTnqV6jpCppYT3QQ/giphy.gif)
+
 So many gifts! So many responsibilities! So much money!
 
 ## 14. “All the Pictures!”
